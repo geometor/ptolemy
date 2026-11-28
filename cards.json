@@ -1,0 +1,3071 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "ptolemy",
+    "repo_name": "ptolemy",
+    "title": "Claudius Ptolemy",
+    "base_url": "https://geometor.github.io/ptolemy",
+    "github_url": "https://github.com/geometor/ptolemy",
+    "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/ptolemy/about/",
+      "description": "geometor • ptolemy reconstructs the foundational mathematical, trigonometric, and projective treatises of Claudius Ptolemy (c. 100–170 CE)—the supreme mathematical astronomer of Greco-Roman antiquity working in Alexandria. In Book I of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "About",
+      "labels": [
+        "about",
+        "about-index"
+      ]
+    },
+    "almagest_geometry/bibliography": {
+      "id": "almagest_geometry/bibliography",
+      "docname": "almagest_geometry/bibliography",
+      "type": "apparatus",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/bibliography.html",
+      "description": "Heiberg (1898) — J. L. Heiberg (ed.), Claudii Ptolemaei Opera quae exstant omnia, Vol. I: Syntaxis Mathematica, Pars I (Libros I–VI continens), Leipzig: B. G. Teubner, 1898. (Definitive critical Greek edition of Almagest Book I, pp. 4–81…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "ptolemy-bibliography",
+        "cite-heiberg-1898",
+        "cite-heiberg-1907",
+        "cite-halma-1813",
+        "cite-manitius-1912",
+        "cite-commandino-1558",
+        "cite-euclid-elements",
+        "cite-apollonius-conics",
+        "cite-menelaus-sphaerica",
+        "cite-archimedes-dimensio",
+        "cite-aristotle-metaphysics",
+        "cite-casey-1886"
+      ]
+    },
+    "almagest_geometry/ch_01/el": {
+      "id": "almagest_geometry/ch_01/el",
+      "docname": "almagest_geometry/ch_01/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον αʹ · Προοίμιον",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_01/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 4–8).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον αʹ · Προοίμιον",
+      "labels": [
+        "almagest-ch-01-el"
+      ]
+    },
+    "almagest_geometry/ch_01/index": {
+      "id": "almagest_geometry/ch_01/index",
+      "docname": "almagest_geometry/ch_01/index",
+      "type": "chapter",
+      "title": "Chapter 1 · Preface",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_01/",
+      "description": "Those who have genuinely pursued philosophy, O Syrus, seem to me to have done very well in separating the theoretical part of philosophy from the practical. For even if it happens that the practical part is itself previously theoretical…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 1 · Preface",
+      "labels": [
+        "almagest-ch-01-en"
+      ]
+    },
+    "almagest_geometry/ch_01/notes": {
+      "id": "almagest_geometry/ch_01/notes",
+      "docname": "almagest_geometry/ch_01/notes",
+      "type": "chapter",
+      "title": "Chapter 1 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_01/notes.html",
+      "description": "Folio Provenance: Transcribed directly from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 4–8 (folios heiberg_1898_syntaxis_vol1_pt1:0014–0018).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 1 · Notes",
+      "labels": [
+        "almagest-ch-01-notes"
+      ]
+    },
+    "almagest_geometry/ch_01/summary": {
+      "id": "almagest_geometry/ch_01/summary",
+      "docname": "almagest_geometry/ch_01/summary",
+      "type": "chapter",
+      "title": "Chapter 1 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_01/summary.html",
+      "description": "Chapter 1 (Heiberg I, pp. 4–8) opens the Syntaxis Mathematica with an epistemological preface addressed to Syrus, distinguishing theoretical from practical philosophy and adopting Aristotle’s threefold division of theoretical science…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 1 · Summary",
+      "labels": [
+        "almagest-ch-01-summary"
+      ]
+    },
+    "almagest_geometry/ch_02/el": {
+      "id": "almagest_geometry/ch_02/el",
+      "docname": "almagest_geometry/ch_02/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον βʹ · Περὶ τῆς τάξεως τῶν θεωρημάτων",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_02/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 8–10).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον βʹ · Περὶ τῆς τάξεως τῶν θεωρημάτων",
+      "labels": [
+        "almagest-ch-02-el"
+      ]
+    },
+    "almagest_geometry/ch_02/index": {
+      "id": "almagest_geometry/ch_02/index",
+      "docname": "almagest_geometry/ch_02/index",
+      "type": "chapter",
+      "title": "Chapter 2 · On the Order of the Theorems",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_02/",
+      "description": "First, then, in our present treatise comes seeing the general relation of the whole earth to the whole heaven; and of the particular topics in sequence, the first would be to go through the account concerning the position of the oblique…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 2 · On the Order of the Theorems",
+      "labels": [
+        "almagest-ch-02-en"
+      ]
+    },
+    "almagest_geometry/ch_02/notes": {
+      "id": "almagest_geometry/ch_02/notes",
+      "docname": "almagest_geometry/ch_02/notes",
+      "type": "chapter",
+      "title": "Chapter 2 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_02/notes.html",
+      "description": "Folio Provenance: Transcribed directly from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 8–10 (folios heiberg_1898_syntaxis_vol1_pt1:0018–0020).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 2 · Notes",
+      "labels": [
+        "almagest-ch-02-notes"
+      ]
+    },
+    "almagest_geometry/ch_02/summary": {
+      "id": "almagest_geometry/ch_02/summary",
+      "docname": "almagest_geometry/ch_02/summary",
+      "type": "chapter",
+      "title": "Chapter 2 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_02/summary.html",
+      "description": "Chapter 2 (Heiberg I, pp. 8–10) outlines the deductive sequence of the Syntaxis, proceeding from preliminary spherical cosmology to particular planetary theories:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 2 · Summary",
+      "labels": [
+        "almagest-ch-02-summary"
+      ]
+    },
+    "almagest_geometry/ch_03/el": {
+      "id": "almagest_geometry/ch_03/el",
+      "docname": "almagest_geometry/ch_03/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον γʹ · Ὅτι σφαιροειδῶς ὁ οὐρανὸς φέρεται",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_03/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 10–14).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον γʹ · Ὅτι σφαιροειδῶς ὁ οὐρανὸς φέρεται",
+      "labels": [
+        "almagest-ch-03-el"
+      ]
+    },
+    "almagest_geometry/ch_03/index": {
+      "id": "almagest_geometry/ch_03/index",
+      "docname": "almagest_geometry/ch_03/index",
+      "type": "chapter",
+      "title": "Chapter 3 · That the Heavens Move as a Sphere",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_03/",
+      "description": "It is reasonable that the ancients arrived at their first notions concerning these matters from some such observation as this: they saw the sun, the moon, and the other stars carried from east to west always along circles parallel to one…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 3 · That the Heavens Move as a Sphere",
+      "labels": [
+        "almagest-ch-03-en"
+      ]
+    },
+    "almagest_geometry/ch_03/notes": {
+      "id": "almagest_geometry/ch_03/notes",
+      "docname": "almagest_geometry/ch_03/notes",
+      "type": "chapter",
+      "title": "Chapter 3 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_03/notes.html",
+      "description": "Folio Provenance: Transcribed directly from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 10–14 (folios heiberg_1898_syntaxis_vol1_pt1:0020–0024).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 3 · Notes",
+      "labels": [
+        "almagest-ch-03-notes"
+      ]
+    },
+    "almagest_geometry/ch_03/summary": {
+      "id": "almagest_geometry/ch_03/summary",
+      "docname": "almagest_geometry/ch_03/summary",
+      "type": "chapter",
+      "title": "Chapter 3 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_03/summary.html",
+      "description": "Chapter 3 (Heiberg I, pp. 10–14) establishes that the heavens are spherical and revolve spherically through four converging lines of argument:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 3 · Summary",
+      "labels": [
+        "almagest-ch-03-summary"
+      ]
+    },
+    "almagest_geometry/ch_04/el": {
+      "id": "almagest_geometry/ch_04/el",
+      "docname": "almagest_geometry/ch_04/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον δʹ · Ὅτι καὶ ἡ γῆ σφαιροειδής ἐστιν πρὸς αἴσθησιν ὡς καθ’ ὅλα μέρη",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_04/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 14–16).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον δʹ · Ὅτι καὶ ἡ γῆ σφαιροειδής ἐστιν πρὸς αἴσθησιν ὡς καθ’ ὅλα μέρη",
+      "labels": [
+        "almagest-ch-04-el"
+      ]
+    },
+    "almagest_geometry/ch_04/index": {
+      "id": "almagest_geometry/ch_04/index",
+      "docname": "almagest_geometry/ch_04/index",
+      "type": "chapter",
+      "title": "Chapter 4 · That the Earth, Taken as a Whole, Is Sensibly Spherical",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_04/",
+      "description": "That the earth too is spherical to sense perception when taken as a whole, we may best understand in this way: for again it is possible to see the sun, the moon, and the other stars not rising and setting at the same time for all people…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 4 · That the Earth, Taken as a Whole, Is Sensibly Spherical",
+      "labels": [
+        "almagest-ch-04-en"
+      ]
+    },
+    "almagest_geometry/ch_04/notes": {
+      "id": "almagest_geometry/ch_04/notes",
+      "docname": "almagest_geometry/ch_04/notes",
+      "type": "chapter",
+      "title": "Chapter 4 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_04/notes.html",
+      "description": "Folio Provenance: Transcribed directly from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 14–16 (folios heiberg_1898_syntaxis_vol1_pt1:0024–0026).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 4 · Notes",
+      "labels": [
+        "almagest-ch-04-notes"
+      ]
+    },
+    "almagest_geometry/ch_04/summary": {
+      "id": "almagest_geometry/ch_04/summary",
+      "docname": "almagest_geometry/ch_04/summary",
+      "type": "chapter",
+      "title": "Chapter 4 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_04/summary.html",
+      "description": "Chapter 4 (Heiberg I, pp. 14–16) demonstrates that the earth taken as a whole is sensibly spherical across both longitudinal and latitudinal axes:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 4 · Summary",
+      "labels": [
+        "almagest-ch-04-summary"
+      ]
+    },
+    "almagest_geometry/ch_05/el": {
+      "id": "almagest_geometry/ch_05/el",
+      "docname": "almagest_geometry/ch_05/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον εʹ · Ὅτι μέση τοῦ οὐρανοῦ ἐστιν ἡ γῆ",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_05/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 16–20).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον εʹ · Ὅτι μέση τοῦ οὐρανοῦ ἐστιν ἡ γῆ",
+      "labels": [
+        "almagest-ch-05-el"
+      ]
+    },
+    "almagest_geometry/ch_05/index": {
+      "id": "almagest_geometry/ch_05/index",
+      "docname": "almagest_geometry/ch_05/index",
+      "type": "chapter",
+      "title": "Chapter 5 · That the Earth Is in the Middle of the Heavens",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_05/",
+      "description": "Now that this has been examined, if one were next to consider also the position of the earth, one would perceive that in this way",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 5 · That the Earth Is in the Middle of the Heavens",
+      "labels": [
+        "almagest-ch-05-en"
+      ]
+    },
+    "almagest_geometry/ch_05/notes": {
+      "id": "almagest_geometry/ch_05/notes",
+      "docname": "almagest_geometry/ch_05/notes",
+      "type": "chapter",
+      "title": "Chapter 5 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_05/notes.html",
+      "description": "Folio Provenance: Transcribed from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 16–20 (folios heiberg_1898_syntaxis_vol1_pt1:0026–0030).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 5 · Notes",
+      "labels": [
+        "almagest-ch-05-notes"
+      ]
+    },
+    "almagest_geometry/ch_05/summary": {
+      "id": "almagest_geometry/ch_05/summary",
+      "docname": "almagest_geometry/ch_05/summary",
+      "type": "chapter",
+      "title": "Chapter 5 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_05/summary.html",
+      "description": "Chapter 5 (Heiberg I, pp. 16–20) proves by elimination that the earth lies at the center of the celestial sphere, refuting three alternatives:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 5 · Summary",
+      "labels": [
+        "almagest-ch-05-summary"
+      ]
+    },
+    "almagest_geometry/ch_06/el": {
+      "id": "almagest_geometry/ch_06/el",
+      "docname": "almagest_geometry/ch_06/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον ϛʹ · Ὅτι σημείου λόγον ἔχει πρὸς τὰ οὐράνια ἡ γῆ",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_06/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 20–21).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον ϛʹ · Ὅτι σημείου λόγον ἔχει πρὸς τὰ οὐράνια ἡ γῆ",
+      "labels": [
+        "almagest-ch-06-el"
+      ]
+    },
+    "almagest_geometry/ch_06/index": {
+      "id": "almagest_geometry/ch_06/index",
+      "docname": "almagest_geometry/ch_06/index",
+      "type": "chapter",
+      "title": "Chapter 6 · That the Earth Has the Ratio of a Point to the Heavens",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_06/",
+      "description": "Moreover, that the earth also has the ratio of a point to sense perception with respect to the distance to the sphere of the so-called fixed stars, a great proof is that from all parts of it the sizes and distances of the stars at the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 6 · That the Earth Has the Ratio of a Point to the Heavens",
+      "labels": [
+        "almagest-ch-06-en"
+      ]
+    },
+    "almagest_geometry/ch_06/notes": {
+      "id": "almagest_geometry/ch_06/notes",
+      "docname": "almagest_geometry/ch_06/notes",
+      "type": "chapter",
+      "title": "Chapter 6 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_06/notes.html",
+      "description": "Folio Provenance: Transcribed from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 20–21 (folios heiberg_1898_syntaxis_vol1_pt1:0030–0031).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 6 · Notes",
+      "labels": [
+        "almagest-ch-06-notes"
+      ]
+    },
+    "almagest_geometry/ch_06/summary": {
+      "id": "almagest_geometry/ch_06/summary",
+      "docname": "almagest_geometry/ch_06/summary",
+      "type": "chapter",
+      "title": "Chapter 6 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_06/summary.html",
+      "description": "Chapter 6 (Heiberg I, pp. 20–21) establishes that the earth has the ratio of a mathematical point relative to the sphere of the fixed stars, supported by three empirical criteria:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 6 · Summary",
+      "labels": [
+        "almagest-ch-06-summary"
+      ]
+    },
+    "almagest_geometry/ch_07/el": {
+      "id": "almagest_geometry/ch_07/el",
+      "docname": "almagest_geometry/ch_07/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον ζʹ · Ὅτι οὐδὲ κίνησίν τινα μεταβατικὴν ποιεῖται ἡ γῆ",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_07/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 21–26).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον ζʹ · Ὅτι οὐδὲ κίνησίν τινα μεταβατικὴν ποιεῖται ἡ γῆ",
+      "labels": [
+        "almagest-ch-07-el"
+      ]
+    },
+    "almagest_geometry/ch_07/index": {
+      "id": "almagest_geometry/ch_07/index",
+      "docname": "almagest_geometry/ch_07/index",
+      "type": "chapter",
+      "title": "Chapter 7 · That the Earth Makes No Translational Motion Either",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_07/",
+      "description": "By the same arguments as before it will be shown that the earth cannot make any motion into the aforementioned lateral parts, nor shift away at all from its place at the center; for the same things would occur as if it happened to have a…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 7 · That the Earth Makes No Translational Motion Either",
+      "labels": [
+        "almagest-ch-07-en"
+      ]
+    },
+    "almagest_geometry/ch_07/notes": {
+      "id": "almagest_geometry/ch_07/notes",
+      "docname": "almagest_geometry/ch_07/notes",
+      "type": "chapter",
+      "title": "Chapter 7 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_07/notes.html",
+      "description": "Folio Provenance: Transcribed from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 21–26 (folios heiberg_1898_syntaxis_vol1_pt1:0031–0036).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 7 · Notes",
+      "labels": [
+        "almagest-ch-07-notes"
+      ]
+    },
+    "almagest_geometry/ch_07/summary": {
+      "id": "almagest_geometry/ch_07/summary",
+      "docname": "almagest_geometry/ch_07/summary",
+      "type": "chapter",
+      "title": "Chapter 7 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_07/summary.html",
+      "description": "Chapter 7 (Heiberg I, pp. 21–26) argues that the earth neither moves laterally from the cosmic center nor rotates diurnally on its axis:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 7 · Summary",
+      "labels": [
+        "almagest-ch-07-summary"
+      ]
+    },
+    "almagest_geometry/ch_08/el": {
+      "id": "almagest_geometry/ch_08/el",
+      "docname": "almagest_geometry/ch_08/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον ηʹ · Ὅτι δύο διαφοραὶ τῶν πρώτων κινήσεων εἰσὶν ἐν τῷ οὐρανῷ",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_08/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 26–30).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον ηʹ · Ὅτι δύο διαφοραὶ τῶν πρώτων κινήσεων εἰσὶν ἐν τῷ οὐρανῷ",
+      "labels": [
+        "almagest-ch-08-el"
+      ]
+    },
+    "almagest_geometry/ch_08/index": {
+      "id": "almagest_geometry/ch_08/index",
+      "docname": "almagest_geometry/ch_08/index",
+      "type": "chapter",
+      "title": "Chapter 8 · That There Are Two Different Primary Motions in the Heavens",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_08/",
+      "description": "For these hypotheses, which must necessarily be assumed beforehand for the detailed expositions and those that follow from them, it will suffice to have sketched them in outline thus far, since they will be completely confirmed and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 8 · That There Are Two Different Primary Motions in the Heavens",
+      "labels": [
+        "almagest-ch-08-en"
+      ]
+    },
+    "almagest_geometry/ch_08/notes": {
+      "id": "almagest_geometry/ch_08/notes",
+      "docname": "almagest_geometry/ch_08/notes",
+      "type": "chapter",
+      "title": "Chapter 8 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_08/notes.html",
+      "description": "Folio Provenance: Transcribed from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 26–30 (folios heiberg_1898_syntaxis_vol1_pt1:0036–0040).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 8 · Notes",
+      "labels": [
+        "almagest-ch-08-notes"
+      ]
+    },
+    "almagest_geometry/ch_08/summary": {
+      "id": "almagest_geometry/ch_08/summary",
+      "docname": "almagest_geometry/ch_08/summary",
+      "type": "chapter",
+      "title": "Chapter 8 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_08/summary.html",
+      "description": "Chapter 8 (Heiberg I, pp. 26–30) distinguishes the two fundamental motions governing the heavens and defines the principal reference circles of spherical astronomy:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 8 · Summary",
+      "labels": [
+        "almagest-ch-08-summary"
+      ]
+    },
+    "almagest_geometry/ch_09/el": {
+      "id": "almagest_geometry/ch_09/el",
+      "docname": "almagest_geometry/ch_09/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον θʹ · Περὶ τῶν κατὰ μέρος καταλήψεων",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_09/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 30–31).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "image_alt": "Κεφάλαιον θʹ · Περὶ τῶν κατὰ μέρος καταλήψεων",
+      "labels": [
+        "unit-1-pentagon-decagon-el",
+        "almagest-ch-09-el"
+      ]
+    },
+    "almagest_geometry/ch_09/index": {
+      "id": "almagest_geometry/ch_09/index",
+      "docname": "almagest_geometry/ch_09/index",
+      "type": "chapter",
+      "title": "Chapter 9 · On Particular Demonstrations",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_09/",
+      "description": "Such, then, in broad outline, may be the summary exposition of those matters that must be laid down in advance as preliminary hypotheses. As we are about to begin the particular demonstrations—of which we consider the first to be that by…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "image_alt": "Chapter 9 · On Particular Demonstrations",
+      "labels": [
+        "unit-1-pentagon-decagon-en",
+        "almagest-ch-09-en"
+      ]
+    },
+    "almagest_geometry/ch_09/notes": {
+      "id": "almagest_geometry/ch_09/notes",
+      "docname": "almagest_geometry/ch_09/notes",
+      "type": "chapter",
+      "title": "Chapter 9 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_09/notes.html",
+      "description": "Folio Provenance: Transcribed directly from J. L. Heiberg’s critical edition (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 30–31 (folios heiberg_1898_syntaxis_vol1_pt1:0040–0041).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "image_alt": "Chapter 9 · Notes",
+      "labels": [
+        "almagest-ch-09-notes"
+      ]
+    },
+    "almagest_geometry/ch_09/summary": {
+      "id": "almagest_geometry/ch_09/summary",
+      "docname": "almagest_geometry/ch_09/summary",
+      "type": "chapter",
+      "title": "Chapter 9 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_09/summary.html",
+      "description": "Chapter 9 (Heiberg I, pp. 30–31) forms the brief architectural hinge of Book I of the Almagest:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "image_alt": "Chapter 9 · Summary",
+      "labels": [
+        "almagest-ch-09-summary"
+      ]
+    },
+    "almagest_geometry/ch_10/el": {
+      "id": "almagest_geometry/ch_10/el",
+      "docname": "almagest_geometry/ch_10/el",
+      "type": "chapter",
+      "title": "ιʹ. Περὶ τῆς πηλικότητος τῶν ἐν τῷ κύκλῳ εὐθειῶν",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_10/el.html",
+      "description": "Πρὸς μὲν οὖν τὴν ἐξ ἑτοίμου χρῆσιν κανονικήν τινα μετὰ ταῦτα ἔκθεσιν ποιησόμεθα τῆς πηλικότητος αὐτῶν τὴν μὲν περίμετρον εἰς τξ̅ τμήματα διελόντες, παρατιθέντες δὲ τὰς ὑπὸ τὰς καθ’ ἡμιμοίριον παραυξήσεις τῶν περιφερειῶν ὑποτεινομένας…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_10/0042.g1.svg",
+      "image_alt": "Folio 0042 diagram (interactive vector)",
+      "labels": [
+        "unit-2-ptolemy-chords-el",
+        "almagest-ch-10-el"
+      ]
+    },
+    "almagest_geometry/ch_10/index": {
+      "id": "almagest_geometry/ch_10/index",
+      "docname": "almagest_geometry/ch_10/index",
+      "type": "chapter",
+      "title": "Chapter 10 · On the Magnitude of Chords in a Circle",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_10/",
+      "description": "For ease of practical use, then, we shall hereafter make a tabular exposition of the magnitudes of these chords, dividing the circumference into 360 parts and setting alongside the arcs increasing by half a degree the straight lines…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_10/0042.g1.svg",
+      "image_alt": "Folio 0042 diagram (interactive vector)",
+      "labels": [
+        "unit-2-ptolemy-chords-en",
+        "almagest-ch-10-en"
+      ]
+    },
+    "almagest_geometry/ch_10/notes": {
+      "id": "almagest_geometry/ch_10/notes",
+      "docname": "almagest_geometry/ch_10/notes",
+      "type": "chapter",
+      "title": "Chapter 10 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_10/notes.html",
+      "description": "In Euclid’s Elements IV.11, inscribing a regular pentagon in a given circle proceeds indirectly: one first constructs an auxiliary golden isosceles triangle (72^\\circ\\text{–}72^\\circ\\text{–}36^\\circ) outside the circle via Elements II.11…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_10/0042.g1.svg",
+      "image_alt": "Folio 0042 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-10-notes"
+      ]
+    },
+    "almagest_geometry/ch_10/summary": {
+      "id": "almagest_geometry/ch_10/summary",
+      "docname": "almagest_geometry/ch_10/summary",
+      "type": "chapter",
+      "title": "Chapter 10 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_10/summary.html",
+      "description": "Single-Circle Compass Construction of the Golden Decagon & Pentagon (pp. 31–35): In semicircle AB\\Gamma on diameter A\\Delta\\Gamma with \\Delta B \\perp A\\Gamma and E bisecting \\Delta\\Gamma, swinging EB = 30\\sqrt{5} onto \\Delta A at Z yields…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_10/0042.g1.svg",
+      "image_alt": "Folio 0042 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-10-summary"
+      ]
+    },
+    "almagest_geometry/ch_11/el": {
+      "id": "almagest_geometry/ch_11/el",
+      "docname": "almagest_geometry/ch_11/el",
+      "type": "chapter",
+      "title": "ιαʹ. Κανόνιον τῶν ἐν κύκλῳ εὐθειῶν",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_11/el.html",
+      "description": "ἑξηκοστῶν (τμήμ.)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "ιαʹ. Κανόνιον τῶν ἐν κύκλῳ εὐθειῶν",
+      "labels": [
+        "almagest-ch-11-el"
+      ]
+    },
+    "almagest_geometry/ch_11/index": {
+      "id": "almagest_geometry/ch_11/index",
+      "docname": "almagest_geometry/ch_11/index",
+      "type": "chapter",
+      "title": "Chapter 11 · Table of Chords in a Circle",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_11/",
+      "description": "Chords (parts; ′, ″)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 11 · Table of Chords in a Circle",
+      "labels": [
+        "almagest-ch-11-en"
+      ]
+    },
+    "almagest_geometry/ch_11/notes": {
+      "id": "almagest_geometry/ch_11/notes",
+      "docname": "almagest_geometry/ch_11/notes",
+      "type": "chapter",
+      "title": "Chapter 11 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_11/notes.html",
+      "description": "Primary Witness & Boundary: Transcribed directly from J. L. Heiberg, Claudii Ptolemaei Opera quae exstant omnia, Vol. I, Pars I (Syntaxis Mathematica, Leipzig: B. G. Teubner, 1898), pp. 48–63 (folios 0058–0073). The explanatory prose…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 11 · Notes",
+      "labels": [
+        "almagest-ch-11-notes"
+      ]
+    },
+    "almagest_geometry/ch_11/summary": {
+      "id": "almagest_geometry/ch_11/summary",
+      "docname": "almagest_geometry/ch_11/summary",
+      "type": "chapter",
+      "title": "Chapter 11 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_11/summary.html",
+      "description": "Table Organization: - Full extent: 0^\\circ 30' through 180^\\circ 00' in uniform half-degree increments (360 rows across 16 printed pages, folios 0058–0073, grouped into 8 classical 45-line panels). - Base parameters: Circle circumference…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 11 · Summary",
+      "labels": [
+        "almagest-ch-11-summary"
+      ]
+    },
+    "almagest_geometry/ch_12/el": {
+      "id": "almagest_geometry/ch_12/el",
+      "docname": "almagest_geometry/ch_12/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον ιβʹ · Περὶ τῆς μεταξὺ τῶν τροπικῶν περιφερείας",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_12/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 64–68).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig08_solar_declination_quadrant.svg",
+      "image_alt": "Κεφάλαιον ιβʹ · Περὶ τῆς μεταξὺ τῶν τροπικῶν περιφερείας",
+      "labels": [
+        "almagest-ch-12-el"
+      ]
+    },
+    "almagest_geometry/ch_12/index": {
+      "id": "almagest_geometry/ch_12/index",
+      "docname": "almagest_geometry/ch_12/index",
+      "type": "chapter",
+      "title": "Chapter 12 · On the Arc Between the Tropics",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_12/",
+      "description": "Now that the magnitudes of the straight lines in a circle have been set forth, the first thing, as we said, would be to demonstrate how much the oblique circle through the middle of the zodiacal signs is inclined to the equator—that is…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig08_solar_declination_quadrant.svg",
+      "image_alt": "Chapter 12 · On the Arc Between the Tropics",
+      "labels": [
+        "almagest-ch-12-en"
+      ]
+    },
+    "almagest_geometry/ch_12/notes": {
+      "id": "almagest_geometry/ch_12/notes",
+      "docname": "almagest_geometry/ch_12/notes",
+      "type": "chapter",
+      "title": "Chapter 12 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_12/notes.html",
+      "description": "Eratosthenes, Hipparchus, and Ptolemy: Ptolemy attributes the ratio \\frac{11}{83} to Eratosthenes (c. 276–194 BCE) and notes that Hipparchus also adopted it. In decimal degrees, \\frac{11}{83} \\times 360^\\circ \\approx 47.7108^\\circ, giving…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig08_solar_declination_quadrant.svg",
+      "image_alt": "Chapter 12 · Notes",
+      "labels": [
+        "almagest-ch-12-notes"
+      ]
+    },
+    "almagest_geometry/ch_12/summary": {
+      "id": "almagest_geometry/ch_12/summary",
+      "docname": "almagest_geometry/ch_12/summary",
+      "type": "chapter",
+      "title": "Chapter 12 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_12/summary.html",
+      "description": "Experimental Setup: - Location: Alexandria, Egypt (latitude \\varphi \\approx 30^\\circ 58'). - Instruments: Graduated meridian armillary ring and vertical quadrant plinth. - Target: Zenith distances z_{\\text{summer}} and z_{\\text{winter}}…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig08_solar_declination_quadrant.svg",
+      "image_alt": "Chapter 12 · Summary",
+      "labels": [
+        "almagest-ch-12-summary"
+      ]
+    },
+    "almagest_geometry/ch_13/el": {
+      "id": "almagest_geometry/ch_13/el",
+      "docname": "almagest_geometry/ch_13/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον ιγʹ · Προλαμβανόμενα εἰς τὰς σφαιρικὰς δείξεις",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_13/el.html",
+      "description": "Transcribed directly from J. L. Heiberg’s Teubner edition (Syntaxis Mathematica, Pars I, Leipzig, 1898, pp. 68–76).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig07_menelaus_planar_and_spherical.svg",
+      "image_alt": "Κεφάλαιον ιγʹ · Προλαμβανόμενα εἰς τὰς σφαιρικὰς δείξεις",
+      "labels": [
+        "unit-3-menelaus-sphaerica-el",
+        "almagest-ch-13-el"
+      ]
+    },
+    "almagest_geometry/ch_13/index": {
+      "id": "almagest_geometry/ch_13/index",
+      "docname": "almagest_geometry/ch_13/index",
+      "type": "chapter",
+      "title": "Chapter 13 · Preliminaries for Spherical Demonstrations",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_13/",
+      "description": "Since it follows next to demonstrate the individual magnitudes of the arcs cut off between the equator and the circle through the middle of the zodiacal signs along great circles described through the poles of the equator, we shall first…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig07_menelaus_planar_and_spherical.svg",
+      "image_alt": "Chapter 13 · Preliminaries for Spherical Demonstrations",
+      "labels": [
+        "unit-3-menelaus-sphaerica-en",
+        "almagest-ch-13-en"
+      ]
+    },
+    "almagest_geometry/ch_13/notes": {
+      "id": "almagest_geometry/ch_13/notes",
+      "docname": "almagest_geometry/ch_13/notes",
+      "type": "chapter",
+      "title": "Chapter 13 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_13/notes.html",
+      "description": "Modern spherical trigonometry relies on multiple triangle laws (spherical law of cosines, law of sines, Napier’s rules for right spherical triangles). Throughout Books I, II, and VIII of the Almagest, Ptolemy uses only a single spherical…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig07_menelaus_planar_and_spherical.svg",
+      "image_alt": "Chapter 13 · Notes",
+      "labels": [
+        "almagest-ch-13-notes"
+      ]
+    },
+    "almagest_geometry/ch_13/summary": {
+      "id": "almagest_geometry/ch_13/summary",
+      "docname": "almagest_geometry/ch_13/summary",
+      "type": "chapter",
+      "title": "Chapter 13 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_13/summary.html",
+      "description": "Planar Menelaus Sector Lemmas (Heiberg I, pp. 68–70): Drawing an auxiliary parallel establishes both compound ratios by composition (κατὰ σύνθεσιν) and by division (κατὰ διαίρεσιν):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig07_menelaus_planar_and_spherical.svg",
+      "image_alt": "Chapter 13 · Summary",
+      "labels": [
+        "almagest-ch-13-summary"
+      ]
+    },
+    "almagest_geometry/ch_14/el": {
+      "id": "almagest_geometry/ch_14/el",
+      "docname": "almagest_geometry/ch_14/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον ιδʹ · Περὶ τῶν μεταξὺ τοῦ ἰσημερινοῦ καὶ τοῦ λοξοῦ κύκλου περιφερειῶν",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_14/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 76–79).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_14/0086.g1.svg",
+      "image_alt": "Folio 0086 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-14-el"
+      ]
+    },
+    "almagest_geometry/ch_14/index": {
+      "id": "almagest_geometry/ch_14/index",
+      "docname": "almagest_geometry/ch_14/index",
+      "type": "chapter",
+      "title": "Chapter 14 · On the Arcs Between the Equator and the Ecliptic",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_14/",
+      "description": "Now that this theorem has been set forth in advance, we shall make the first demonstration of the proposed arcs as follows.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_14/0086.g1.svg",
+      "image_alt": "Folio 0086 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-14-en"
+      ]
+    },
+    "almagest_geometry/ch_14/notes": {
+      "id": "almagest_geometry/ch_14/notes",
+      "docname": "almagest_geometry/ch_14/notes",
+      "type": "chapter",
+      "title": "Chapter 14 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_14/notes.html",
+      "description": "Folio Provenance: Transcribed directly from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 76–79 (folios heiberg_1898_syntaxis_vol1_pt1:0086–0089).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_14/0086.g1.svg",
+      "image_alt": "Folio 0086 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-14-notes"
+      ]
+    },
+    "almagest_geometry/ch_14/summary": {
+      "id": "almagest_geometry/ch_14/summary",
+      "docname": "almagest_geometry/ch_14/summary",
+      "type": "chapter",
+      "title": "Chapter 14 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_14/summary.html",
+      "description": "Chapter 14 (Heiberg I, pp. 76–79) gives the first spherical astronomical application of the Menelaus Theorem (Chapter 13), determining the meridian arc of declination \\delta = H\\Theta between the celestial equator and the ecliptic as a…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_14/0086.g1.svg",
+      "image_alt": "Folio 0086 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-14-summary"
+      ]
+    },
+    "almagest_geometry/ch_15/el": {
+      "id": "almagest_geometry/ch_15/el",
+      "docname": "almagest_geometry/ch_15/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον ιεʹ · Κανόνιον λοξώσεως",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_15/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 80–81).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κεφάλαιον ιεʹ · Κανόνιον λοξώσεως",
+      "labels": [
+        "almagest-ch-15-el"
+      ]
+    },
+    "almagest_geometry/ch_15/index": {
+      "id": "almagest_geometry/ch_15/index",
+      "docname": "almagest_geometry/ch_15/index",
+      "type": "chapter",
+      "title": "Chapter 15 · Table of Obliquity (Declination)",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_15/",
+      "description": "Meridian Arc (Declination)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 15 · Table of Obliquity (Declination)",
+      "labels": [
+        "almagest-ch-15-en"
+      ]
+    },
+    "almagest_geometry/ch_15/notes": {
+      "id": "almagest_geometry/ch_15/notes",
+      "docname": "almagest_geometry/ch_15/notes",
+      "type": "chapter",
+      "title": "Chapter 15 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_15/notes.html",
+      "description": "Folio Provenance: Transcribed directly from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 80–81 (folios heiberg_1898_syntaxis_vol1_pt1:0090–0091), where the two-column table is typeset in landscape…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 15 · Notes",
+      "labels": [
+        "almagest-ch-15-notes"
+      ]
+    },
+    "almagest_geometry/ch_15/summary": {
+      "id": "almagest_geometry/ch_15/summary",
+      "docname": "almagest_geometry/ch_15/summary",
+      "type": "chapter",
+      "title": "Chapter 15 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_15/summary.html",
+      "description": "Chapter 15 (Heiberg I, pp. 80–81) presents the complete quadrant table mapping ecliptic longitude \\lambda \\in \\{1^\\circ, 2^\\circ, \\dots, 90^\\circ\\} (measured from the vernal or autumnal equinox) to the corresponding meridian arc of solar…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Chapter 15 · Summary",
+      "labels": [
+        "almagest-ch-15-summary"
+      ]
+    },
+    "almagest_geometry/ch_16/el": {
+      "id": "almagest_geometry/ch_16/el",
+      "docname": "almagest_geometry/ch_16/el",
+      "type": "chapter",
+      "title": "Κεφάλαιον ιϛʹ · Περὶ τῶν ἐπ’ ὀρθῆς τῆς σφαίρας ἀναφορῶν",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_16/el.html",
+      "description": "Ed. J. L. Heiberg (Syntaxis Mathematica, Pars I, Leipzig: B. G. Teubner, 1898, pp. 82–85).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_16/0092.g1.svg",
+      "image_alt": "Folio 0092 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-16-el"
+      ]
+    },
+    "almagest_geometry/ch_16/index": {
+      "id": "almagest_geometry/ch_16/index",
+      "docname": "almagest_geometry/ch_16/index",
+      "type": "chapter",
+      "title": "Chapter 16 · On Risings on the Right Sphere",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_16/",
+      "description": "Next it will be fitting to demonstrate also the magnitudes of the arcs of the equator cut off by the circles described through its poles and given segments of the oblique circle; for thus we shall have in how many equatorial time-degrees…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_16/0092.g1.svg",
+      "image_alt": "Folio 0092 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-16-en"
+      ]
+    },
+    "almagest_geometry/ch_16/notes": {
+      "id": "almagest_geometry/ch_16/notes",
+      "docname": "almagest_geometry/ch_16/notes",
+      "type": "chapter",
+      "title": "Chapter 16 · Notes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_16/notes.html",
+      "description": "Folio Provenance: Transcribed directly from J. L. Heiberg (Syntaxis Mathematica, Vol. I, Pars I, Leipzig: Teubner, 1898), pp. 82–85 (folios heiberg_1898_syntaxis_vol1_pt1:0092–0095), closing Book I (Κλαυδίου Πτολεμαίου μαθηματικῶν αʹ).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_16/0092.g1.svg",
+      "image_alt": "Folio 0092 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-16-notes"
+      ]
+    },
+    "almagest_geometry/ch_16/summary": {
+      "id": "almagest_geometry/ch_16/summary",
+      "docname": "almagest_geometry/ch_16/summary",
+      "type": "chapter",
+      "title": "Chapter 16 · Summary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/ch_16/summary.html",
+      "description": "Chapter 16 (Heiberg I, pp. 82–85) closes Book I of the Almagest by computing the equatorial right ascension \\alpha(\\lambda) corresponding to ecliptic longitude \\lambda—the exact time-degrees in which zodiacal arcs cross the meridian at…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/almagest_geometry/ch_16/0092.g1.svg",
+      "image_alt": "Folio 0092 diagram (interactive vector)",
+      "labels": [
+        "almagest-ch-16-summary"
+      ]
+    },
+    "almagest_geometry/concordance": {
+      "id": "almagest_geometry/concordance",
+      "docname": "almagest_geometry/concordance",
+      "type": "article",
+      "title": "Cross-Corpus Geometric Concordance",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/concordance.html",
+      "description": "Bidirectional mapping linking Claudius Ptolemy’s propositions in Almagest Book I and Planisphaerium to sister repositories across the GEOMETOR canon and to executable symbolic modules in geometor.ptolemy.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Cross-Corpus Geometric Concordance",
+      "labels": [
+        "ptolemy-concordance"
+      ]
+    },
+    "almagest_geometry/glossary": {
+      "id": "almagest_geometry/glossary",
+      "docname": "almagest_geometry/glossary",
+      "type": "article",
+      "title": "Greek & Latin Mathematical Glossary",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/glossary.html",
+      "description": "Technical mathematical and astronomical lexicon for Almagest Book I and Planisphaerium.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Greek & Latin Mathematical Glossary",
+      "labels": [
+        "ptolemy-glossary",
+        "term-syntaxis-mathematike",
+        "term-tmema",
+        "term-moira",
+        "term-hexekoston",
+        "term-eutheia-hypoteinousa",
+        "term-akron-kai-meson-logon",
+        "term-tetragonon-eggegrammenon",
+        "term-dia-ton-grammon",
+        "term-kata-synthesin",
+        "term-kata-diairesin",
+        "term-loxosis",
+        "term-planisphaerium",
+        "term-circulus-declivis",
+        "term-subcontraria-sectio",
+        "term-almucantar"
+      ]
+    },
+    "almagest_geometry/index": {
+      "id": "almagest_geometry/index",
+      "docname": "almagest_geometry/index",
+      "type": "book",
+      "title": "The Almagest",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/",
+      "subtitle": "Syntaxis Mathematica, Book I — Claudius Ptolemy (ed. J. L. Heiberg, 1898)",
+      "description": "Ptolemy’s foundational treatise on spherical cosmology, sexagesimal chord trigonometry, regular decagon and pentagon construction, Ptolemy’s Theorem on cyclic quadrilaterals, chord difference and half-arc lemmas, and spherical Menelaus…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "image_alt": "The Almagest",
+      "facets": {
+        "author": "Claudius Ptolemy",
+        "year": "150",
+        "year_sort": 150,
+        "year_label": "ca. 150 CE",
+        "year_display": "ca. 150 CE",
+        "edition_year": "1898"
+      },
+      "labels": [
+        "almagest-geometry-codex"
+      ]
+    },
+    "almagest_geometry/people/apollonius": {
+      "id": "almagest_geometry/people/apollonius",
+      "docname": "almagest_geometry/people/apollonius",
+      "type": "person",
+      "title": "Apollonius",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/apollonius.html",
+      "description": "Apollonius of Perga (Ἀπολλώνιος ὁ Περγαῖος, c. 240 – c. 190 BCE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Apollonius",
+      "facets": {
+        "death_year": "-190",
+        "death_year_sort": -190,
+        "death_label": "190 BC",
+        "lifespan": "Ἀπολλώνιος ὁ Περγαῖος, c. 240 – c. 190 BCE",
+        "site_url": "https://geometor.github.io/apollonius/",
+        "github_url": "https://github.com/geometor/apollonius"
+      },
+      "labels": [
+        "person-apollonius"
+      ]
+    },
+    "almagest_geometry/people/archimedes": {
+      "id": "almagest_geometry/people/archimedes",
+      "docname": "almagest_geometry/people/archimedes",
+      "type": "person",
+      "title": "Archimedes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/archimedes.html",
+      "description": "Archimedes of Syracuse (Ἀρχιμήδης, c. 287 – 212 BCE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Archimedes",
+      "facets": {
+        "death_year": "-212",
+        "death_year_sort": -212,
+        "death_label": "212 BC",
+        "lifespan": "Ἀρχιμήδης, c. 287 – 212 BCE",
+        "site_url": "https://geometor.github.io/archimedes/",
+        "github_url": "https://github.com/geometor/archimedes"
+      },
+      "labels": [
+        "person-archimedes"
+      ]
+    },
+    "almagest_geometry/people/aristotle": {
+      "id": "almagest_geometry/people/aristotle",
+      "docname": "almagest_geometry/people/aristotle",
+      "type": "person",
+      "title": "Aristotle",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/aristotle.html",
+      "description": "Aristotle of Stagira (Ἀριστοτέλης, 384 – 322 BCE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Aristotle",
+      "facets": {
+        "death_year": "-322",
+        "death_year_sort": -322,
+        "death_label": "322 BC",
+        "lifespan": "Ἀριστοτέλης, 384 – 322 BCE",
+        "site_url": "https://geometor.github.io/aristotle/",
+        "github_url": "https://github.com/geometor/aristotle"
+      },
+      "labels": [
+        "person-aristotle"
+      ]
+    },
+    "almagest_geometry/people/brahmagupta": {
+      "id": "almagest_geometry/people/brahmagupta",
+      "docname": "almagest_geometry/people/brahmagupta",
+      "type": "person",
+      "title": "Brahmagupta",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/brahmagupta.html",
+      "description": "Brahmagupta (c. 598 – c. 668 CE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Brahmagupta",
+      "facets": {
+        "death_year": "668",
+        "death_year_sort": 668,
+        "death_label": "668",
+        "lifespan": "c. 598 – c. 668 CE"
+      },
+      "labels": [
+        "person-brahmagupta"
+      ]
+    },
+    "almagest_geometry/people/casey": {
+      "id": "almagest_geometry/people/casey",
+      "docname": "almagest_geometry/people/casey",
+      "type": "person",
+      "title": "Casey",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/casey.html",
+      "description": "John Casey (1820 – 1891)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Casey",
+      "facets": {
+        "death_year": "1891",
+        "death_year_sort": 1891,
+        "death_label": "1891",
+        "lifespan": "1820 – 1891",
+        "site_url": "https://geometor.github.io/casey/",
+        "github_url": "https://github.com/geometor/casey"
+      },
+      "labels": [
+        "person-casey"
+      ]
+    },
+    "almagest_geometry/people/commandino": {
+      "id": "almagest_geometry/people/commandino",
+      "docname": "almagest_geometry/people/commandino",
+      "type": "person",
+      "title": "Commandino",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/commandino.html",
+      "description": "Federico Commandino (1509 – 1575)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Commandino",
+      "facets": {
+        "death_year": "1575",
+        "death_year_sort": 1575,
+        "death_label": "1575",
+        "lifespan": "1509 – 1575"
+      },
+      "labels": [
+        "person-commandino"
+      ]
+    },
+    "almagest_geometry/people/eratosthenes": {
+      "id": "almagest_geometry/people/eratosthenes",
+      "docname": "almagest_geometry/people/eratosthenes",
+      "type": "person",
+      "title": "Eratosthenes",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/eratosthenes.html",
+      "description": "Eratosthenes of Cyrene (Ἐρατοσθένης, c. 276 – c. 194 BCE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Eratosthenes",
+      "facets": {
+        "death_year": "-194",
+        "death_year_sort": -194,
+        "death_label": "194 BC",
+        "lifespan": "Ἐρατοσθένης, c. 276 – c. 194 BCE"
+      },
+      "labels": [
+        "person-eratosthenes"
+      ]
+    },
+    "almagest_geometry/people/euclid": {
+      "id": "almagest_geometry/people/euclid",
+      "docname": "almagest_geometry/people/euclid",
+      "type": "person",
+      "title": "Euclid",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/euclid.html",
+      "description": "Euclid of Alexandria (Εὐκλείδης, fl. c. 300 BCE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Euclid",
+      "facets": {
+        "death_year": "-300",
+        "death_year_sort": -300,
+        "death_label": "300 BC",
+        "lifespan": "Εὐκλείδης, fl. c. 300 BCE",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid"
+      ]
+    },
+    "almagest_geometry/people/halma": {
+      "id": "almagest_geometry/people/halma",
+      "docname": "almagest_geometry/people/halma",
+      "type": "person",
+      "title": "Halma",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/halma.html",
+      "description": "Nicolas B. Halma (1755 – 1828)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Halma",
+      "facets": {
+        "death_year": "1828",
+        "death_year_sort": 1828,
+        "death_label": "1828",
+        "lifespan": "1755 – 1828"
+      },
+      "labels": [
+        "person-halma"
+      ]
+    },
+    "almagest_geometry/people/heiberg": {
+      "id": "almagest_geometry/people/heiberg",
+      "docname": "almagest_geometry/people/heiberg",
+      "type": "person",
+      "title": "Heiberg",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/heiberg.html",
+      "description": "Johan Ludvig Heiberg (1854 – 1928)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Heiberg",
+      "facets": {
+        "death_year": "1928",
+        "death_year_sort": 1928,
+        "death_label": "1928",
+        "lifespan": "1854 – 1928"
+      },
+      "labels": [
+        "person-heiberg"
+      ]
+    },
+    "almagest_geometry/people/hermann": {
+      "id": "almagest_geometry/people/hermann",
+      "docname": "almagest_geometry/people/hermann",
+      "type": "person",
+      "title": "Hermann",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/hermann.html",
+      "description": "Hermann of Carinthia (Hermannus Secundus, c. 1100 – c. 1160 CE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Hermann",
+      "facets": {
+        "death_year": "1160",
+        "death_year_sort": 1160,
+        "death_label": "1160",
+        "lifespan": "Hermannus Secundus, c. 1100 – c. 1160 CE"
+      },
+      "labels": [
+        "person-hermann"
+      ]
+    },
+    "almagest_geometry/people/hipparchus": {
+      "id": "almagest_geometry/people/hipparchus",
+      "docname": "almagest_geometry/people/hipparchus",
+      "type": "person",
+      "title": "Hipparchus",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/hipparchus.html",
+      "description": "Hipparchus of Nicaea (Ἵππαρχος ὁ Νικαεύς, c. 190 – c. 120 BCE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Hipparchus",
+      "facets": {
+        "death_year": "-120",
+        "death_year_sort": -120,
+        "death_label": "120 BC",
+        "lifespan": "Ἵππαρχος ὁ Νικαεύς, c. 190 – c. 120 BCE"
+      },
+      "labels": [
+        "person-hipparchus"
+      ]
+    },
+    "almagest_geometry/people/index": {
+      "id": "almagest_geometry/people/index",
+      "docname": "almagest_geometry/people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "ptolemy-persons",
+        "persons"
+      ]
+    },
+    "almagest_geometry/people/manitius": {
+      "id": "almagest_geometry/people/manitius",
+      "docname": "almagest_geometry/people/manitius",
+      "type": "person",
+      "title": "Manitius",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/manitius.html",
+      "description": "Karl Manitius (1848 – 1921)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Manitius",
+      "facets": {
+        "death_year": "1921",
+        "death_year_sort": 1921,
+        "death_label": "1921",
+        "lifespan": "1848 – 1921"
+      },
+      "labels": [
+        "person-manitius"
+      ]
+    },
+    "almagest_geometry/people/maslama": {
+      "id": "almagest_geometry/people/maslama",
+      "docname": "almagest_geometry/people/maslama",
+      "type": "person",
+      "title": "Maslama",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/maslama.html",
+      "description": "Maslama al-Majrītī (c. 950 – 1007 CE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Maslama",
+      "facets": {
+        "death_year": "1007",
+        "death_year_sort": 1007,
+        "death_label": "1007",
+        "lifespan": "c. 950 – 1007 CE"
+      },
+      "labels": [
+        "person-maslama"
+      ]
+    },
+    "almagest_geometry/people/menelaus": {
+      "id": "almagest_geometry/people/menelaus",
+      "docname": "almagest_geometry/people/menelaus",
+      "type": "person",
+      "title": "Menelaus",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/menelaus.html",
+      "description": "Menelaus of Alexandria (Μενέλαος ὁ Ἀλεξανδρεύς, c. 70 – 140 CE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Menelaus",
+      "facets": {
+        "death_year": "140",
+        "death_year_sort": 140,
+        "death_label": "140",
+        "lifespan": "Μενέλαος ὁ Ἀλεξανδρεύς, c. 70 – 140 CE",
+        "site_url": "https://geometor.github.io/menelaus/",
+        "github_url": "https://github.com/geometor/menelaus"
+      },
+      "labels": [
+        "person-menelaus"
+      ]
+    },
+    "almagest_geometry/people/ptolemy": {
+      "id": "almagest_geometry/people/ptolemy",
+      "docname": "almagest_geometry/people/ptolemy",
+      "type": "person",
+      "title": "Ptolemy",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/ptolemy.html",
+      "description": "Claudius Ptolemy (Κλαύδιος Πτολεμαῖος, c. 100 – c. 170 CE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Ptolemy",
+      "facets": {
+        "death_year": "170",
+        "death_year_sort": 170,
+        "death_label": "170",
+        "lifespan": "Κλαύδιος Πτολεμαῖος, c. 100 – c. 170 CE",
+        "site_url": "https://geometor.github.io/ptolemy/",
+        "github_url": "https://github.com/geometor/ptolemy"
+      },
+      "labels": [
+        "person-ptolemy"
+      ]
+    },
+    "almagest_geometry/people/syrus": {
+      "id": "almagest_geometry/people/syrus",
+      "docname": "almagest_geometry/people/syrus",
+      "type": "person",
+      "title": "Syrus",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/syrus.html",
+      "description": "Syrus (Σύρος, fl. mid-2nd century CE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Syrus",
+      "facets": {
+        "lifespan": "Σύρος, fl. mid-2nd century CE"
+      },
+      "labels": [
+        "person-syrus"
+      ]
+    },
+    "almagest_geometry/people/theodosius": {
+      "id": "almagest_geometry/people/theodosius",
+      "docname": "almagest_geometry/people/theodosius",
+      "type": "person",
+      "title": "Theodosius",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/people/theodosius.html",
+      "description": "Theodosius of Bithynia (Θεοδόσιος, c. 160 – c. 90 BCE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Theodosius",
+      "facets": {
+        "death_year": "-160",
+        "death_year_sort": -160,
+        "death_label": "160 BC",
+        "lifespan": "Θεοδόσιος, c. 160 – c. 90 BCE"
+      },
+      "labels": [
+        "person-theodosius"
+      ]
+    },
+    "almagest_geometry/title-el": {
+      "id": "almagest_geometry/title-el",
+      "docname": "almagest_geometry/title-el",
+      "type": "book_title",
+      "title": "Κλαυδίου Πτολεμαίου Μαθηματικὴ Σύνταξις αʹ",
+      "url": "https://geometor.github.io/ptolemy/almagest_geometry/title-el.html",
+      "subtitle": "Τὸ Πρῶτον Βιβλίον τῆς Μαθηματικῆς Συντάξεως (ed. J. L. Heiberg, 1898)",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Κλαυδίου Πτολεμαίου Μαθηματικὴ Σύνταξις αʹ",
+      "facets": {
+        "author": "Κλαύδιος Πτολεμαῖος"
+      },
+      "labels": [
+        "almagest-geometry-title-el"
+      ]
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Symbolic Demonstrations",
+      "url": "https://geometor.github.io/ptolemy/demos/",
+      "description": "Executable pure-symbolic Python demonstrations (Model(…, auto_intersect=False)) verifying every geometric construction and algebraic identity in Almagest Book I and Planisphaerium with zero floating-point coordinates.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Symbolic Demonstrations"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Claudius Ptolemy",
+      "url": "https://geometor.github.io/ptolemy/",
+      "description": "Claudius Ptolemy (c. 100 – c. 170 CE) forged the mathematical language of spherical astronomy, chord trigonometry, and conformal map projection in second-century Alexandria. This archive presents the geometric heart of his Almagest (Book…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Claudius Ptolemy Medallion"
+    },
+    "modules/api/geometor/ptolemy/__main__/index": {
+      "id": "modules/api/geometor/ptolemy/__main__/index",
+      "docname": "modules/api/geometor/ptolemy/__main__/index",
+      "type": "article",
+      "title": "geometor.ptolemy.__main__",
+      "url": "https://geometor.github.io/ptolemy/modules/api/geometor/ptolemy/__main__/",
+      "description": "Command-line summary runner for geometor.ptolemy.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "geometor.ptolemy.__main__"
+    },
+    "modules/api/geometor/ptolemy/cyclic_quadrilateral/index": {
+      "id": "modules/api/geometor/ptolemy/cyclic_quadrilateral/index",
+      "docname": "modules/api/geometor/ptolemy/cyclic_quadrilateral/index",
+      "type": "article",
+      "title": "geometor.ptolemy.cyclic_quadrilateral",
+      "url": "https://geometor.github.io/ptolemy/modules/api/geometor/ptolemy/cyclic_quadrilateral/",
+      "description": "Exact symbolic construction & proof of Ptolemy’s Theorem on Cyclic Quadrilaterals.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "geometor.ptolemy.cyclic_quadrilateral"
+    },
+    "modules/api/geometor/ptolemy/menelaus_sphaerica/index": {
+      "id": "modules/api/geometor/ptolemy/menelaus_sphaerica/index",
+      "docname": "modules/api/geometor/ptolemy/menelaus_sphaerica/index",
+      "type": "article",
+      "title": "geometor.ptolemy.menelaus_sphaerica",
+      "url": "https://geometor.github.io/ptolemy/modules/api/geometor/ptolemy/menelaus_sphaerica/",
+      "description": "Exact symbolic Planar & Spherical Menelaus Lemmas (Almagest Book I, Chs. 13-14).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "geometor.ptolemy.menelaus_sphaerica"
+    },
+    "modules/api/geometor/ptolemy/pentagon_chords/index": {
+      "id": "modules/api/geometor/ptolemy/pentagon_chords/index",
+      "docname": "modules/api/geometor/ptolemy/pentagon_chords/index",
+      "type": "article",
+      "title": "geometor.ptolemy.pentagon_chords",
+      "url": "https://geometor.github.io/ptolemy/modules/api/geometor/ptolemy/pentagon_chords/",
+      "description": "Exact symbolic construction of Ptolemy’s Golden Pentagon-Decagon & Sexagesimal Chords.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "geometor.ptolemy.pentagon_chords"
+    },
+    "modules/api/geometor/ptolemy/sphinx_ext/index": {
+      "id": "modules/api/geometor/ptolemy/sphinx_ext/index",
+      "docname": "modules/api/geometor/ptolemy/sphinx_ext/index",
+      "type": "article",
+      "title": "geometor.ptolemy.sphinx_ext",
+      "url": "https://geometor.github.io/ptolemy/modules/api/geometor/ptolemy/sphinx_ext/",
+      "description": "Runtime Sphinx & photon-platform/publish integration for GEOMETOR Ptolemy.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "geometor.ptolemy.sphinx_ext"
+    },
+    "modules/api/geometor/ptolemy/stereographic/index": {
+      "id": "modules/api/geometor/ptolemy/stereographic/index",
+      "docname": "modules/api/geometor/ptolemy/stereographic/index",
+      "type": "article",
+      "title": "geometor.ptolemy.stereographic",
+      "url": "https://geometor.github.io/ptolemy/modules/api/geometor/ptolemy/stereographic/",
+      "description": "Exact symbolic 3D-to-2D Stereographic Projection & Astrolabe Geometry (Planisphaerium).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "geometor.ptolemy.stereographic"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/ptolemy/modules/",
+      "description": "The geometor.ptolemy Python package provides 100% exact symbolic SymPy and geometor.model constructions, closed-form radical chord tables, sexagesimal base-60 arithmetic, Menelaus spherical transversal verifiers, and stereographic…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Modules",
+      "labels": [
+        "ptolemy-modules"
+      ]
+    },
+    "planisphaerium/index": {
+      "id": "planisphaerium/index",
+      "docname": "planisphaerium/index",
+      "type": "book",
+      "title": "Planisphere",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/",
+      "subtitle": "Stereographic Projection & Astrolabe Geometry — Claudius Ptolemy (ed. Heiberg)",
+      "description": "Ptolemy’s foundational treatise on stereographic projection of the celestial sphere onto the equatorial plane, conformal circle preservation, and the mathematical geometry of the planispheric astrolabe.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Planisphere",
+      "facets": {
+        "author": "Claudius Ptolemy",
+        "year": "150",
+        "year_sort": 150,
+        "year_label": "ca. 150 CE",
+        "year_display": "ca. 150 CE",
+        "edition_year": "1907"
+      },
+      "labels": [
+        "planisphaerium-codex"
+      ]
+    },
+    "planisphaerium/prop_01/index": {
+      "id": "planisphaerium/prop_01/index",
+      "docname": "planisphaerium/prop_01/index",
+      "type": "section",
+      "title": "Section 1 · Stereographic Projection of Equator, Tropics & Ecliptic",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_01/",
+      "description": "Since it is possible, O Syrus (Jesure), and frequently necessary, that the circles occurring upon the solid sphere be represented in a flat plane just as if it actually were flat, it seemed advisable in the truth of science that one who…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 1 · Stereographic Projection of Equator, Tropics & Ecliptic",
+      "labels": [
+        "unit-4-planisphaerium-en",
+        "planisphaerium-prop-01-en"
+      ]
+    },
+    "planisphaerium/prop_01/la": {
+      "id": "planisphaerium/prop_01/la",
+      "docname": "planisphaerium/prop_01/la",
+      "type": "section",
+      "title": "§1 · Principium Repraesentationis Planae",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_01/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 227–230).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "§1 · Principium Repraesentationis Planae",
+      "labels": [
+        "unit-4-planisphaerium-la",
+        "planisphaerium-prop-01-la"
+      ]
+    },
+    "planisphaerium/prop_01/notes": {
+      "id": "planisphaerium/prop_01/notes",
+      "docname": "planisphaerium/prop_01/notes",
+      "type": "section",
+      "title": "Section 1 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_01/notes.html",
+      "description": "Unlike the Almagest, no Greek manuscript of Ptolemy’s Planisphaerium (Ἅπλωσις ἐπιφανείας σφαίρας) has survived. Translated into Arabic in ninth-century Baghdad and revised with astrolabe chapters around 1000 CE in Córdoba by Maslama…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 1 · Notes",
+      "labels": [
+        "planisphaerium-prop-01-notes"
+      ]
+    },
+    "planisphaerium/prop_01/summary": {
+      "id": "planisphaerium/prop_01/summary",
+      "docname": "planisphaerium/prop_01/summary",
+      "type": "section",
+      "title": "Section 1 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_01/summary.html",
+      "description": "The South-Pole Stereographic Projection: - Center of projection: The South Celestial Pole S = (0, 0, -R) on the sphere S^2. - Projection plane: The equatorial plane Z = 0, centered at the North Celestial Pole e = (0, 0, 0). - Ray mapping…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 1 · Summary",
+      "labels": [
+        "planisphaerium-prop-01-summary"
+      ]
+    },
+    "planisphaerium/prop_02/index": {
+      "id": "planisphaerium/prop_02/index",
+      "docname": "planisphaerium/prop_02/index",
+      "type": "section",
+      "title": "Section 2 · The Horizon & Division of Equator and Zodiac",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_02/",
+      "description": "Every horizon will next be designated just as we designated the oblique circle—not only because it bisects the equinoctial circle, but also because it potentially bisects the zodiac; by which I mean that it must be designated through…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 2 · The Horizon & Division of Equator and Zodiac",
+      "labels": [
+        "planisphaerium-prop-02-en"
+      ]
+    },
+    "planisphaerium/prop_02/la": {
+      "id": "planisphaerium/prop_02/la",
+      "docname": "planisphaerium/prop_02/la",
+      "type": "section",
+      "title": "§2 · Designatio Orizontis",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_02/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 230–231).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "§2 · Designatio Orizontis",
+      "labels": [
+        "planisphaerium-prop-02-la"
+      ]
+    },
+    "planisphaerium/prop_02/notes": {
+      "id": "planisphaerium/prop_02/notes",
+      "docname": "planisphaerium/prop_02/notes",
+      "type": "section",
+      "title": "Section 2 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_02/notes.html",
+      "description": "The Astrolabe Tympan: In classical and medieval astrolabes, removable plates (tympana or safā’ih) were engraved for specific terrestrial latitudes \\varphi. The dominant circular arc on each plate is the local Horizon (circulus finitor)…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 2 · Notes",
+      "labels": [
+        "planisphaerium-prop-02-notes"
+      ]
+    },
+    "planisphaerium/prop_02/summary": {
+      "id": "planisphaerium/prop_02/summary",
+      "docname": "planisphaerium/prop_02/summary",
+      "type": "section",
+      "title": "Section 2 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_02/summary.html",
+      "description": "Horizon Representation on the Astrolabe: - The local horizon for observer latitude \\varphi is an inclined great circle on the celestial sphere whose pole is the Zenith. - Like the oblique ecliptic, the projected horizon cuts the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 2 · Summary",
+      "labels": [
+        "planisphaerium-prop-02-summary"
+      ]
+    },
+    "planisphaerium/prop_03/index": {
+      "id": "planisphaerium/prop_03/index",
+      "docname": "planisphaerium/prop_03/index",
+      "type": "section",
+      "title": "Section 3 · Inclined Great Circles & Ecliptic Diameters",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_03/",
+      "description": "We next designate another circle inclined to the equinoctial circle in place of the horizon, such that it bisects only the equinoctial; whence it is necessary that the two points where this circle and the zodiac intersect each other be…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 3 · Inclined Great Circles & Ecliptic Diameters",
+      "labels": [
+        "planisphaerium-prop-03-en"
+      ]
+    },
+    "planisphaerium/prop_03/la": {
+      "id": "planisphaerium/prop_03/la",
+      "docname": "planisphaerium/prop_03/la",
+      "type": "section",
+      "title": "§3 · Circulus Declivis Loco Orizontis",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_03/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 231–232).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "§3 · Circulus Declivis Loco Orizontis",
+      "labels": [
+        "planisphaerium-prop-03-la"
+      ]
+    },
+    "planisphaerium/prop_03/notes": {
+      "id": "planisphaerium/prop_03/notes",
+      "docname": "planisphaerium/prop_03/notes",
+      "type": "section",
+      "title": "Section 3 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_03/notes.html",
+      "description": "Euclid III.35 as an Inversive Invariant: Ptolemy’s reliance on Eucl. III.35 (ae \\cdot eg = he \\cdot et) illustrates how classical Greek geometers handled the power of a point with respect to a circle. In the modern theory of circle…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 3 · Notes",
+      "labels": [
+        "planisphaerium-prop-03-notes"
+      ]
+    },
+    "planisphaerium/prop_03/summary": {
+      "id": "planisphaerium/prop_03/summary",
+      "docname": "planisphaerium/prop_03/summary",
+      "type": "section",
+      "title": "Section 3 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_03/summary.html",
+      "description": "Circle-Intersection Power of a Point: - In circle hatg (the horizon), chords ag and ht intersect at center e. - By Euclid III.35, ae \\cdot eg = he \\cdot et. - Since a, b, g, d are on the equatorial circle around center e, the equatorial…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 3 · Summary",
+      "labels": [
+        "planisphaerium-prop-03-summary"
+      ]
+    },
+    "planisphaerium/prop_04/index": {
+      "id": "planisphaerium/prop_04/index",
+      "docname": "planisphaerium/prop_04/index",
+      "type": "section",
+      "title": "Section 4 · Circular Inversion & Astrolabe Radii from the Almagest",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_04/",
+      "description": "These things having been established, we must now consider the ratio of the semidiameters of the parallel circles designated",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 4 · Circular Inversion & Astrolabe Radii from the Almagest",
+      "labels": [
+        "planisphaerium-prop-04-en"
+      ]
+    },
+    "planisphaerium/prop_04/la": {
+      "id": "planisphaerium/prop_04/la",
+      "docname": "planisphaerium/prop_04/la",
+      "type": "section",
+      "title": "§4 · Proportio Semidiametrorum Equidistantium Circulorum",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_04/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 232–235).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "§4 · Proportio Semidiametrorum Equidistantium Circulorum",
+      "labels": [
+        "planisphaerium-prop-04-la"
+      ]
+    },
+    "planisphaerium/prop_04/notes": {
+      "id": "planisphaerium/prop_04/notes",
+      "docname": "planisphaerium/prop_04/notes",
+      "type": "section",
+      "title": "Section 4 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_04/notes.html",
+      "description": "Explicit Cross-Reference to the Almagest: Ptolemy’s explicit phrase on page 234, line 16—quemadmodum in Almagesti constitutum est (“as was established in the Almagest”)—provides crucial internal evidence directly linking the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 4 · Notes",
+      "labels": [
+        "planisphaerium-prop-04-notes"
+      ]
+    },
+    "planisphaerium/prop_04/summary": {
+      "id": "planisphaerium/prop_04/summary",
+      "docname": "planisphaerium/prop_04/summary",
+      "type": "section",
+      "title": "Section 4 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_04/summary.html",
+      "description": "The Inversion Law for Parallels: For any parallel at declination \\pm \\delta, the stereographic radii from the South Pole satisfy:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 4 · Summary",
+      "labels": [
+        "planisphaerium-prop-04-summary"
+      ]
+    },
+    "planisphaerium/prop_05/index": {
+      "id": "planisphaerium/prop_05/index",
+      "docname": "planisphaerium/prop_05/index",
+      "type": "section",
+      "title": "Section 5 · Parallel Circles at 30° from the Tropics",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_05/",
+      "description": "Next we set each of the arcs gh and gt to 20^\\circ 30' 9'', which is the distance between the equinoctial circle and the parallels thirty degrees along the zodiac below the tropic points. Then arc bt will be 110^\\circ 30' 9'', the chord…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 5 · Parallel Circles at 30° from the Tropics",
+      "labels": [
+        "planisphaerium-prop-05-en"
+      ]
+    },
+    "planisphaerium/prop_05/la": {
+      "id": "planisphaerium/prop_05/la",
+      "docname": "planisphaerium/prop_05/la",
+      "type": "section",
+      "title": "§5 · Paralleli per Trigenos Gradus Zodiaci",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_05/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, p. 235).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "§5 · Paralleli per Trigenos Gradus Zodiaci",
+      "labels": [
+        "planisphaerium-prop-05-la"
+      ]
+    },
+    "planisphaerium/prop_05/notes": {
+      "id": "planisphaerium/prop_05/notes",
+      "docname": "planisphaerium/prop_05/notes",
+      "type": "section",
+      "title": "Section 5 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_05/notes.html",
+      "description": "Almagest I.15 Declination: The value \\delta = 20^\\circ 30' 9'' matches Ptolemy’s Table of Obliquity in Almagest I.15 for 60^\\circ from the vernal equinox (or 30^\\circ from the solstitial points), marking the parallels through the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 5 · Notes",
+      "labels": [
+        "planisphaerium-prop-05-notes"
+      ]
+    },
+    "planisphaerium/prop_05/summary": {
+      "id": "planisphaerium/prop_05/summary",
+      "docname": "planisphaerium/prop_05/summary",
+      "type": "section",
+      "title": "Section 5 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_05/summary.html",
+      "description": "Using the inversion law r(-\\delta)/60 = 60/r(+\\delta) = \\operatorname{crd}(90^\\circ+\\delta)/\\operatorname{crd}(90^\\circ-\\delta) for the parallels at zodiacal longitude \\lambda = 60^\\circ (declination \\delta = 20^\\circ 30' 9''):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 5 · Summary",
+      "labels": [
+        "planisphaerium-prop-05-summary"
+      ]
+    },
+    "planisphaerium/prop_06/index": {
+      "id": "planisphaerium/prop_06/index",
+      "docname": "planisphaerium/prop_06/index",
+      "type": "section",
+      "title": "Section 6 · Parallel Circles at 60° from the Tropics",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_06/",
+      "description": "No differently, if we set each of the arcs gh and gt to 11^\\circ 39' 59'', which is the distance between the equinoctial circle and the parallels sixty degrees below the tropic points, the whole arc bt will be 101^\\circ 39' 59'', its…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 6 · Parallel Circles at 60° from the Tropics",
+      "labels": [
+        "planisphaerium-prop-06-en"
+      ]
+    },
+    "planisphaerium/prop_06/la": {
+      "id": "planisphaerium/prop_06/la",
+      "docname": "planisphaerium/prop_06/la",
+      "type": "section",
+      "title": "§6 · Paralleli per Sexagenos Gradus Zodiaci",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_06/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 235–236).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "§6 · Paralleli per Sexagenos Gradus Zodiaci",
+      "labels": [
+        "planisphaerium-prop-06-la"
+      ]
+    },
+    "planisphaerium/prop_06/notes": {
+      "id": "planisphaerium/prop_06/notes",
+      "docname": "planisphaerium/prop_06/notes",
+      "type": "section",
+      "title": "Section 6 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_06/notes.html",
+      "description": "Declination at 30° from the Equinoxes: The arc 11^\\circ 39' 59'' comes from Ptolemy’s Almagest I.15 declination table at \\lambda = 30^\\circ (the boundaries between Aries/Taurus, Virgo/Libra, Aquarius/Pisces, and Scorpio/Sagittarius). Its…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 6 · Notes",
+      "labels": [
+        "planisphaerium-prop-06-notes"
+      ]
+    },
+    "planisphaerium/prop_06/summary": {
+      "id": "planisphaerium/prop_06/summary",
+      "docname": "planisphaerium/prop_06/summary",
+      "type": "section",
+      "title": "Section 6 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_06/summary.html",
+      "description": "Applying the inversion relation to the parallels at zodiacal longitude \\lambda = 30^\\circ from the equinoxes (i.e., 60^\\circ below the solstices), where \\delta = 11^\\circ 39' 59'':",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 6 · Summary",
+      "labels": [
+        "planisphaerium-prop-06-summary"
+      ]
+    },
+    "planisphaerium/prop_07/index": {
+      "id": "planisphaerium/prop_07/index",
+      "docname": "planisphaerium/prop_07/index",
+      "type": "section",
+      "title": "Section 7 · The Horizon Circle for the Clime of Rhodes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_07/",
+      "description": "And if we set each of the arcs gh and gt to 54^\\circ, which is the distance from the equinoctial of the parallels touched by the horizon in the clime of Rhodes—which clime we take by way of example in the corporeal sphere—arc bt will…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 7 · The Horizon Circle for the Clime of Rhodes",
+      "labels": [
+        "planisphaerium-prop-07-en"
+      ]
+    },
+    "planisphaerium/prop_07/la": {
+      "id": "planisphaerium/prop_07/la",
+      "docname": "planisphaerium/prop_07/la",
+      "type": "section",
+      "title": "§7 · Orizon in Climate Rhodos",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_07/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, p. 236).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "§7 · Orizon in Climate Rhodos",
+      "labels": [
+        "planisphaerium-prop-07-la"
+      ]
+    },
+    "planisphaerium/prop_07/notes": {
+      "id": "planisphaerium/prop_07/notes",
+      "docname": "planisphaerium/prop_07/notes",
+      "type": "section",
+      "title": "Section 7 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_07/notes.html",
+      "description": "The Fourth Clime (Rhodes): Following the standard Hellenistic geographical convention used in Almagest II.6 and II.8 (the parallel through Rhodes at \\varphi = 36^\\circ, corresponding to a longest day of 14\\frac{1}{2} equinoctial hours)…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 7 · Notes",
+      "labels": [
+        "planisphaerium-prop-07-notes"
+      ]
+    },
+    "planisphaerium/prop_07/summary": {
+      "id": "planisphaerium/prop_07/summary",
+      "docname": "planisphaerium/prop_07/summary",
+      "type": "section",
+      "title": "Section 7 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_07/summary.html",
+      "description": "For a terrestrial latitude \\varphi = 36^\\circ (the parallel of Rhodes), the horizon is a great circle touching the circumpolar parallels at declination \\pm (90^\\circ - \\varphi) = \\pm 54^\\circ:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "image_alt": "Section 7 · Summary",
+      "labels": [
+        "planisphaerium-prop-07-summary"
+      ]
+    },
+    "planisphaerium/prop_08/index": {
+      "id": "planisphaerium/prop_08/index",
+      "docname": "planisphaerium/prop_08/index",
+      "type": "section",
+      "title": "Section 8 · Rising of the Signs in the Right Sphere: First Sign",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_08/",
+      "description": "With these matters settled, it is next fitting to measure the quantity of the rising of the signs, as it occurs in the corporeal sphere. For let",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_08/0447.g1.svg",
+      "image_alt": "Folio 0447 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-08-en"
+      ]
+    },
+    "planisphaerium/prop_08/la": {
+      "id": "planisphaerium/prop_08/la",
+      "docname": "planisphaerium/prop_08/la",
+      "type": "section",
+      "title": "§8 · Ortus Signorum in Spera Recta: Primum Signum",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_08/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 236–240).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_08/0447.g1.svg",
+      "image_alt": "Folio 0447 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-08-la"
+      ]
+    },
+    "planisphaerium/prop_08/notes": {
+      "id": "planisphaerium/prop_08/notes",
+      "docname": "planisphaerium/prop_08/notes",
+      "type": "section",
+      "title": "Section 8 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_08/notes.html",
+      "description": "Bisection Lemma (Elements II.5 / II.6 & Orthogonality): Ptolemy invokes the property that when the ecliptic circle (radius tk) bisects the equinoctial circle (radius eb = 60^p) along diameter bd, triangle bet is right-angled at e, so tk^2…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_08/0447.g1.svg",
+      "image_alt": "Folio 0447 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-08-notes"
+      ]
+    },
+    "planisphaerium/prop_08/summary": {
+      "id": "planisphaerium/prop_08/summary",
+      "docname": "planisphaerium/prop_08/summary",
+      "type": "section",
+      "title": "Section 8 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_08/summary.html",
+      "description": "In the right sphere (sphaera recta), horizons are meridian lines passing through the pole e. By symmetry, the four zodiacal signs adjacent to the equinoctial points—Pisces, Aries, Virgo, and Libra—all share the same right ascension…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_08/0447.g1.svg",
+      "image_alt": "Folio 0447 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-08-summary"
+      ]
+    },
+    "planisphaerium/prop_09/index": {
+      "id": "planisphaerium/prop_09/index",
+      "docname": "planisphaerium/prop_09/index",
+      "type": "section",
+      "title": "Section 9 · Rising of the Signs in the Right Sphere: Second and Third Signs",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_09/",
+      "description": "By a like example one may also measure the rising of the following signs: if we set arc bk of the oblique circle to an arc of two signs, so that point k marks the beginning of Aquarius and point l the beginning of Sagittarius—whose…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 9 · Rising of the Signs in the Right Sphere: Second and Third Signs",
+      "labels": [
+        "planisphaerium-prop-09-en"
+      ]
+    },
+    "planisphaerium/prop_09/la": {
+      "id": "planisphaerium/prop_09/la",
+      "docname": "planisphaerium/prop_09/la",
+      "type": "section",
+      "title": "§9 · Ortus Signorum in Spera Recta: Secundum et Tertium Signum",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_09/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 240–241).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "§9 · Ortus Signorum in Spera Recta: Secundum et Tertium Signum",
+      "labels": [
+        "planisphaerium-prop-09-la"
+      ]
+    },
+    "planisphaerium/prop_09/notes": {
+      "id": "planisphaerium/prop_09/notes",
+      "docname": "planisphaerium/prop_09/notes",
+      "type": "section",
+      "title": "Section 9 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_09/notes.html",
+      "description": "Sexagesimal Division Variant: In Section 5, Ptolemy gave the northern parallel radius at 30^\\circ from the solstices as 41^p 39' 15'', whereas here he obtains kf - fe = 3600 / 86;29,42 = 41^p 38' 18'' (exact value 41;37,15^p). Despite the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 9 · Notes",
+      "labels": [
+        "planisphaerium-prop-09-notes"
+      ]
+    },
+    "planisphaerium/prop_09/summary": {
+      "id": "planisphaerium/prop_09/summary",
+      "docname": "planisphaerium/prop_09/summary",
+      "type": "section",
+      "title": "Section 9 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_09/summary.html",
+      "description": "Extending Section 8 to \\lambda = 60^\\circ from the equinoxes using the Section 5 southern radius ek = 86;29,42^p:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 9 · Summary",
+      "labels": [
+        "planisphaerium-prop-09-summary"
+      ]
+    },
+    "planisphaerium/prop_10/index": {
+      "id": "planisphaerium/prop_10/index",
+      "docname": "planisphaerium/prop_10/index",
+      "type": "section",
+      "title": "Section 10 · Rising of the Signs in the Oblique Sphere: General Theorem",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_10/",
+      "description": "With these things thus confirmed, we must next examine whether the rising of the signs in the oblique sphere itself is the same, or whether a different",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_10/0452.g1.svg",
+      "image_alt": "Folio 0452 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-10-en"
+      ]
+    },
+    "planisphaerium/prop_10/la": {
+      "id": "planisphaerium/prop_10/la",
+      "docname": "planisphaerium/prop_10/la",
+      "type": "section",
+      "title": "§10 · Ortus Signorum in Spera Declivi: Theorema Generale",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_10/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 241–244).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_10/0452.g1.svg",
+      "image_alt": "Folio 0452 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-10-la"
+      ]
+    },
+    "planisphaerium/prop_10/notes": {
+      "id": "planisphaerium/prop_10/notes",
+      "docname": "planisphaerium/prop_10/notes",
+      "type": "section",
+      "title": "Section 10 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_10/notes.html",
+      "description": "Diurnal Rotation Convention: With the north celestial pole fixed at e and the south pole at infinity, diurnal rotation carries celestial points clockwise along circles centered at e (d \\to g \\to b \\to a). Consequently, the horizon circle…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_10/0452.g1.svg",
+      "image_alt": "Folio 0452 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-10-notes"
+      ]
+    },
+    "planisphaerium/prop_10/summary": {
+      "id": "planisphaerium/prop_10/summary",
+      "docname": "planisphaerium/prop_10/summary",
+      "type": "section",
+      "title": "Section 10 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_10/summary.html",
+      "description": "By placing the stereographic horizon at both solstitial intersections—arcs zkhl (centered at c) and zmhn (centered at y)—the line of centers cty bisects the solstitial diameter zh orthogonally at t, while ce \\perp kl and ye \\perp mn.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_10/0452.g1.svg",
+      "image_alt": "Folio 0452 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-10-summary"
+      ]
+    },
+    "planisphaerium/prop_11/index": {
+      "id": "planisphaerium/prop_11/index",
+      "docname": "planisphaerium/prop_11/index",
+      "type": "section",
+      "title": "Section 11 · Difference of Days in the Clime of Rhodes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_11/",
+      "description": "With these things also known, we must first see whether in this clime the difference of its days, which we have set forth, agrees with what occurs in the corporeal sphere. We shall therefore describe a figure of this kind, and in it, as…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_11/0455.g1.svg",
+      "image_alt": "Folio 0455 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-11-en"
+      ]
+    },
+    "planisphaerium/prop_11/la": {
+      "id": "planisphaerium/prop_11/la",
+      "docname": "planisphaerium/prop_11/la",
+      "type": "section",
+      "title": "§11 · Differentia Dierum in Climate Rhodos",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_11/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 244–245).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_11/0455.g1.svg",
+      "image_alt": "Folio 0455 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-11-la"
+      ]
+    },
+    "planisphaerium/prop_11/notes": {
+      "id": "planisphaerium/prop_11/notes",
+      "docname": "planisphaerium/prop_11/notes",
+      "type": "section",
+      "title": "Section 11 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_11/notes.html",
+      "description": "Direct Trigonometric Identity: In stereographic projection, et = R \\tan \\varepsilon and ec = R \\cot \\varphi. Thus in right triangle ect, \\sin(\\angle ect) = \\frac{et}{ec} = \\tan \\varphi \\tan \\varepsilon. Using \\varphi = 36^\\circ and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_11/0455.g1.svg",
+      "image_alt": "Folio 0455 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-11-notes"
+      ]
+    },
+    "planisphaerium/prop_11/summary": {
+      "id": "planisphaerium/prop_11/summary",
+      "docname": "planisphaerium/prop_11/summary",
+      "type": "section",
+      "title": "Section 11 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_11/summary.html",
+      "description": "Using right triangle ect (\\angle etc = 90^\\circ), formed by the equinoctial–horizon center offset ec = 82;35,3^p (Section 7) and the equinoctial–zodiac center offset et = 26;31,58^p (Section 4):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_11/0455.g1.svg",
+      "image_alt": "Folio 0455 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-11-summary"
+      ]
+    },
+    "planisphaerium/prop_12/index": {
+      "id": "planisphaerium/prop_12/index",
+      "docname": "planisphaerium/prop_12/index",
+      "type": "section",
+      "title": "Section 12 · Rising of the Signs in the Clime of Rhodes: First Sign",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_12/",
+      "description": "Next, therefore, in order to measure the rising of the signs in this clime, we shall likewise set up the equinoctial circle abgd around center e, and the zodiac hdzb. This done, we shall cut off from the zodiac arc bt, first to the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_12/0456.g1.svg",
+      "image_alt": "Folio 0456 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-12-en"
+      ]
+    },
+    "planisphaerium/prop_12/la": {
+      "id": "planisphaerium/prop_12/la",
+      "docname": "planisphaerium/prop_12/la",
+      "type": "section",
+      "title": "§12 · Ortus Signorum in Climate Rhodos: Primum Signum",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_12/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 246–247).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_12/0456.g1.svg",
+      "image_alt": "Folio 0456 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-12-la"
+      ]
+    },
+    "planisphaerium/prop_12/notes": {
+      "id": "planisphaerium/prop_12/notes",
+      "docname": "planisphaerium/prop_12/notes",
+      "type": "section",
+      "title": "Section 12 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_12/notes.html",
+      "description": "Scribal Error (8^\\circ 38' vs. VIIII puncta XXXVIII, 9^\\circ 38'): On p. 247, lines 11–20, Hermann’s Latin prints VIIII puncta XXXVIII (9^\\circ 38') as half of 17^\\circ 16'. Yet \\frac{1}{2}(17^\\circ 16') = 8^\\circ 38', and Ptolemy’s…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_12/0456.g1.svg",
+      "image_alt": "Folio 0456 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-12-notes"
+      ]
+    },
+    "planisphaerium/prop_12/summary": {
+      "id": "planisphaerium/prop_12/summary",
+      "docname": "planisphaerium/prop_12/summary",
+      "type": "section",
+      "title": "Section 12 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_12/summary.html",
+      "description": "Applying the bisection method to the horizon passing through t (30^\\circ from the equinox, radius et = 73;39,7^p) and centered at c (ec = 82;35,3^p):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_12/0456.g1.svg",
+      "image_alt": "Folio 0456 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-12-summary"
+      ]
+    },
+    "planisphaerium/prop_13/index": {
+      "id": "planisphaerium/prop_13/index",
+      "docname": "planisphaerium/prop_13/index",
+      "type": "section",
+      "title": "Section 13 · Rising Times of the Remaining Signs in the Inclined Sphere",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_13/",
+      "description": "By a similar example we may also measure the rising of the following signs, as when we cut off arc bt to the quantity of two signs—namely Pisces and Aquarius—until the rest are completed in the manner above.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_13/0458.g1.svg",
+      "image_alt": "Folio 0458 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-13-en"
+      ]
+    },
+    "planisphaerium/prop_13/la": {
+      "id": "planisphaerium/prop_13/la",
+      "docname": "planisphaerium/prop_13/la",
+      "type": "section",
+      "title": "§13 · Ortus Sequentium Signorum in Spera Declivi",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_13/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 247–249).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_13/0458.g1.svg",
+      "image_alt": "Folio 0458 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-13-la"
+      ]
+    },
+    "planisphaerium/prop_13/notes": {
+      "id": "planisphaerium/prop_13/notes",
+      "docname": "planisphaerium/prop_13/notes",
+      "type": "section",
+      "title": "Section 13 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_13/notes.html",
+      "description": "The Fourth Clima (Island of Rhodes): Ptolemy computes the oblique ascensions for the fourth clima (Rhodes, latitude 36^\\circ N, longest day 14^h 30^m) as the central paradigm of the seven habitable climata, matching the rising-time tables…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_13/0458.g1.svg",
+      "image_alt": "Folio 0458 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-13-notes"
+      ]
+    },
+    "planisphaerium/prop_13/summary": {
+      "id": "planisphaerium/prop_13/summary",
+      "docname": "planisphaerium/prop_13/summary",
+      "type": "section",
+      "title": "Section 13 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_13/summary.html",
+      "description": "Two-Sign Ascensional Difference (Pisces + Aquarius): Using the parallel radius et = 86^p 29' 42'' at the head of Aquarius, division into 3600 yields ey = 22^p 25' 42'' (scaled to 32^p 36' for ec = 120^p). Half the corresponding arc gives…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_13/0458.g1.svg",
+      "image_alt": "Folio 0458 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-13-summary"
+      ]
+    },
+    "planisphaerium/prop_14/index": {
+      "id": "planisphaerium/prop_14/index",
+      "docname": "planisphaerium/prop_14/index",
+      "type": "section",
+      "title": "Section 14 · Construction of Parallels to the Zodiac via the Equinoctial",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_14/",
+      "description": "The preceding part of this treatise covers circles parallel to the right circle as far as the rising of the signs; its continuation treats parallels to the zodiac, insofar as they determine the places of fixed stars, by which reason the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_14/0460.g1.svg",
+      "image_alt": "Folio 0460 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-14-en"
+      ]
+    },
+    "planisphaerium/prop_14/la": {
+      "id": "planisphaerium/prop_14/la",
+      "docname": "planisphaerium/prop_14/la",
+      "type": "section",
+      "title": "§14 · Equidistantes Zodiaco et Aranea",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_14/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 249–251).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_14/0460.g1.svg",
+      "image_alt": "Folio 0460 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-14-la"
+      ]
+    },
+    "planisphaerium/prop_14/notes": {
+      "id": "planisphaerium/prop_14/notes",
+      "docname": "planisphaerium/prop_14/notes",
+      "type": "section",
+      "title": "Section 14 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_14/notes.html",
+      "description": "Terminology: Horoscopium and Aranea: Hermann’s phrase in horoscopio instrumento aranea renders Ptolemy’s Greek terms for the planispheric astrolabe (horoskopeion) and its openwork rotating star-map plate (arachnē, “spider”, later known in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_14/0460.g1.svg",
+      "image_alt": "Folio 0460 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-14-notes"
+      ]
+    },
+    "planisphaerium/prop_14/summary": {
+      "id": "planisphaerium/prop_14/summary",
+      "docname": "planisphaerium/prop_14/summary",
+      "type": "section",
+      "title": "Section 14 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_14/summary.html",
+      "description": "Transition to the Aranea (Rete): Having completed rising times using parallels to the equator, Ptolemy turns to circles parallel to the zodiac (ecliptic latitude circles) required to plot fixed stars on the astrolabe’s aranea (spider).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_14/0460.g1.svg",
+      "image_alt": "Folio 0460 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-14-summary"
+      ]
+    },
+    "planisphaerium/prop_15/index": {
+      "id": "planisphaerium/prop_15/index",
+      "docname": "planisphaerium/prop_15/index",
+      "type": "section",
+      "title": "Section 15 · Pole of the Zodiac and Great Circles Through the Poles",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_15/",
+      "description": "Next it is fitting to pursue our purpose—namely, of designating those circles whose relation to the zodiac is like that of the circles already described to the equinoctial, so that the position of the stars may be evident to us by their…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 15 · Pole of the Zodiac and Great Circles Through the Poles",
+      "labels": [
+        "planisphaerium-prop-15-en"
+      ]
+    },
+    "planisphaerium/prop_15/la": {
+      "id": "planisphaerium/prop_15/la",
+      "docname": "planisphaerium/prop_15/la",
+      "type": "section",
+      "title": "§15 · Polus Zodiaci et Circuli per Eum",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_15/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 251–252).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "§15 · Polus Zodiaci et Circuli per Eum",
+      "labels": [
+        "planisphaerium-prop-15-la"
+      ]
+    },
+    "planisphaerium/prop_15/notes": {
+      "id": "planisphaerium/prop_15/notes",
+      "docname": "planisphaerium/prop_15/notes",
+      "type": "section",
+      "title": "Section 15 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_15/notes.html",
+      "description": "Use of the Letter k in Hermann’s Text: On Heiberg p. 251, line 29, the phrase circa centrum k carries a marginal note in manuscript A (in alio non erat circa centrum k), while the sentence transibit et linea per dkt, punctum uero k…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 15 · Notes",
+      "labels": [
+        "planisphaerium-prop-15-notes"
+      ]
+    },
+    "planisphaerium/prop_15/summary": {
+      "id": "planisphaerium/prop_15/summary",
+      "docname": "planisphaerium/prop_15/summary",
+      "type": "section",
+      "title": "Section 15 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_15/summary.html",
+      "description": "Stereographic Projection of the Ecliptic Pole: With equinoctial circle abgd (center e), zodiac lbhd, and line of centers lahg, cutting arc bt = \\varepsilon (the obliquity separating the equatorial and ecliptic poles) and drawing dkt…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 15 · Summary",
+      "labels": [
+        "planisphaerium-prop-15-summary"
+      ]
+    },
+    "planisphaerium/prop_16/index": {
+      "id": "planisphaerium/prop_16/index",
+      "docname": "planisphaerium/prop_16/index",
+      "type": "section",
+      "title": "Section 16 · Drawing a Parallel to the Zodiac in the Planisphere",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_16/",
+      "description": "Now the description of parallels to the zodiac in the planisphere must be set forth. Therefore we describe the meridian circle passing through both poles abgd around center e, understanding line deb as the intelligible axis, point d as…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_16/0463.g1.svg",
+      "image_alt": "Folio 0463 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-16-en"
+      ]
+    },
+    "planisphaerium/prop_16/la": {
+      "id": "planisphaerium/prop_16/la",
+      "docname": "planisphaerium/prop_16/la",
+      "type": "section",
+      "title": "§16 · Descriptio Equidistantium Zodiaco",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_16/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 252–254).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_16/0463.g1.svg",
+      "image_alt": "Folio 0463 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-16-la"
+      ]
+    },
+    "planisphaerium/prop_16/notes": {
+      "id": "planisphaerium/prop_16/notes",
+      "docname": "planisphaerium/prop_16/notes",
+      "type": "section",
+      "title": "Section 16 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_16/notes.html",
+      "description": "Euclidean Circle Theorems Used: Ptolemy’s proof establishes circle preservation for an inclined small circle without invoking Apollonius’s Conics (subcontrary sections of an oblique cone). Instead, he applies Thales’ theorem (Eucl.…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_16/0463.g1.svg",
+      "image_alt": "Folio 0463 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-16-notes"
+      ]
+    },
+    "planisphaerium/prop_16/summary": {
+      "id": "planisphaerium/prop_16/summary",
+      "docname": "planisphaerium/prop_16/summary",
+      "type": "section",
+      "title": "Section 16 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_16/summary.html",
+      "description": "Construction of the Projected Diameter mn: In meridian circle abgd (south pole d, equator ag), the parallel to the zodiac has diameter zht. Drawing kl \\parallel ag through h and projecting rays dmz, dcl, and dnt onto the equatorial…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_16/0463.g1.svg",
+      "image_alt": "Folio 0463 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-16-summary"
+      ]
+    },
+    "planisphaerium/prop_17/index": {
+      "id": "planisphaerium/prop_17/index",
+      "docname": "planisphaerium/prop_17/index",
+      "type": "section",
+      "title": "Section 17 · Non-Concentricity of Projected Parallels to the Zodiac",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_17/",
+      "description": "Circles parallel to the zodiac designated in this manner must always have different centers. For let there be as before the meridian circle abgd around center e, axis line bed, diameter of the equinoctial circle line ag, and diameters of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_17/0464.g1.svg",
+      "image_alt": "Folio 0464 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-17-en"
+      ]
+    },
+    "planisphaerium/prop_17/la": {
+      "id": "planisphaerium/prop_17/la",
+      "docname": "planisphaerium/prop_17/la",
+      "type": "section",
+      "title": "§17 · Diversitas Centrorum Equidistantium Zodiaco",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_17/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 254–255).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_17/0464.g1.svg",
+      "image_alt": "Folio 0464 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-17-la"
+      ]
+    },
+    "planisphaerium/prop_17/notes": {
+      "id": "planisphaerium/prop_17/notes",
+      "docname": "planisphaerium/prop_17/notes",
+      "type": "section",
+      "title": "Section 17 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_17/notes.html",
+      "description": "Conformal Distortion of Centers: Although stereographic projection maps every circle on the sphere to a circle (or line) on the plane, it preserves centers only for parallels centered on the axis of projection (the equator). Any family of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_17/0464.g1.svg",
+      "image_alt": "Folio 0464 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-17-notes"
+      ]
+    },
+    "planisphaerium/prop_17/summary": {
+      "id": "planisphaerium/prop_17/summary",
+      "docname": "planisphaerium/prop_17/summary",
+      "type": "section",
+      "title": "Section 17 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_17/summary.html",
+      "description": "Setup & Auxiliary Circumcircle: Two parallel circles to the zodiac with meridian diameters zh and tk project onto equatorial diameters lm (midpoint o) and nc respectively. Circumscribing circle dyf about \\triangle dnc yields yn = cf…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_17/0464.g1.svg",
+      "image_alt": "Folio 0464 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-17-summary"
+      ]
+    },
+    "planisphaerium/prop_18/index": {
+      "id": "planisphaerium/prop_18/index",
+      "docname": "planisphaerium/prop_18/index",
+      "type": "section",
+      "title": "Section 18 · Parallels to the Zodiac Intersecting Perpetually Invisible Circles",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_18/",
+      "description": "Next, when a circle parallel to the zodiac—neither described in the planisphere nor yet marked on the sphere—has its portion in the invisible region cutting circles parallel to the right circle that are invisible near the south pole…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_18/0466.g1.svg",
+      "image_alt": "Folio 0466 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-18-en"
+      ]
+    },
+    "planisphaerium/prop_18/la": {
+      "id": "planisphaerium/prop_18/la",
+      "docname": "planisphaerium/prop_18/la",
+      "type": "section",
+      "title": "§18 · Equidistantes Zodiaco Circa Polum Australem",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_18/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 255–257).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_18/0466.g1.svg",
+      "image_alt": "Folio 0466 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-18-la"
+      ]
+    },
+    "planisphaerium/prop_18/notes": {
+      "id": "planisphaerium/prop_18/notes",
+      "docname": "planisphaerium/prop_18/notes",
+      "type": "section",
+      "title": "Section 18 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_18/notes.html",
+      "description": "Maslama’s Note Excluded by Heiberg: In the critical apparatus on Heiberg p. 257, the editor notes that he omitted from the diagram on p. 256 elements referring to a scholium by Maslama al-Majrīṭī (In fig. p. 256 omisi, quae ad notam…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_18/0466.g1.svg",
+      "image_alt": "Folio 0466 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-18-notes"
+      ]
+    },
+    "planisphaerium/prop_18/summary": {
+      "id": "planisphaerium/prop_18/summary",
+      "docname": "planisphaerium/prop_18/summary",
+      "type": "section",
+      "title": "Section 18 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_18/summary.html",
+      "description": "Problem Statement: A parallel to the zodiac with diameter tkl may extend into the perpetually invisible southern region (inside the southern circle of perpetual invisibility zh), falling outside the physical boundaries of the planispheric…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image": "https://geometor.github.io/ptolemy/planisphaerium/prop_18/0466.g1.svg",
+      "image_alt": "Folio 0466 diagram (interactive vector)",
+      "labels": [
+        "planisphaerium-prop-18-summary"
+      ]
+    },
+    "planisphaerium/prop_19/index": {
+      "id": "planisphaerium/prop_19/index",
+      "docname": "planisphaerium/prop_19/index",
+      "type": "section",
+      "title": "Section 19 · A Parallel to the Zodiac Passing Through the South Pole",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_19/",
+      "description": "By the example of a similar description, nevertheless, a circle parallel to the zodiac can also be conceived—that which lies upon diameter dl, so that we produce dl to the latitude we stated and draw it out to point c, then from point c…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 19 · A Parallel to the Zodiac Passing Through the South Pole",
+      "labels": [
+        "planisphaerium-prop-19-en"
+      ]
+    },
+    "planisphaerium/prop_19/la": {
+      "id": "planisphaerium/prop_19/la",
+      "docname": "planisphaerium/prop_19/la",
+      "type": "section",
+      "title": "§19 · Equidistans Zodiaco per Polum Australem",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_19/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 257–258).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "§19 · Equidistans Zodiaco per Polum Australem",
+      "labels": [
+        "planisphaerium-prop-19-la"
+      ]
+    },
+    "planisphaerium/prop_19/notes": {
+      "id": "planisphaerium/prop_19/notes",
+      "docname": "planisphaerium/prop_19/notes",
+      "type": "section",
+      "title": "Section 19 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_19/notes.html",
+      "description": "Degenerate Circle Case in Stereographic Projection: Any circle on the sphere passing through the projection pole d has a plane containing d, so all projection rays lie within that plane. Its stereographic image is therefore a straight…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 19 · Notes",
+      "labels": [
+        "planisphaerium-prop-19-notes"
+      ]
+    },
+    "planisphaerium/prop_19/summary": {
+      "id": "planisphaerium/prop_19/summary",
+      "docname": "planisphaerium/prop_19/summary",
+      "type": "section",
+      "title": "Section 19 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_19/summary.html",
+      "description": "Construction of the Straight Line bcy: When a parallel to the zodiac passes directly through the south pole d (with spherical diameter dl), producing dl to strike the equatorial diameter aen at c and erecting cb \\perp aen yields the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 19 · Summary",
+      "labels": [
+        "planisphaerium-prop-19-summary"
+      ]
+    },
+    "planisphaerium/prop_20/index": {
+      "id": "planisphaerium/prop_20/index",
+      "docname": "planisphaerium/prop_20/index",
+      "type": "section",
+      "title": "Section 20 · General Conclusion on the Construction of the Planisphere",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_20/",
+      "description": "In this manner, therefore, it is fitting that the construction in the planisphere be made of the circles in the corporeal sphere—namely those found by reason of the equinoctial circle, those parallel to it, and also the meridian circles…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 20 · General Conclusion on the Construction of the Planisphere",
+      "labels": [
+        "planisphaerium-prop-20-en"
+      ]
+    },
+    "planisphaerium/prop_20/la": {
+      "id": "planisphaerium/prop_20/la",
+      "docname": "planisphaerium/prop_20/la",
+      "type": "section",
+      "title": "§20 · Conclusio de Constitutione Planisperii",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_20/la.html",
+      "description": "Ed. J. L. Heiberg (Claudii Ptolemaei Opera Astronomica Minora, Vol. II, Leipzig: Teubner, 1907, pp. 258–259).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "§20 · Conclusio de Constitutione Planisperii",
+      "labels": [
+        "planisphaerium-prop-20-la"
+      ]
+    },
+    "planisphaerium/prop_20/notes": {
+      "id": "planisphaerium/prop_20/notes",
+      "docname": "planisphaerium/prop_20/notes",
+      "type": "section",
+      "title": "Section 20 · Notes",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_20/notes.html",
+      "description": "Alexandrian Anchor & Astrolabe Grid Spacings: Ptolemy’s closing recommendation to calibrate the ecliptic example as close as possible to Egypt (propinquum Egipto) reflects his observational base at Alexandria, while spacing engraved…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 20 · Notes",
+      "labels": [
+        "planisphaerium-prop-20-notes"
+      ]
+    },
+    "planisphaerium/prop_20/summary": {
+      "id": "planisphaerium/prop_20/summary",
+      "docname": "planisphaerium/prop_20/summary",
+      "type": "section",
+      "title": "Section 20 · Summary",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/prop_20/summary.html",
+      "description": "Equatorial vs. Ecliptic Projection Symmetries: The equatorial pole acts as center for the equator and all its parallels (northern shrinking, southern expanding), while meridians project as concurrent straight lines. Conversely, the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Section 20 · Summary",
+      "labels": [
+        "planisphaerium-prop-20-summary"
+      ]
+    },
+    "planisphaerium/title-la": {
+      "id": "planisphaerium/title-la",
+      "docname": "planisphaerium/title-la",
+      "type": "book_title",
+      "title": "Claudii Ptolemaei Planisphaerium",
+      "url": "https://geometor.github.io/ptolemy/planisphaerium/title-la.html",
+      "subtitle": "De Sphaera in Plano Proiecta — Hermannus de Carinthia (1143) / J. L. Heiberg (1907)",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Claudii Ptolemaei Planisphaerium",
+      "facets": {
+        "author": "Claudius Ptolemaeus"
+      },
+      "labels": [
+        "planisphaerium-title-la"
+      ]
+    },
+    "sources/heiberg-1898-syntaxis-vol1": {
+      "id": "sources/heiberg-1898-syntaxis-vol1",
+      "docname": "sources/heiberg-1898-syntaxis-vol1",
+      "type": "source_record",
+      "title": "Claudii Ptolemaei Opera quae exstant omnia — Vol. I.1: Syntaxis Mathematica (1898)",
+      "url": "https://geometor.github.io/ptolemy/sources/heiberg-1898-syntaxis-vol1.html",
+      "description": "Teubner Greek edition of the Almagest (Books I–VI), 562 pp., Internet Archive.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Claudii Ptolemaei Opera quae exstant omnia — Vol. I.1: Syntaxis Mathematica (1898)",
+      "facets": {
+        "author": "J. L. Heiberg (ed.)",
+        "year": "1898",
+        "year_sort": 1898,
+        "year_display": "1898",
+        "era": "Internet Archive",
+        "site_url": "https://archive.org/details/pt1claudiiptolemaei01ptoluoft",
+        "languages": [
+          "Greek"
+        ]
+      },
+      "labels": [
+        "source-heiberg-1898-syntaxis-vol1"
+      ]
+    },
+    "sources/heiberg-1907-opera-minora": {
+      "id": "sources/heiberg-1907-opera-minora",
+      "docname": "sources/heiberg-1907-opera-minora",
+      "type": "source_record",
+      "title": "Claudii Ptolemaei Opera quae exstant omnia — Vol. II: Opera Astronomica Minora (1907)",
+      "url": "https://geometor.github.io/ptolemy/sources/heiberg-1907-opera-minora.html",
+      "description": "Teubner Greek edition of Ptolemy’s minor astronomical works (1907), 492 pp.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Claudii Ptolemaei Opera quae exstant omnia — Vol. II: Opera Astronomica Minora (1907)",
+      "facets": {
+        "author": "J. L. Heiberg (ed.)",
+        "year": "1907",
+        "year_sort": 1907,
+        "year_display": "1907",
+        "era": "Internet Archive",
+        "site_url": "https://archive.org/search?query=Claudii+Ptolemaei+Opera+astronomica+minora+Heiberg+1907",
+        "languages": [
+          "Greek"
+        ]
+      },
+      "labels": [
+        "source-heiberg-1907-opera-minora"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/ptolemy/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/ptolemy/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "about": "about/index",
+    "about-index": "about/index",
+    "ptolemy-bibliography": "almagest_geometry/bibliography",
+    "cite-heiberg-1898": "almagest_geometry/bibliography",
+    "cite-heiberg-1907": "almagest_geometry/bibliography",
+    "cite-halma-1813": "almagest_geometry/bibliography",
+    "cite-manitius-1912": "almagest_geometry/bibliography",
+    "cite-commandino-1558": "almagest_geometry/bibliography",
+    "cite-euclid-elements": "almagest_geometry/bibliography",
+    "cite-apollonius-conics": "almagest_geometry/bibliography",
+    "cite-menelaus-sphaerica": "almagest_geometry/bibliography",
+    "cite-archimedes-dimensio": "almagest_geometry/bibliography",
+    "cite-aristotle-metaphysics": "almagest_geometry/bibliography",
+    "cite-casey-1886": "almagest_geometry/bibliography",
+    "almagest-ch-01-el": "almagest_geometry/ch_01/el",
+    "almagest-ch-01-en": "almagest_geometry/ch_01/index",
+    "almagest-ch-01-notes": "almagest_geometry/ch_01/notes",
+    "almagest-ch-01-summary": "almagest_geometry/ch_01/summary",
+    "almagest-ch-02-el": "almagest_geometry/ch_02/el",
+    "almagest-ch-02-en": "almagest_geometry/ch_02/index",
+    "almagest-ch-02-notes": "almagest_geometry/ch_02/notes",
+    "almagest-ch-02-summary": "almagest_geometry/ch_02/summary",
+    "almagest-ch-03-el": "almagest_geometry/ch_03/el",
+    "almagest-ch-03-en": "almagest_geometry/ch_03/index",
+    "almagest-ch-03-notes": "almagest_geometry/ch_03/notes",
+    "almagest-ch-03-summary": "almagest_geometry/ch_03/summary",
+    "almagest-ch-04-el": "almagest_geometry/ch_04/el",
+    "almagest-ch-04-en": "almagest_geometry/ch_04/index",
+    "almagest-ch-04-notes": "almagest_geometry/ch_04/notes",
+    "almagest-ch-04-summary": "almagest_geometry/ch_04/summary",
+    "almagest-ch-05-el": "almagest_geometry/ch_05/el",
+    "almagest-ch-05-en": "almagest_geometry/ch_05/index",
+    "almagest-ch-05-notes": "almagest_geometry/ch_05/notes",
+    "almagest-ch-05-summary": "almagest_geometry/ch_05/summary",
+    "almagest-ch-06-el": "almagest_geometry/ch_06/el",
+    "almagest-ch-06-en": "almagest_geometry/ch_06/index",
+    "almagest-ch-06-notes": "almagest_geometry/ch_06/notes",
+    "almagest-ch-06-summary": "almagest_geometry/ch_06/summary",
+    "almagest-ch-07-el": "almagest_geometry/ch_07/el",
+    "almagest-ch-07-en": "almagest_geometry/ch_07/index",
+    "almagest-ch-07-notes": "almagest_geometry/ch_07/notes",
+    "almagest-ch-07-summary": "almagest_geometry/ch_07/summary",
+    "almagest-ch-08-el": "almagest_geometry/ch_08/el",
+    "almagest-ch-08-en": "almagest_geometry/ch_08/index",
+    "almagest-ch-08-notes": "almagest_geometry/ch_08/notes",
+    "almagest-ch-08-summary": "almagest_geometry/ch_08/summary",
+    "unit-1-pentagon-decagon-el": "almagest_geometry/ch_09/el",
+    "almagest-ch-09-el": "almagest_geometry/ch_09/el",
+    "unit-1-pentagon-decagon-en": "almagest_geometry/ch_09/index",
+    "almagest-ch-09-en": "almagest_geometry/ch_09/index",
+    "almagest-ch-09-notes": "almagest_geometry/ch_09/notes",
+    "almagest-ch-09-summary": "almagest_geometry/ch_09/summary",
+    "unit-2-ptolemy-chords-el": "almagest_geometry/ch_10/el",
+    "almagest-ch-10-el": "almagest_geometry/ch_10/el",
+    "unit-2-ptolemy-chords-en": "almagest_geometry/ch_10/index",
+    "almagest-ch-10-en": "almagest_geometry/ch_10/index",
+    "almagest-ch-10-notes": "almagest_geometry/ch_10/notes",
+    "almagest-ch-10-summary": "almagest_geometry/ch_10/summary",
+    "almagest-ch-11-el": "almagest_geometry/ch_11/el",
+    "almagest-ch-11-en": "almagest_geometry/ch_11/index",
+    "almagest-ch-11-notes": "almagest_geometry/ch_11/notes",
+    "almagest-ch-11-summary": "almagest_geometry/ch_11/summary",
+    "almagest-ch-12-el": "almagest_geometry/ch_12/el",
+    "almagest-ch-12-en": "almagest_geometry/ch_12/index",
+    "almagest-ch-12-notes": "almagest_geometry/ch_12/notes",
+    "almagest-ch-12-summary": "almagest_geometry/ch_12/summary",
+    "unit-3-menelaus-sphaerica-el": "almagest_geometry/ch_13/el",
+    "almagest-ch-13-el": "almagest_geometry/ch_13/el",
+    "unit-3-menelaus-sphaerica-en": "almagest_geometry/ch_13/index",
+    "almagest-ch-13-en": "almagest_geometry/ch_13/index",
+    "almagest-ch-13-notes": "almagest_geometry/ch_13/notes",
+    "almagest-ch-13-summary": "almagest_geometry/ch_13/summary",
+    "almagest-ch-14-el": "almagest_geometry/ch_14/el",
+    "almagest-ch-14-en": "almagest_geometry/ch_14/index",
+    "almagest-ch-14-notes": "almagest_geometry/ch_14/notes",
+    "almagest-ch-14-summary": "almagest_geometry/ch_14/summary",
+    "almagest-ch-15-el": "almagest_geometry/ch_15/el",
+    "almagest-ch-15-en": "almagest_geometry/ch_15/index",
+    "almagest-ch-15-notes": "almagest_geometry/ch_15/notes",
+    "almagest-ch-15-summary": "almagest_geometry/ch_15/summary",
+    "almagest-ch-16-el": "almagest_geometry/ch_16/el",
+    "almagest-ch-16-en": "almagest_geometry/ch_16/index",
+    "almagest-ch-16-notes": "almagest_geometry/ch_16/notes",
+    "almagest-ch-16-summary": "almagest_geometry/ch_16/summary",
+    "ptolemy-concordance": "almagest_geometry/concordance",
+    "ptolemy-glossary": "almagest_geometry/glossary",
+    "term-syntaxis-mathematike": "almagest_geometry/glossary",
+    "term-tmema": "almagest_geometry/glossary",
+    "term-moira": "almagest_geometry/glossary",
+    "term-hexekoston": "almagest_geometry/glossary",
+    "term-eutheia-hypoteinousa": "almagest_geometry/glossary",
+    "term-akron-kai-meson-logon": "almagest_geometry/glossary",
+    "term-tetragonon-eggegrammenon": "almagest_geometry/glossary",
+    "term-dia-ton-grammon": "almagest_geometry/glossary",
+    "term-kata-synthesin": "almagest_geometry/glossary",
+    "term-kata-diairesin": "almagest_geometry/glossary",
+    "term-loxosis": "almagest_geometry/glossary",
+    "term-planisphaerium": "almagest_geometry/glossary",
+    "term-circulus-declivis": "almagest_geometry/glossary",
+    "term-subcontraria-sectio": "almagest_geometry/glossary",
+    "term-almucantar": "almagest_geometry/glossary",
+    "almagest-geometry-codex": "almagest_geometry/index",
+    "person-apollonius": "almagest_geometry/people/apollonius",
+    "person-archimedes": "almagest_geometry/people/archimedes",
+    "person-aristotle": "almagest_geometry/people/aristotle",
+    "person-brahmagupta": "almagest_geometry/people/brahmagupta",
+    "person-casey": "almagest_geometry/people/casey",
+    "person-commandino": "almagest_geometry/people/commandino",
+    "person-eratosthenes": "almagest_geometry/people/eratosthenes",
+    "person-euclid": "almagest_geometry/people/euclid",
+    "person-halma": "almagest_geometry/people/halma",
+    "person-heiberg": "almagest_geometry/people/heiberg",
+    "person-hermann": "almagest_geometry/people/hermann",
+    "person-hipparchus": "almagest_geometry/people/hipparchus",
+    "ptolemy-persons": "almagest_geometry/people/index",
+    "persons": "almagest_geometry/people/index",
+    "person-manitius": "almagest_geometry/people/manitius",
+    "person-maslama": "almagest_geometry/people/maslama",
+    "person-menelaus": "almagest_geometry/people/menelaus",
+    "person-ptolemy": "almagest_geometry/people/ptolemy",
+    "person-syrus": "almagest_geometry/people/syrus",
+    "person-theodosius": "almagest_geometry/people/theodosius",
+    "almagest-geometry-title-el": "almagest_geometry/title-el",
+    "ptolemy-modules": "modules/index",
+    "planisphaerium-codex": "planisphaerium/index",
+    "unit-4-planisphaerium-en": "planisphaerium/prop_01/index",
+    "planisphaerium-prop-01-en": "planisphaerium/prop_01/index",
+    "unit-4-planisphaerium-la": "planisphaerium/prop_01/la",
+    "planisphaerium-prop-01-la": "planisphaerium/prop_01/la",
+    "planisphaerium-prop-01-notes": "planisphaerium/prop_01/notes",
+    "planisphaerium-prop-01-summary": "planisphaerium/prop_01/summary",
+    "planisphaerium-prop-02-en": "planisphaerium/prop_02/index",
+    "planisphaerium-prop-02-la": "planisphaerium/prop_02/la",
+    "planisphaerium-prop-02-notes": "planisphaerium/prop_02/notes",
+    "planisphaerium-prop-02-summary": "planisphaerium/prop_02/summary",
+    "planisphaerium-prop-03-en": "planisphaerium/prop_03/index",
+    "planisphaerium-prop-03-la": "planisphaerium/prop_03/la",
+    "planisphaerium-prop-03-notes": "planisphaerium/prop_03/notes",
+    "planisphaerium-prop-03-summary": "planisphaerium/prop_03/summary",
+    "planisphaerium-prop-04-en": "planisphaerium/prop_04/index",
+    "planisphaerium-prop-04-la": "planisphaerium/prop_04/la",
+    "planisphaerium-prop-04-notes": "planisphaerium/prop_04/notes",
+    "planisphaerium-prop-04-summary": "planisphaerium/prop_04/summary",
+    "planisphaerium-prop-05-en": "planisphaerium/prop_05/index",
+    "planisphaerium-prop-05-la": "planisphaerium/prop_05/la",
+    "planisphaerium-prop-05-notes": "planisphaerium/prop_05/notes",
+    "planisphaerium-prop-05-summary": "planisphaerium/prop_05/summary",
+    "planisphaerium-prop-06-en": "planisphaerium/prop_06/index",
+    "planisphaerium-prop-06-la": "planisphaerium/prop_06/la",
+    "planisphaerium-prop-06-notes": "planisphaerium/prop_06/notes",
+    "planisphaerium-prop-06-summary": "planisphaerium/prop_06/summary",
+    "planisphaerium-prop-07-en": "planisphaerium/prop_07/index",
+    "planisphaerium-prop-07-la": "planisphaerium/prop_07/la",
+    "planisphaerium-prop-07-notes": "planisphaerium/prop_07/notes",
+    "planisphaerium-prop-07-summary": "planisphaerium/prop_07/summary",
+    "planisphaerium-prop-08-en": "planisphaerium/prop_08/index",
+    "planisphaerium-prop-08-la": "planisphaerium/prop_08/la",
+    "planisphaerium-prop-08-notes": "planisphaerium/prop_08/notes",
+    "planisphaerium-prop-08-summary": "planisphaerium/prop_08/summary",
+    "planisphaerium-prop-09-en": "planisphaerium/prop_09/index",
+    "planisphaerium-prop-09-la": "planisphaerium/prop_09/la",
+    "planisphaerium-prop-09-notes": "planisphaerium/prop_09/notes",
+    "planisphaerium-prop-09-summary": "planisphaerium/prop_09/summary",
+    "planisphaerium-prop-10-en": "planisphaerium/prop_10/index",
+    "planisphaerium-prop-10-la": "planisphaerium/prop_10/la",
+    "planisphaerium-prop-10-notes": "planisphaerium/prop_10/notes",
+    "planisphaerium-prop-10-summary": "planisphaerium/prop_10/summary",
+    "planisphaerium-prop-11-en": "planisphaerium/prop_11/index",
+    "planisphaerium-prop-11-la": "planisphaerium/prop_11/la",
+    "planisphaerium-prop-11-notes": "planisphaerium/prop_11/notes",
+    "planisphaerium-prop-11-summary": "planisphaerium/prop_11/summary",
+    "planisphaerium-prop-12-en": "planisphaerium/prop_12/index",
+    "planisphaerium-prop-12-la": "planisphaerium/prop_12/la",
+    "planisphaerium-prop-12-notes": "planisphaerium/prop_12/notes",
+    "planisphaerium-prop-12-summary": "planisphaerium/prop_12/summary",
+    "planisphaerium-prop-13-en": "planisphaerium/prop_13/index",
+    "planisphaerium-prop-13-la": "planisphaerium/prop_13/la",
+    "planisphaerium-prop-13-notes": "planisphaerium/prop_13/notes",
+    "planisphaerium-prop-13-summary": "planisphaerium/prop_13/summary",
+    "planisphaerium-prop-14-en": "planisphaerium/prop_14/index",
+    "planisphaerium-prop-14-la": "planisphaerium/prop_14/la",
+    "planisphaerium-prop-14-notes": "planisphaerium/prop_14/notes",
+    "planisphaerium-prop-14-summary": "planisphaerium/prop_14/summary",
+    "planisphaerium-prop-15-en": "planisphaerium/prop_15/index",
+    "planisphaerium-prop-15-la": "planisphaerium/prop_15/la",
+    "planisphaerium-prop-15-notes": "planisphaerium/prop_15/notes",
+    "planisphaerium-prop-15-summary": "planisphaerium/prop_15/summary",
+    "planisphaerium-prop-16-en": "planisphaerium/prop_16/index",
+    "planisphaerium-prop-16-la": "planisphaerium/prop_16/la",
+    "planisphaerium-prop-16-notes": "planisphaerium/prop_16/notes",
+    "planisphaerium-prop-16-summary": "planisphaerium/prop_16/summary",
+    "planisphaerium-prop-17-en": "planisphaerium/prop_17/index",
+    "planisphaerium-prop-17-la": "planisphaerium/prop_17/la",
+    "planisphaerium-prop-17-notes": "planisphaerium/prop_17/notes",
+    "planisphaerium-prop-17-summary": "planisphaerium/prop_17/summary",
+    "planisphaerium-prop-18-en": "planisphaerium/prop_18/index",
+    "planisphaerium-prop-18-la": "planisphaerium/prop_18/la",
+    "planisphaerium-prop-18-notes": "planisphaerium/prop_18/notes",
+    "planisphaerium-prop-18-summary": "planisphaerium/prop_18/summary",
+    "planisphaerium-prop-19-en": "planisphaerium/prop_19/index",
+    "planisphaerium-prop-19-la": "planisphaerium/prop_19/la",
+    "planisphaerium-prop-19-notes": "planisphaerium/prop_19/notes",
+    "planisphaerium-prop-19-summary": "planisphaerium/prop_19/summary",
+    "planisphaerium-prop-20-en": "planisphaerium/prop_20/index",
+    "planisphaerium-prop-20-la": "planisphaerium/prop_20/la",
+    "planisphaerium-prop-20-notes": "planisphaerium/prop_20/notes",
+    "planisphaerium-prop-20-summary": "planisphaerium/prop_20/summary",
+    "planisphaerium-title-la": "planisphaerium/title-la",
+    "source-heiberg-1898-syntaxis-vol1": "sources/heiberg-1898-syntaxis-vol1",
+    "source-heiberg-1907-opera-minora": "sources/heiberg-1907-opera-minora",
+    "sources": "sources/index",
+    "usage": "usage/index"
+  }
+}
