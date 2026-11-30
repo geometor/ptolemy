@@ -13,6 +13,9 @@
 :folio: heiberg_1898_syntaxis_vol1_pt1:0014
 :tracks: English: index | Greek: title-el
 :excerpt: Ptolemy's foundational treatise on spherical cosmology, sexagesimal chord trigonometry, regular decagon and pentagon construction, Ptolemy's Theorem on cyclic quadrilaterals, chord difference and half-arc lemmas, and spherical Menelaus trigonometry.
+:kicker: Heiberg Edition · 1898 · Syntaxis Mathematica Book I (Chs. 1–16)
+:description: Complete Book I from the philosophical preface and spherical cosmology through the sexagesimal Table of Chords (360 rows), Ptolemy's Theorem, planar.
+:card_image: _static/figures/fig01_celestial_sphere_preliminaries.svg
 
 .. _almagest-geometry-codex:
 
