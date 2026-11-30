@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <almagest_geometry/people/index>` — Ptolemy, Menelaus, Hipparchus, Hermann of Carinthia, and J. L. Heiberg
-      * :doc:`Concordance <almagest_geometry/concordance>` & :doc:`Bibliography <almagest_geometry/bibliography>` — Heiberg folio pagination and critical sources
+      * :doc:`Concordance <almagest_geometry/concordance>` & :doc:`Bibliography </bibliography/index>` — Heiberg folio pagination and critical sources
       * :doc:`Glossary <almagest_geometry/glossary>` — Key Greek and Latin trigonometric and astrolabe terms
 
    .. container:: home-col
@@ -79,3 +79,5 @@ Reference & Project
    usage/index
    demos/index
    modules/index
+   concordance
+   bibliography/index
