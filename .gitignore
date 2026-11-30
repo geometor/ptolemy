@@ -26,3 +26,4 @@ resources/scans/
 !docsrc/_static/**/*.png
 !resources/**/folios/*.png
 !resources/**/extracted_graphics/*.png
+docsrc/_static/social/*.png.sha
