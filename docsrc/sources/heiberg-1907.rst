@@ -2,7 +2,7 @@
 :year: 1143
 :edition_year: 1907
 :citation_key: heiberg_1907
-:description: * Heiberg (1907) — J. L. Heiberg (ed.), Claudii Ptolemaei Opera quae exstant omnia, Vol. II: Opera Astronomica Minora, Leipzig: B. G. Teubner, 1907, pp. 225–259 (Planisphaerium, Latin translation by Hermann of…
+:description: Heiberg (1907) — J. L. Heiberg (ed.), Claudii Ptolemaei Opera quae exstant omnia, Vol. II: Opera Astronomica Minora, Leipzig: B. G. Teubner, 1907, pp. 225–259 (Planisphaerium, Latin translation by Hermann of…
 
 .. _cite-heiberg-1907:
 

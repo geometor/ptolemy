@@ -5,7 +5,7 @@
 :edition_year: 1891
 :card_ref: apollonius:conics/index
 :citation_key: apollonius_conics
-:description: * Apollonius of Perga — Conics (Κωνικά, ed. J. L. Heiberg, 1891), Book I, Proposition 5 (subcontrary section of an oblique circular cone).
+:description: Apollonius of Perga — Conics (Κωνικά, ed. J. L. Heiberg, 1891), Book I, Proposition 5 (subcontrary section of an oblique circular cone).
 
 .. _cite-apollonius-conics:
 
