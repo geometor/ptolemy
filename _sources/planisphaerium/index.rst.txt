@@ -13,6 +13,8 @@
 :folio: heiberg_1907_opera_minora_vol2:0437
 :tracks: English: index | Latin: title-la
 :excerpt: Ptolemy's foundational treatise on stereographic projection of the celestial sphere onto the equatorial plane, conformal circle preservation, and the mathematical geometry of the planispheric astrolabe.
+:kicker: Hermann of Carinthia 1143 & Heiberg 1907 · 20 Sections
+:description: Preserved through Hermann of Carinthia's twelfth-century Latin translation from Arabic, proving that stereographic projection from the South Celestial Pole onto the equatorial plane maps circles…
 
 .. _planisphaerium-codex:
 

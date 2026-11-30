@@ -17,38 +17,13 @@ Claudius Ptolemy
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero
+.. card:: almagest_geometry/index
+   :layout: hero
+   :highlights: Table of Chords (Ch. 10–11) <almagest_geometry/ch_10/index>, Spherical Trigonometry (Ch. 13) <almagest_geometry/ch_13/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig01_celestial_sphere_preliminaries.svg
-         :alt: Celestial sphere and oblique ecliptic from Almagest Book I
-         :target: almagest_geometry/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Heiberg Edition · 1898 · Syntaxis Mathematica Book I (Chs. 1–16)
-
-      **The Almagest (*Μαθηματικὴ Σύνταξις*)** — Complete Book I from the philosophical preface and spherical cosmology through the sexagesimal Table of Chords (360 rows), Ptolemy's Theorem, planar and spherical Menelaus theorems, Table of Obliquity, and right-sphere ascensions.
-
-      .. container:: home-actions
-
-         * :doc:`Open The Almagest → <almagest_geometry/index>`
-         * :doc:`Table of Chords (Ch. 10–11) → <almagest_geometry/ch_10/index>`
-         * :doc:`Spherical Trigonometry (Ch. 13) → <almagest_geometry/ch_13/index>`
-
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: Hermann of Carinthia 1143 & Heiberg 1907 · 20 Sections
-
-      **Planisphere (*Planisphaerium*)** — Preserved through Hermann of Carinthia's twelfth-century Latin translation from Arabic, proving that stereographic projection from the South Celestial Pole onto the equatorial plane maps circles on the sphere to circles and lines in the plane—the mathematical basis of the astrolabe.
-
-      .. container:: home-actions
-
-         * :doc:`Open Planisphere → <planisphaerium/index>`
-         * :doc:`Proposition 1 → <planisphaerium/prop_01/index>`
+.. card:: planisphaerium/index
+   :layout: hero
+   :highlights: Proposition 1 <planisphaerium/prop_01/index>
 
 Key Features
 ------------
