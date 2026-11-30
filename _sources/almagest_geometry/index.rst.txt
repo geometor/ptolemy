@@ -50,7 +50,7 @@ Scholarly Apparatus
 -------------------
 
 * :doc:`Geometric Concordance <concordance>` — Bidirectional mapping linking Ptolemy's propositions to Euclid, Apollonius, Archimedes, Menelaus, and modern geometry.
-* :doc:`Bibliography <bibliography>` — Critical editions, ancient mathematical sources, and public-domain provenance.
+* :doc:`Bibliography </bibliography/index>` — Critical editions, ancient mathematical sources, and public-domain provenance.
 * :doc:`People <people/index>` — Prosopographical register of ancient and modern astronomers, geometers, and editors.
 * :doc:`Glossary <glossary>` — Lexicon of technical Greek and Latin mathematical terms.
 
@@ -60,7 +60,6 @@ Scholarly Apparatus
    :caption: Scholarly Apparatus
 
    concordance
-   bibliography
    people/index
    glossary
 

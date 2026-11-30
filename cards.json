@@ -27,32 +27,6 @@
         "about-index"
       ]
     },
-    "almagest_geometry/bibliography": {
-      "id": "almagest_geometry/bibliography",
-      "docname": "almagest_geometry/bibliography",
-      "type": "apparatus",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/ptolemy/almagest_geometry/bibliography.html",
-      "kicker": "GEOMETOR • ptolemy",
-      "description": "Heiberg (1898) — J. L. Heiberg (ed.), Claudii Ptolemaei Opera quae exstant omnia, Vol. I: Syntaxis Mathematica, Pars I (Libros I–VI continens), Leipzig: B. G. Teubner, 1898. (Definitive critical Greek edition of Almagest Book I, pp. 4–81…",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
-      "image_alt": "Bibliography",
-      "labels": [
-        "ptolemy-bibliography",
-        "cite-heiberg-1898",
-        "cite-heiberg-1907",
-        "cite-halma-1813",
-        "cite-manitius-1912",
-        "cite-commandino-1558",
-        "cite-euclid-elements",
-        "cite-apollonius-conics",
-        "cite-menelaus-sphaerica",
-        "cite-archimedes-dimensio",
-        "cite-aristotle-metaphysics",
-        "cite-casey-1886"
-      ]
-    },
     "almagest_geometry/ch_01/el": {
       "id": "almagest_geometry/ch_01/el",
       "docname": "almagest_geometry/ch_01/el",
@@ -1437,10 +1411,7 @@
       "description": "Bidirectional mapping linking Claudius Ptolemy’s propositions in Almagest Book I and Planisphaerium to sister repositories across the GEOMETOR canon and to executable symbolic modules in geometor.ptolemy.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
-      "image_alt": "Cross-Corpus Geometric Concordance",
-      "labels": [
-        "ptolemy-concordance"
-      ]
+      "image_alt": "Cross-Corpus Geometric Concordance"
     },
     "almagest_geometry/glossary": {
       "id": "almagest_geometry/glossary",
@@ -1926,6 +1897,189 @@
       },
       "labels": [
         "almagest-geometry-title-el"
+      ]
+    },
+    "bibliography/apollonius-conics": {
+      "id": "bibliography/apollonius-conics",
+      "docname": "bibliography/apollonius-conics",
+      "type": "reference",
+      "title": "Conics",
+      "url": "https://geometor.github.io/ptolemy/bibliography/apollonius-conics.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Apollonius of Perga — Conics (Κωνικά, ed. J. L. Heiberg, 1891), Book I, Proposition 5 (subcontrary section of an oblique circular cone).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Conics",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1891"
+      },
+      "bib": {
+        "citation_key": "apollonius_conics"
+      },
+      "labels": [
+        "cite-apollonius-conics"
+      ]
+    },
+    "bibliography/archimedes-dimensio": {
+      "id": "bibliography/archimedes-dimensio",
+      "docname": "bibliography/archimedes-dimensio",
+      "type": "reference",
+      "title": "Measurement of a Circle",
+      "url": "https://geometor.github.io/ptolemy/bibliography/archimedes-dimensio.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Archimedes of Syracuse — Measurement of a Circle (Κύκλου μέτρησις), Proposition 3 (3\\frac{10}{71} < \\pi < 3\\frac{1}{7}).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Measurement of a Circle",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_dimensio"
+      },
+      "labels": [
+        "cite-archimedes-dimensio"
+      ]
+    },
+    "bibliography/aristotle-metaphysics": {
+      "id": "bibliography/aristotle-metaphysics",
+      "docname": "bibliography/aristotle-metaphysics",
+      "type": "reference",
+      "title": "Metaphysics",
+      "url": "https://geometor.github.io/ptolemy/bibliography/aristotle-metaphysics.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Aristotle — Metaphysics (Τὰ μετὰ τὰ φυσικά), Book E (VI), 1026a18–19 (division of theoretical science into physics, mathematics, and theology).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Metaphysics",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_metaphysics"
+      },
+      "labels": [
+        "cite-aristotle-metaphysics"
+      ]
+    },
+    "bibliography/casey-1886": {
+      "id": "bibliography/casey-1886",
+      "docname": "bibliography/casey-1886",
+      "type": "reference",
+      "title": "Casey (1886)",
+      "url": "https://geometor.github.io/ptolemy/bibliography/casey-1886.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Casey (1886) — John Casey, A Sequel to the First Six Books of the Elements of Euclid (4th ed.), Dublin: Hodges, Figgis & Co., 1886, Book VI, §6 (Ptolemy’s Theorem, Casey’s generalized bitangent theorem, and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Casey (1886)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1886"
+      },
+      "bib": {
+        "citation_key": "casey_1886"
+      },
+      "labels": [
+        "cite-casey-1886"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements",
+      "url": "https://geometor.github.io/ptolemy/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Euclid — Elements (Στοιχεῖα, ed. J. L. Heiberg / trans. T. L. Heath), Books I–IV, VI, XI, XIII. Cross-referenced throughout Almagest I.10 and I.13.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Elements",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/ptolemy/bibliography/",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Works cited and referenced inside the original treatises (through 170).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "ptolemy-bibliography"
+      ]
+    },
+    "bibliography/menelaus-sphaerica": {
+      "id": "bibliography/menelaus-sphaerica",
+      "docname": "bibliography/menelaus-sphaerica",
+      "type": "reference",
+      "title": "Sphaerica",
+      "url": "https://geometor.github.io/ptolemy/bibliography/menelaus-sphaerica.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Menelaus of Alexandria — Sphaerica (Σφαιρικά), Book III, Proposition 1 (spherical six-quantity transversal theorem).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Sphaerica",
+      "facets": {
+        "author": "Menelaus of Alexandria",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE"
+      },
+      "bib": {
+        "citation_key": "menelaus_sphaerica"
+      },
+      "labels": [
+        "cite-menelaus-sphaerica"
+      ]
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/ptolemy/concordance.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following ptolemy.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "ptolemy-concordance",
+        "cite-halma-1813"
       ]
     },
     "demos/index": {
@@ -3838,6 +3992,52 @@
         "planisphaerium-title-la"
       ]
     },
+    "sources/commandino-1558": {
+      "id": "sources/commandino-1558",
+      "docname": "sources/commandino-1558",
+      "type": "source_record",
+      "title": "Commandino (1558)",
+      "url": "https://geometor.github.io/ptolemy/sources/commandino-1558.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Commandino (1558) — Federico Commandino, Ptolemaei Planisphaerium; Iordani Planisphaerium; Federici Commandini Urbinatis in Ptolemaei Planisphaerium Commentarius, Venice: Aldus, 1558. (Supplies the synthetic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Commandino (1558)",
+      "facets": {
+        "year": "1558",
+        "year_sort": 1558,
+        "year_display": "1558"
+      },
+      "bib": {
+        "citation_key": "commandino_1558"
+      },
+      "labels": [
+        "cite-commandino-1558"
+      ]
+    },
+    "sources/heiberg-1898": {
+      "id": "sources/heiberg-1898",
+      "docname": "sources/heiberg-1898",
+      "type": "source_record",
+      "title": "Heiberg (1898)",
+      "url": "https://geometor.github.io/ptolemy/sources/heiberg-1898.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Heiberg (1898) — J. L. Heiberg (ed.), Claudii Ptolemaei Opera quae exstant omnia, Vol. I: Syntaxis Mathematica, Pars I (Libros I–VI continens), Leipzig: B. G. Teubner, 1898. (Definitive critical Greek edition…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Heiberg (1898)",
+      "facets": {
+        "year": "1898",
+        "year_sort": 1898,
+        "year_display": "1898"
+      },
+      "bib": {
+        "citation_key": "heiberg_1898"
+      },
+      "labels": [
+        "cite-heiberg-1898"
+      ]
+    },
     "sources/heiberg-1898-syntaxis-vol1": {
       "id": "sources/heiberg-1898-syntaxis-vol1",
       "docname": "sources/heiberg-1898-syntaxis-vol1",
@@ -3862,6 +4062,30 @@
       },
       "labels": [
         "source-heiberg-1898-syntaxis-vol1"
+      ]
+    },
+    "sources/heiberg-1907": {
+      "id": "sources/heiberg-1907",
+      "docname": "sources/heiberg-1907",
+      "type": "source_record",
+      "title": "Heiberg (1907)",
+      "url": "https://geometor.github.io/ptolemy/sources/heiberg-1907.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Heiberg (1907) — J. L. Heiberg (ed.), Claudii Ptolemaei Opera quae exstant omnia, Vol. II: Opera Astronomica Minora, Leipzig: B. G. Teubner, 1907, pp. 225–259 (Planisphaerium, Latin translation by Hermann of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Heiberg (1907)",
+      "facets": {
+        "year": "1143",
+        "year_sort": 1143,
+        "year_display": "1143",
+        "edition_year": "1907"
+      },
+      "bib": {
+        "citation_key": "heiberg_1907"
+      },
+      "labels": [
+        "cite-heiberg-1907"
       ]
     },
     "sources/heiberg-1907-opera-minora": {
@@ -3904,6 +4128,29 @@
         "sources"
       ]
     },
+    "sources/manitius-1912": {
+      "id": "sources/manitius-1912",
+      "docname": "sources/manitius-1912",
+      "type": "source_record",
+      "title": "Manitius (1912)",
+      "url": "https://geometor.github.io/ptolemy/sources/manitius-1912.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Manitius (1912) — Karl Manitius (trans.), Des Claudius Ptolemäus Handbuch der Astronomie, Erster Band, Leipzig: B. G. Teubner, 1912. (German scholarly translation keyed to Heiberg’s pagination; Public Domain.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Manitius (1912)",
+      "facets": {
+        "year": "1912",
+        "year_sort": 1912,
+        "year_display": "1912"
+      },
+      "bib": {
+        "citation_key": "manitius_1912"
+      },
+      "labels": [
+        "cite-manitius-1912"
+      ]
+    },
     "usage/index": {
       "id": "usage/index",
       "docname": "usage/index",
@@ -3923,18 +4170,6 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
-    "ptolemy-bibliography": "almagest_geometry/bibliography",
-    "cite-heiberg-1898": "almagest_geometry/bibliography",
-    "cite-heiberg-1907": "almagest_geometry/bibliography",
-    "cite-halma-1813": "almagest_geometry/bibliography",
-    "cite-manitius-1912": "almagest_geometry/bibliography",
-    "cite-commandino-1558": "almagest_geometry/bibliography",
-    "cite-euclid-elements": "almagest_geometry/bibliography",
-    "cite-apollonius-conics": "almagest_geometry/bibliography",
-    "cite-menelaus-sphaerica": "almagest_geometry/bibliography",
-    "cite-archimedes-dimensio": "almagest_geometry/bibliography",
-    "cite-aristotle-metaphysics": "almagest_geometry/bibliography",
-    "cite-casey-1886": "almagest_geometry/bibliography",
     "almagest-ch-01-el": "almagest_geometry/ch_01/el",
     "almagest-ch-01-en": "almagest_geometry/ch_01/index",
     "almagest-ch-01-notes": "almagest_geometry/ch_01/notes",
@@ -4005,7 +4240,6 @@
     "almagest-ch-16-en": "almagest_geometry/ch_16/index",
     "almagest-ch-16-notes": "almagest_geometry/ch_16/notes",
     "almagest-ch-16-summary": "almagest_geometry/ch_16/summary",
-    "ptolemy-concordance": "almagest_geometry/concordance",
     "ptolemy-glossary": "almagest_geometry/glossary",
     "term-syntaxis-mathematike": "almagest_geometry/glossary",
     "term-tmema": "almagest_geometry/glossary",
@@ -4044,6 +4278,16 @@
     "person-syrus": "almagest_geometry/people/syrus",
     "person-theodosius": "almagest_geometry/people/theodosius",
     "almagest-geometry-title-el": "almagest_geometry/title-el",
+    "cite-apollonius-conics": "bibliography/apollonius-conics",
+    "cite-archimedes-dimensio": "bibliography/archimedes-dimensio",
+    "cite-aristotle-metaphysics": "bibliography/aristotle-metaphysics",
+    "cite-casey-1886": "bibliography/casey-1886",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "bibliography": "bibliography/index",
+    "ptolemy-bibliography": "bibliography/index",
+    "cite-menelaus-sphaerica": "bibliography/menelaus-sphaerica",
+    "ptolemy-concordance": "concordance",
+    "cite-halma-1813": "concordance",
     "ptolemy-modules": "modules/index",
     "planisphaerium-codex": "planisphaerium/index",
     "unit-4-planisphaerium-en": "planisphaerium/prop_01/index",
@@ -4129,9 +4373,13 @@
     "planisphaerium-prop-20-notes": "planisphaerium/prop_20/notes",
     "planisphaerium-prop-20-summary": "planisphaerium/prop_20/summary",
     "planisphaerium-title-la": "planisphaerium/title-la",
+    "cite-commandino-1558": "sources/commandino-1558",
+    "cite-heiberg-1898": "sources/heiberg-1898",
     "source-heiberg-1898-syntaxis-vol1": "sources/heiberg-1898-syntaxis-vol1",
+    "cite-heiberg-1907": "sources/heiberg-1907",
     "source-heiberg-1907-opera-minora": "sources/heiberg-1907-opera-minora",
     "sources": "sources/index",
+    "cite-manitius-1912": "sources/manitius-1912",
     "usage": "usage/index"
   }
 }
