@@ -79,5 +79,5 @@ Reference & Project
    usage/index
    demos/index
    modules/index
-   concordance
+   concordance/index
    bibliography/index

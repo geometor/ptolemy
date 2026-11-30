@@ -1411,7 +1411,10 @@
       "description": "Bidirectional mapping linking Claudius Ptolemy’s propositions in Almagest Book I and Planisphaerium to sister repositories across the GEOMETOR canon and to executable symbolic modules in geometor.ptolemy.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
-      "image_alt": "Cross-Corpus Geometric Concordance"
+      "image_alt": "Cross-Corpus Geometric Concordance",
+      "labels": [
+        "ptolemy-concordance"
+      ]
     },
     "almagest_geometry/glossary": {
       "id": "almagest_geometry/glossary",
@@ -1885,7 +1888,8 @@
       "url": "https://geometor.github.io/ptolemy/almagest_geometry/title-el.html",
       "subtitle": "Τὸ Πρῶτον Βιβλίον τῆς Μαθηματικῆς Συντάξεως (ed. J. L. Heiberg, 1898)",
       "kicker": "GEOMETOR • ptolemy",
-      "description_source": "empty",
+      "description": "/concordance/index",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
       "image_alt": "Κλαυδίου Πτολεμαίου Μαθηματικὴ Σύνταξις αʹ",
       "facets": {
@@ -2066,20 +2070,45 @@
         "cite-menelaus-sphaerica"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/halma-1813": {
+      "id": "concordance/halma-1813",
+      "docname": "concordance/halma-1813",
+      "type": "reference",
+      "title": "Halma 1813",
+      "url": "https://geometor.github.io/ptolemy/concordance/halma-1813.html",
+      "kicker": "GEOMETOR • ptolemy",
+      "description": "Halma (1813) (1813) Halma (1813) — Nicolas B. Halma (ed. & trans.), Composition mathématique de Claude Ptolémée, Tome Premier, with astronomical notes by J.-B. Delambre, Paris: Henri Grand, 1813. (Bilingual…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
+      "image_alt": "Halma 1813",
+      "facets": {
+        "year": "1813",
+        "year_sort": 1813,
+        "year_display": "1813",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "halma_1813"
+      },
+      "labels": [
+        "cite-halma-1813"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/ptolemy/concordance.html",
+      "url": "https://geometor.github.io/ptolemy/concordance/",
       "kicker": "GEOMETOR • ptolemy",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following ptolemy.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "ptolemy-concordance",
-        "cite-halma-1813"
+        "ptolemy-concordance-index"
       ]
     },
     "demos/index": {
@@ -4060,6 +4089,9 @@
           "Greek"
         ]
       },
+      "bib": {
+        "citation_key": "heiberg_1898_syntaxis_vol1"
+      },
       "labels": [
         "source-heiberg-1898-syntaxis-vol1"
       ]
@@ -4109,6 +4141,9 @@
         "languages": [
           "Greek"
         ]
+      },
+      "bib": {
+        "citation_key": "heiberg_1907_opera_minora"
       },
       "labels": [
         "source-heiberg-1907-opera-minora"
@@ -4240,6 +4275,7 @@
     "almagest-ch-16-en": "almagest_geometry/ch_16/index",
     "almagest-ch-16-notes": "almagest_geometry/ch_16/notes",
     "almagest-ch-16-summary": "almagest_geometry/ch_16/summary",
+    "ptolemy-concordance": "almagest_geometry/concordance",
     "ptolemy-glossary": "almagest_geometry/glossary",
     "term-syntaxis-mathematike": "almagest_geometry/glossary",
     "term-tmema": "almagest_geometry/glossary",
@@ -4286,8 +4322,8 @@
     "bibliography": "bibliography/index",
     "ptolemy-bibliography": "bibliography/index",
     "cite-menelaus-sphaerica": "bibliography/menelaus-sphaerica",
-    "ptolemy-concordance": "concordance",
-    "cite-halma-1813": "concordance",
+    "cite-halma-1813": "concordance/halma-1813",
+    "ptolemy-concordance-index": "concordance/index",
     "ptolemy-modules": "modules/index",
     "planisphaerium-codex": "planisphaerium/index",
     "unit-4-planisphaerium-en": "planisphaerium/prop_01/index",

@@ -49,7 +49,7 @@ For Ptolemy's companion treatise on stereographic projection, see :doc:`Planisph
 Scholarly Apparatus
 -------------------
 
-* :doc:`Geometric Concordance <concordance>` — Bidirectional mapping linking Ptolemy's propositions to Euclid, Apollonius, Archimedes, Menelaus, and modern geometry.
+* :doc:`Geometric Concordance </concordance/index>` — Bidirectional mapping linking Ptolemy's propositions to Euclid, Apollonius, Archimedes, Menelaus, and modern geometry.
 * :doc:`Bibliography </bibliography/index>` — Critical editions, ancient mathematical sources, and public-domain provenance.
 * :doc:`People <people/index>` — Prosopographical register of ancient and modern astronomers, geometers, and editors.
 * :doc:`Glossary <glossary>` — Lexicon of technical Greek and Latin mathematical terms.
