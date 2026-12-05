@@ -1,0 +1,21 @@
+:folio: 0444
+:page: 234
+:book: planisphaerium
+:unit: prop_04
+:section: §4
+:title: Heiberg 1907, p. 234 (§4)
+:language: la
+:kind: body
+:status: transcribed
+
+que nimirum et arcus :g:`ez` ad arcum :g:`ed <BD_ast>`, de circulo videlicet designato super triangulum :g:`edz`. Unde consequens est, ut, que fuerit linearum :g:`ez` et :g:`ed <BD_ast>` atque :g:`ed <BD_ast>` et :g:`ek <EK>`, eadem sit corde :g:`bt` ad cordam :g:`td` proportio.
+
+His habitis metiemur in primis utrumque arcuum :g:`gh` et :g:`gt` partibus XXIII punctis LI secundis XX ex eis, que CCCLX circulum rectum metiuntur; que par est, ut prediximus, utriusque tropicorum ab equinoctiali distantia in spera corporea.
+
+Erit igitur secundum hanc distantie quantitatem arcus :g:`bt` gradus CXIII puncta LI secunde XX ex numero eo, qui totum circulum metitur absolutis videlicet CCCLX gradibus, arcus autem :g:`bh` residuus de semicirculo gradus LXVI puncta VIII secunde XL, linea vero recta, corda videlicet arcus :g:`bt`, partes C puncta XXXIII secunde XXVIII ex eis partibus, que CXX totam circuli diametrum metiuntur, **quemadmodum in Almagesti constitutum est**, corda vero :g:`bh` partes LXV puncta XXIX secunde 0 est.
+
+Ergo que proportio partium C cum punctis XXXIII secundis XXVIII ad partes LXV cum punctis XXIX secundis 0, ea est linee :g:`ez` ad lineam :g:`ed <BD_ast>` atque :g:`ed <BD_ast>` ad lineam :g:`ek <EK>`.
+
+Quoniam igitur :g:`ed <BD_ast>` semidiametros circuli recti absolute LX partium est, metiuntur quidem ex eis partibus XCII puncta VIII secunde XV lineam :g:`ez` semidiametrum hyemalis tropici, semidiametrum autem estivi partes XXXIX puncta IIII secunde XVIIII.
+
+Ex his consequens est, quoniam hec semidiametra simul iuncta totam zodiaci diametrum faciunt, simul autem accepta sunt partes CXXXI puncta XII secunde XXXIIII,

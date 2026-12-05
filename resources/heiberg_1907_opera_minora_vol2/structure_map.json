@@ -1,0 +1,4575 @@
+{
+  "schema_version": "1.0.0",
+  "edition": "heiberg_1907_opera_minora_vol2",
+  "book_docsrc": "planisphaerium",
+  "title": "Planisphere (Planisphaerium)",
+  "author": "Claudius Ptolemy (trans. Hermann of Carinthia, ed. J. L. Heiberg)",
+  "year": 1907,
+  "publisher": "Leipzig: B. G. Teubner",
+  "source_doi": "10.1017/CBO9781139628648",
+  "total_scans": 492,
+  "folios": {
+    "0001": {
+      "page": "prelim-1",
+      "leaf": 0,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Cambridge Library Collection (2014) digital reissue series notice and publication colophon."
+    },
+    "0002": {
+      "page": "prelim-2",
+      "leaf": 1,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Cambridge Library Collection (2014) digital reissue series notice and publication colophon."
+    },
+    "0003": {
+      "page": "prelim-3",
+      "leaf": 2,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Cambridge Library Collection (2014) digital reissue series notice and publication colophon."
+    },
+    "0004": {
+      "page": "prelim-4",
+      "leaf": 3,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Cambridge Library Collection (2014) digital reissue series notice and publication colophon."
+    },
+    "0005": {
+      "page": "blank",
+      "leaf": 4,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank preliminary leaf preceding frontispiece plate."
+    },
+    "0006": {
+      "page": "frontispiece",
+      "leaf": 5,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Phototype manuscript plate (*Cod. Vatic. Gr. 1594 fol. 185v*) accompanying Heiberg Vol. II (*Opera Astronomica Minora*)."
+    },
+    "0007": {
+      "page": "i",
+      "leaf": 6,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Teubner 1907 title page for *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II, edited by J. L. Heiberg."
+    },
+    "0008": {
+      "page": "ii",
+      "leaf": 7,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Title-page verso of Vol. II carrying Teubner printer imprint (p. [ii])."
+    },
+    "0009": {
+      "page": "iii",
+      "leaf": 8,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. III), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0010": {
+      "page": "iv",
+      "leaf": 9,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. IV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0011": {
+      "page": "v",
+      "leaf": 10,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. V), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0012": {
+      "page": "vi",
+      "leaf": 11,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. VI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0013": {
+      "page": "vii",
+      "leaf": 12,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. VII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0014": {
+      "page": "viii",
+      "leaf": 13,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. VIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0015": {
+      "page": "ix",
+      "leaf": 14,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. IX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0016": {
+      "page": "x",
+      "leaf": 15,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. X), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0017": {
+      "page": "xi",
+      "leaf": 16,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0018": {
+      "page": "xii",
+      "leaf": 17,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0019": {
+      "page": "xiii",
+      "leaf": 18,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0020": {
+      "page": "xiv",
+      "leaf": 19,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0021": {
+      "page": "xv",
+      "leaf": 20,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0022": {
+      "page": "xvi",
+      "leaf": 21,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0023": {
+      "page": "xvii",
+      "leaf": 22,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0024": {
+      "page": "xviii",
+      "leaf": 23,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0025": {
+      "page": "xix",
+      "leaf": 24,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0026": {
+      "page": "xx",
+      "leaf": 25,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0027": {
+      "page": "xxi",
+      "leaf": 26,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0028": {
+      "page": "xxii",
+      "leaf": 27,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0029": {
+      "page": "xxiii",
+      "leaf": 28,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0030": {
+      "page": "xxiv",
+      "leaf": 29,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0031": {
+      "page": "xxv",
+      "leaf": 30,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0032": {
+      "page": "xxvi",
+      "leaf": 31,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0033": {
+      "page": "xxvii",
+      "leaf": 32,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0034": {
+      "page": "xxviii",
+      "leaf": 33,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0035": {
+      "page": "xxix",
+      "leaf": 34,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0036": {
+      "page": "xxx",
+      "leaf": 35,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0037": {
+      "page": "xxxi",
+      "leaf": 36,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0038": {
+      "page": "xxxii",
+      "leaf": 37,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0039": {
+      "page": "xxxiii",
+      "leaf": 38,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0040": {
+      "page": "xxxiv",
+      "leaf": 39,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0041": {
+      "page": "xxxv",
+      "leaf": 40,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0042": {
+      "page": "xxxvi",
+      "leaf": 41,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0043": {
+      "page": "xxxvii",
+      "leaf": 42,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0044": {
+      "page": "xxxviii",
+      "leaf": 43,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0045": {
+      "page": "xxxix",
+      "leaf": 44,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XXXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0046": {
+      "page": "xl",
+      "leaf": 45,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XL), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0047": {
+      "page": "xli",
+      "leaf": 46,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0048": {
+      "page": "xlii",
+      "leaf": 47,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0049": {
+      "page": "xliii",
+      "leaf": 48,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0050": {
+      "page": "xliv",
+      "leaf": 49,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0051": {
+      "page": "xlv",
+      "leaf": 50,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0052": {
+      "page": "xlvi",
+      "leaf": 51,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0053": {
+      "page": "xlvii",
+      "leaf": 52,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0054": {
+      "page": "xlviii",
+      "leaf": 53,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0055": {
+      "page": "xlix",
+      "leaf": 54,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XLIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0056": {
+      "page": "l",
+      "leaf": 55,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. L), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0057": {
+      "page": "li",
+      "leaf": 56,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0058": {
+      "page": "lii",
+      "leaf": 57,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0059": {
+      "page": "liii",
+      "leaf": 58,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0060": {
+      "page": "liv",
+      "leaf": 59,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0061": {
+      "page": "lv",
+      "leaf": 60,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0062": {
+      "page": "lvi",
+      "leaf": 61,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0063": {
+      "page": "lvii",
+      "leaf": 62,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0064": {
+      "page": "lviii",
+      "leaf": 63,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0065": {
+      "page": "lix",
+      "leaf": 64,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0066": {
+      "page": "lx",
+      "leaf": 65,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0067": {
+      "page": "lxi",
+      "leaf": 66,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0068": {
+      "page": "lxii",
+      "leaf": 67,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0069": {
+      "page": "lxiii",
+      "leaf": 68,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0070": {
+      "page": "lxiv",
+      "leaf": 69,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0071": {
+      "page": "lxv",
+      "leaf": 70,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0072": {
+      "page": "lxvi",
+      "leaf": 71,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0073": {
+      "page": "lxvii",
+      "leaf": 72,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0074": {
+      "page": "lxviii",
+      "leaf": 73,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0075": {
+      "page": "lxix",
+      "leaf": 74,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0076": {
+      "page": "lxx",
+      "leaf": 75,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0077": {
+      "page": "lxxi",
+      "leaf": 76,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0078": {
+      "page": "lxxii",
+      "leaf": 77,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0079": {
+      "page": "lxxiii",
+      "leaf": 78,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0080": {
+      "page": "lxxiv",
+      "leaf": 79,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0081": {
+      "page": "lxxv",
+      "leaf": 80,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0082": {
+      "page": "lxxvi",
+      "leaf": 81,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0083": {
+      "page": "lxxvii",
+      "leaf": 82,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0084": {
+      "page": "lxxviii",
+      "leaf": 83,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0085": {
+      "page": "lxxix",
+      "leaf": 84,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0086": {
+      "page": "lxxx",
+      "leaf": 85,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0087": {
+      "page": "lxxxi",
+      "leaf": 86,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0088": {
+      "page": "lxxxii",
+      "leaf": 87,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0089": {
+      "page": "lxxxiii",
+      "leaf": 88,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0090": {
+      "page": "lxxxiv",
+      "leaf": 89,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0091": {
+      "page": "lxxxv",
+      "leaf": 90,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0092": {
+      "page": "lxxxvi",
+      "leaf": 91,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0093": {
+      "page": "lxxxvii",
+      "leaf": 92,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0094": {
+      "page": "lxxxviii",
+      "leaf": 93,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0095": {
+      "page": "lxxxix",
+      "leaf": 94,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. LXXXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0096": {
+      "page": "xc",
+      "leaf": 95,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XC), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0097": {
+      "page": "xci",
+      "leaf": 96,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0098": {
+      "page": "xcii",
+      "leaf": 97,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0099": {
+      "page": "xciii",
+      "leaf": 98,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0100": {
+      "page": "xciv",
+      "leaf": 99,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0101": {
+      "page": "xcv",
+      "leaf": 100,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0102": {
+      "page": "xcvi",
+      "leaf": 101,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0103": {
+      "page": "xcvii",
+      "leaf": 102,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0104": {
+      "page": "xcviii",
+      "leaf": 103,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0105": {
+      "page": "xcix",
+      "leaf": 104,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. XCIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0106": {
+      "page": "c",
+      "leaf": 105,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. C), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0107": {
+      "page": "ci",
+      "leaf": 106,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0108": {
+      "page": "cii",
+      "leaf": 107,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0109": {
+      "page": "ciii",
+      "leaf": 108,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0110": {
+      "page": "civ",
+      "leaf": 109,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0111": {
+      "page": "cv",
+      "leaf": 110,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0112": {
+      "page": "cvi",
+      "leaf": 111,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0113": {
+      "page": "cvii",
+      "leaf": 112,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0114": {
+      "page": "cviii",
+      "leaf": 113,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0115": {
+      "page": "cix",
+      "leaf": 114,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0116": {
+      "page": "cx",
+      "leaf": 115,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0117": {
+      "page": "cxi",
+      "leaf": 116,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0118": {
+      "page": "cxii",
+      "leaf": 117,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0119": {
+      "page": "cxiii",
+      "leaf": 118,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0120": {
+      "page": "cxiv",
+      "leaf": 119,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0121": {
+      "page": "cxv",
+      "leaf": 120,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0122": {
+      "page": "cxvi",
+      "leaf": 121,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0123": {
+      "page": "cxvii",
+      "leaf": 122,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0124": {
+      "page": "cxviii",
+      "leaf": 123,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0125": {
+      "page": "cxix",
+      "leaf": 124,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0126": {
+      "page": "cxx",
+      "leaf": 125,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0127": {
+      "page": "cxxi",
+      "leaf": 126,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0128": {
+      "page": "cxxii",
+      "leaf": 127,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0129": {
+      "page": "cxxiii",
+      "leaf": 128,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0130": {
+      "page": "cxxiv",
+      "leaf": 129,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0131": {
+      "page": "cxxv",
+      "leaf": 130,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0132": {
+      "page": "cxxvi",
+      "leaf": 131,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0133": {
+      "page": "cxxvii",
+      "leaf": 132,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0134": {
+      "page": "cxxviii",
+      "leaf": 133,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0135": {
+      "page": "cxxix",
+      "leaf": 134,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0136": {
+      "page": "cxxx",
+      "leaf": 135,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0137": {
+      "page": "cxxxi",
+      "leaf": 136,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0138": {
+      "page": "cxxxii",
+      "leaf": 137,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0139": {
+      "page": "cxxxiii",
+      "leaf": 138,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0140": {
+      "page": "cxxxiv",
+      "leaf": 139,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0141": {
+      "page": "cxxxv",
+      "leaf": 140,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0142": {
+      "page": "cxxxvi",
+      "leaf": 141,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0143": {
+      "page": "cxxxvii",
+      "leaf": 142,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0144": {
+      "page": "cxxxviii",
+      "leaf": 143,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0145": {
+      "page": "cxxxix",
+      "leaf": 144,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXXXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0146": {
+      "page": "cxl",
+      "leaf": 145,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXL), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0147": {
+      "page": "cxli",
+      "leaf": 146,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0148": {
+      "page": "cxlii",
+      "leaf": 147,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0149": {
+      "page": "cxliii",
+      "leaf": 148,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0150": {
+      "page": "cxliv",
+      "leaf": 149,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0151": {
+      "page": "cxlv",
+      "leaf": 150,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0152": {
+      "page": "cxlvi",
+      "leaf": 151,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0153": {
+      "page": "cxlvii",
+      "leaf": 152,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0154": {
+      "page": "cxlviii",
+      "leaf": 153,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0155": {
+      "page": "cxlix",
+      "leaf": 154,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXLIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0156": {
+      "page": "cl",
+      "leaf": 155,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CL), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0157": {
+      "page": "cli",
+      "leaf": 156,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0158": {
+      "page": "clii",
+      "leaf": 157,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0159": {
+      "page": "cliii",
+      "leaf": 158,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0160": {
+      "page": "cliv",
+      "leaf": 159,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0161": {
+      "page": "clv",
+      "leaf": 160,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0162": {
+      "page": "clvi",
+      "leaf": 161,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0163": {
+      "page": "clvii",
+      "leaf": 162,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0164": {
+      "page": "clviii",
+      "leaf": 163,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0165": {
+      "page": "clix",
+      "leaf": 164,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0166": {
+      "page": "clx",
+      "leaf": 165,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0167": {
+      "page": "clxi",
+      "leaf": 166,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0168": {
+      "page": "clxii",
+      "leaf": 167,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0169": {
+      "page": "clxiii",
+      "leaf": 168,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0170": {
+      "page": "clxiv",
+      "leaf": 169,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0171": {
+      "page": "clxv",
+      "leaf": 170,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0172": {
+      "page": "clxvi",
+      "leaf": 171,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0173": {
+      "page": "clxvii",
+      "leaf": 172,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0174": {
+      "page": "clxviii",
+      "leaf": 173,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0175": {
+      "page": "clxix",
+      "leaf": 174,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0176": {
+      "page": "clxx",
+      "leaf": 175,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0177": {
+      "page": "clxxi",
+      "leaf": 176,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0178": {
+      "page": "clxxii",
+      "leaf": 177,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0179": {
+      "page": "clxxiii",
+      "leaf": 178,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0180": {
+      "page": "clxxiv",
+      "leaf": 179,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0181": {
+      "page": "clxxv",
+      "leaf": 180,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0182": {
+      "page": "clxxvi",
+      "leaf": 181,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0183": {
+      "page": "clxxvii",
+      "leaf": 182,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0184": {
+      "page": "clxxviii",
+      "leaf": 183,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0185": {
+      "page": "clxxix",
+      "leaf": 184,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0186": {
+      "page": "clxxx",
+      "leaf": 185,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0187": {
+      "page": "clxxxi",
+      "leaf": 186,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0188": {
+      "page": "clxxxii",
+      "leaf": 187,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0189": {
+      "page": "clxxxiii",
+      "leaf": 188,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0190": {
+      "page": "clxxxiv",
+      "leaf": 189,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0191": {
+      "page": "clxxxv",
+      "leaf": 190,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0192": {
+      "page": "clxxxvi",
+      "leaf": 191,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0193": {
+      "page": "clxxxvii",
+      "leaf": 192,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0194": {
+      "page": "clxxxviii",
+      "leaf": 193,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0195": {
+      "page": "clxxxix",
+      "leaf": 194,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CLXXXIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0196": {
+      "page": "cxc",
+      "leaf": 195,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXC), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0197": {
+      "page": "cxci",
+      "leaf": 196,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0198": {
+      "page": "cxcii",
+      "leaf": 197,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0199": {
+      "page": "cxciii",
+      "leaf": 198,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0200": {
+      "page": "cxciv",
+      "leaf": 199,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCIV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0201": {
+      "page": "cxcv",
+      "leaf": 200,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCV), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0202": {
+      "page": "cxcvi",
+      "leaf": 201,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCVI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0203": {
+      "page": "cxcvii",
+      "leaf": 202,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCVII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0204": {
+      "page": "cxcviii",
+      "leaf": 203,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCVIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0205": {
+      "page": "cxcix",
+      "leaf": 204,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CXCIX), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0206": {
+      "page": "cc",
+      "leaf": 205,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CC), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0207": {
+      "page": "cci",
+      "leaf": 206,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CCI), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0208": {
+      "page": "ccii",
+      "leaf": 207,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CCII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0209": {
+      "page": "cciii",
+      "leaf": 208,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's Latin *Prolegomena* to Vol. II (p. CCIII), critical manuscript survey outside the *Planisphaerium* Latin text."
+    },
+    "0210": {
+      "page": "cciv",
+      "leaf": 209,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso closing Heiberg's Latin Prolegomena (p. [cciv])."
+    },
+    "0211": {
+      "page": "1",
+      "leaf": 210,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 1), outside the *Planisphaerium* codex scope."
+    },
+    "0212": {
+      "page": "2",
+      "leaf": 211,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 2), outside the *Planisphaerium* codex scope."
+    },
+    "0213": {
+      "page": "3",
+      "leaf": 212,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 3), outside the *Planisphaerium* codex scope."
+    },
+    "0214": {
+      "page": "4",
+      "leaf": 213,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 4), outside the *Planisphaerium* codex scope."
+    },
+    "0215": {
+      "page": "5",
+      "leaf": 214,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 5), outside the *Planisphaerium* codex scope."
+    },
+    "0216": {
+      "page": "6",
+      "leaf": 215,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 6), outside the *Planisphaerium* codex scope."
+    },
+    "0217": {
+      "page": "7",
+      "leaf": 216,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 7), outside the *Planisphaerium* codex scope."
+    },
+    "0218": {
+      "page": "8",
+      "leaf": 217,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 8), outside the *Planisphaerium* codex scope."
+    },
+    "0219": {
+      "page": "9",
+      "leaf": 218,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 9), outside the *Planisphaerium* codex scope."
+    },
+    "0220": {
+      "page": "10",
+      "leaf": 219,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 10), outside the *Planisphaerium* codex scope."
+    },
+    "0221": {
+      "page": "11",
+      "leaf": 220,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 11), outside the *Planisphaerium* codex scope."
+    },
+    "0222": {
+      "page": "12",
+      "leaf": 221,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 12), outside the *Planisphaerium* codex scope."
+    },
+    "0223": {
+      "page": "13",
+      "leaf": 222,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 13), outside the *Planisphaerium* codex scope."
+    },
+    "0224": {
+      "page": "14",
+      "leaf": 223,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 14), outside the *Planisphaerium* codex scope."
+    },
+    "0225": {
+      "page": "15",
+      "leaf": 224,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 15), outside the *Planisphaerium* codex scope."
+    },
+    "0226": {
+      "page": "16",
+      "leaf": 225,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 16), outside the *Planisphaerium* codex scope."
+    },
+    "0227": {
+      "page": "17",
+      "leaf": 226,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 17), outside the *Planisphaerium* codex scope."
+    },
+    "0228": {
+      "page": "18",
+      "leaf": 227,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 18), outside the *Planisphaerium* codex scope."
+    },
+    "0229": {
+      "page": "19",
+      "leaf": 228,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 19), outside the *Planisphaerium* codex scope."
+    },
+    "0230": {
+      "page": "20",
+      "leaf": 229,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 20), outside the *Planisphaerium* codex scope."
+    },
+    "0231": {
+      "page": "21",
+      "leaf": 230,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 21), outside the *Planisphaerium* codex scope."
+    },
+    "0232": {
+      "page": "22",
+      "leaf": 231,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 22), outside the *Planisphaerium* codex scope."
+    },
+    "0233": {
+      "page": "23",
+      "leaf": 232,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 23), outside the *Planisphaerium* codex scope."
+    },
+    "0234": {
+      "page": "24",
+      "leaf": 233,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 24), outside the *Planisphaerium* codex scope."
+    },
+    "0235": {
+      "page": "25",
+      "leaf": 234,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 25), outside the *Planisphaerium* codex scope."
+    },
+    "0236": {
+      "page": "26",
+      "leaf": 235,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 26), outside the *Planisphaerium* codex scope."
+    },
+    "0237": {
+      "page": "27",
+      "leaf": 236,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 27), outside the *Planisphaerium* codex scope."
+    },
+    "0238": {
+      "page": "28",
+      "leaf": 237,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 28), outside the *Planisphaerium* codex scope."
+    },
+    "0239": {
+      "page": "29",
+      "leaf": 238,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 29), outside the *Planisphaerium* codex scope."
+    },
+    "0240": {
+      "page": "30",
+      "leaf": 239,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 30), outside the *Planisphaerium* codex scope."
+    },
+    "0241": {
+      "page": "31",
+      "leaf": 240,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 31), outside the *Planisphaerium* codex scope."
+    },
+    "0242": {
+      "page": "32",
+      "leaf": 241,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 32), outside the *Planisphaerium* codex scope."
+    },
+    "0243": {
+      "page": "33",
+      "leaf": 242,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 33), outside the *Planisphaerium* codex scope."
+    },
+    "0244": {
+      "page": "34",
+      "leaf": 243,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 34), outside the *Planisphaerium* codex scope."
+    },
+    "0245": {
+      "page": "35",
+      "leaf": 244,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 35), outside the *Planisphaerium* codex scope."
+    },
+    "0246": {
+      "page": "36",
+      "leaf": 245,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 36), outside the *Planisphaerium* codex scope."
+    },
+    "0247": {
+      "page": "37",
+      "leaf": 246,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 37), outside the *Planisphaerium* codex scope."
+    },
+    "0248": {
+      "page": "38",
+      "leaf": 247,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 38), outside the *Planisphaerium* codex scope."
+    },
+    "0249": {
+      "page": "39",
+      "leaf": 248,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 39), outside the *Planisphaerium* codex scope."
+    },
+    "0250": {
+      "page": "40",
+      "leaf": 249,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 40), outside the *Planisphaerium* codex scope."
+    },
+    "0251": {
+      "page": "41",
+      "leaf": 250,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 41), outside the *Planisphaerium* codex scope."
+    },
+    "0252": {
+      "page": "42",
+      "leaf": 251,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 42), outside the *Planisphaerium* codex scope."
+    },
+    "0253": {
+      "page": "43",
+      "leaf": 252,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 43), outside the *Planisphaerium* codex scope."
+    },
+    "0254": {
+      "page": "44",
+      "leaf": 253,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 44), outside the *Planisphaerium* codex scope."
+    },
+    "0255": {
+      "page": "45",
+      "leaf": 254,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 45), outside the *Planisphaerium* codex scope."
+    },
+    "0256": {
+      "page": "46",
+      "leaf": 255,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 46), outside the *Planisphaerium* codex scope."
+    },
+    "0257": {
+      "page": "47",
+      "leaf": 256,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 47), outside the *Planisphaerium* codex scope."
+    },
+    "0258": {
+      "page": "48",
+      "leaf": 257,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 48), outside the *Planisphaerium* codex scope."
+    },
+    "0259": {
+      "page": "49",
+      "leaf": 258,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 49), outside the *Planisphaerium* codex scope."
+    },
+    "0260": {
+      "page": "50",
+      "leaf": 259,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 50), outside the *Planisphaerium* codex scope."
+    },
+    "0261": {
+      "page": "51",
+      "leaf": 260,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 51), outside the *Planisphaerium* codex scope."
+    },
+    "0262": {
+      "page": "52",
+      "leaf": 261,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 52), outside the *Planisphaerium* codex scope."
+    },
+    "0263": {
+      "page": "53",
+      "leaf": 262,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 53), outside the *Planisphaerium* codex scope."
+    },
+    "0264": {
+      "page": "54",
+      "leaf": 263,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 54), outside the *Planisphaerium* codex scope."
+    },
+    "0265": {
+      "page": "55",
+      "leaf": 264,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 55), outside the *Planisphaerium* codex scope."
+    },
+    "0266": {
+      "page": "56",
+      "leaf": 265,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 56), outside the *Planisphaerium* codex scope."
+    },
+    "0267": {
+      "page": "57",
+      "leaf": 266,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 57), outside the *Planisphaerium* codex scope."
+    },
+    "0268": {
+      "page": "58",
+      "leaf": 267,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 58), outside the *Planisphaerium* codex scope."
+    },
+    "0269": {
+      "page": "59",
+      "leaf": 268,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 59), outside the *Planisphaerium* codex scope."
+    },
+    "0270": {
+      "page": "60",
+      "leaf": 269,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 60), outside the *Planisphaerium* codex scope."
+    },
+    "0271": {
+      "page": "61",
+      "leaf": 270,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 61), outside the *Planisphaerium* codex scope."
+    },
+    "0272": {
+      "page": "62",
+      "leaf": 271,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 62), outside the *Planisphaerium* codex scope."
+    },
+    "0273": {
+      "page": "63",
+      "leaf": 272,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 63), outside the *Planisphaerium* codex scope."
+    },
+    "0274": {
+      "page": "64",
+      "leaf": 273,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 64), outside the *Planisphaerium* codex scope."
+    },
+    "0275": {
+      "page": "65",
+      "leaf": 274,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 65), outside the *Planisphaerium* codex scope."
+    },
+    "0276": {
+      "page": "66",
+      "leaf": 275,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 66), outside the *Planisphaerium* codex scope."
+    },
+    "0277": {
+      "page": "67",
+      "leaf": 276,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 67), outside the *Planisphaerium* codex scope."
+    },
+    "0278": {
+      "page": "68",
+      "leaf": 277,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [68]) separating bound-with treatises in Heiberg Vol. II."
+    },
+    "0279": {
+      "page": "69",
+      "leaf": 278,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 69), outside the *Planisphaerium* codex scope."
+    },
+    "0280": {
+      "page": "70",
+      "leaf": 279,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 70), outside the *Planisphaerium* codex scope."
+    },
+    "0281": {
+      "page": "71",
+      "leaf": 280,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 71), outside the *Planisphaerium* codex scope."
+    },
+    "0282": {
+      "page": "72",
+      "leaf": 281,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 72), outside the *Planisphaerium* codex scope."
+    },
+    "0283": {
+      "page": "73",
+      "leaf": 282,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 73), outside the *Planisphaerium* codex scope."
+    },
+    "0284": {
+      "page": "74",
+      "leaf": 283,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 74), outside the *Planisphaerium* codex scope."
+    },
+    "0285": {
+      "page": "75",
+      "leaf": 284,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 75), outside the *Planisphaerium* codex scope."
+    },
+    "0286": {
+      "page": "76",
+      "leaf": 285,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 76), outside the *Planisphaerium* codex scope."
+    },
+    "0287": {
+      "page": "77",
+      "leaf": 286,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 77), outside the *Planisphaerium* codex scope."
+    },
+    "0288": {
+      "page": "78",
+      "leaf": 287,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 78), outside the *Planisphaerium* codex scope."
+    },
+    "0289": {
+      "page": "79",
+      "leaf": 288,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 79), outside the *Planisphaerium* codex scope."
+    },
+    "0290": {
+      "page": "80",
+      "leaf": 289,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 80), outside the *Planisphaerium* codex scope."
+    },
+    "0291": {
+      "page": "81",
+      "leaf": 290,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 81), outside the *Planisphaerium* codex scope."
+    },
+    "0292": {
+      "page": "82",
+      "leaf": 291,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 82), outside the *Planisphaerium* codex scope."
+    },
+    "0293": {
+      "page": "83",
+      "leaf": 292,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 83), outside the *Planisphaerium* codex scope."
+    },
+    "0294": {
+      "page": "84",
+      "leaf": 293,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 84), outside the *Planisphaerium* codex scope."
+    },
+    "0295": {
+      "page": "85",
+      "leaf": 294,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 85), outside the *Planisphaerium* codex scope."
+    },
+    "0296": {
+      "page": "86",
+      "leaf": 295,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 86), outside the *Planisphaerium* codex scope."
+    },
+    "0297": {
+      "page": "87",
+      "leaf": 296,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 87), outside the *Planisphaerium* codex scope."
+    },
+    "0298": {
+      "page": "88",
+      "leaf": 297,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 88), outside the *Planisphaerium* codex scope."
+    },
+    "0299": {
+      "page": "89",
+      "leaf": 298,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 89), outside the *Planisphaerium* codex scope."
+    },
+    "0300": {
+      "page": "90",
+      "leaf": 299,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 90), outside the *Planisphaerium* codex scope."
+    },
+    "0301": {
+      "page": "91",
+      "leaf": 300,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 91), outside the *Planisphaerium* codex scope."
+    },
+    "0302": {
+      "page": "92",
+      "leaf": 301,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 92), outside the *Planisphaerium* codex scope."
+    },
+    "0303": {
+      "page": "93",
+      "leaf": 302,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 93), outside the *Planisphaerium* codex scope."
+    },
+    "0304": {
+      "page": "94",
+      "leaf": 303,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 94), outside the *Planisphaerium* codex scope."
+    },
+    "0305": {
+      "page": "95",
+      "leaf": 304,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 95), outside the *Planisphaerium* codex scope."
+    },
+    "0306": {
+      "page": "96",
+      "leaf": 305,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 96), outside the *Planisphaerium* codex scope."
+    },
+    "0307": {
+      "page": "97",
+      "leaf": 306,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 97), outside the *Planisphaerium* codex scope."
+    },
+    "0308": {
+      "page": "98",
+      "leaf": 307,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 98), outside the *Planisphaerium* codex scope."
+    },
+    "0309": {
+      "page": "99",
+      "leaf": 308,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 99), outside the *Planisphaerium* codex scope."
+    },
+    "0310": {
+      "page": "100",
+      "leaf": 309,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 100), outside the *Planisphaerium* codex scope."
+    },
+    "0311": {
+      "page": "101",
+      "leaf": 310,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 101), outside the *Planisphaerium* codex scope."
+    },
+    "0312": {
+      "page": "102",
+      "leaf": 311,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 102), outside the *Planisphaerium* codex scope."
+    },
+    "0313": {
+      "page": "103",
+      "leaf": 312,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 103), outside the *Planisphaerium* codex scope."
+    },
+    "0314": {
+      "page": "104",
+      "leaf": 313,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 104), outside the *Planisphaerium* codex scope."
+    },
+    "0315": {
+      "page": "105",
+      "leaf": 314,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 105), outside the *Planisphaerium* codex scope."
+    },
+    "0316": {
+      "page": "106",
+      "leaf": 315,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 106), outside the *Planisphaerium* codex scope."
+    },
+    "0317": {
+      "page": "107",
+      "leaf": 316,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 107), outside the *Planisphaerium* codex scope."
+    },
+    "0318": {
+      "page": "108",
+      "leaf": 317,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [108]) separating bound-with treatises in Heiberg Vol. II."
+    },
+    "0319": {
+      "page": "109",
+      "leaf": 318,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 109), outside the *Planisphaerium* codex scope."
+    },
+    "0320": {
+      "page": "110",
+      "leaf": 319,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 110), outside the *Planisphaerium* codex scope."
+    },
+    "0321": {
+      "page": "111",
+      "leaf": 320,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 111), outside the *Planisphaerium* codex scope."
+    },
+    "0322": {
+      "page": "112",
+      "leaf": 321,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 112), outside the *Planisphaerium* codex scope."
+    },
+    "0323": {
+      "page": "113",
+      "leaf": 322,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 113), outside the *Planisphaerium* codex scope."
+    },
+    "0324": {
+      "page": "114",
+      "leaf": 323,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 114), outside the *Planisphaerium* codex scope."
+    },
+    "0325": {
+      "page": "115",
+      "leaf": 324,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 115), outside the *Planisphaerium* codex scope."
+    },
+    "0326": {
+      "page": "116",
+      "leaf": 325,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 116), outside the *Planisphaerium* codex scope."
+    },
+    "0327": {
+      "page": "117",
+      "leaf": 326,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 117), outside the *Planisphaerium* codex scope."
+    },
+    "0328": {
+      "page": "118",
+      "leaf": 327,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 118), outside the *Planisphaerium* codex scope."
+    },
+    "0329": {
+      "page": "119",
+      "leaf": 328,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 119), outside the *Planisphaerium* codex scope."
+    },
+    "0330": {
+      "page": "120",
+      "leaf": 329,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 120), outside the *Planisphaerium* codex scope."
+    },
+    "0331": {
+      "page": "121",
+      "leaf": 330,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 121), outside the *Planisphaerium* codex scope."
+    },
+    "0332": {
+      "page": "122",
+      "leaf": 331,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 122), outside the *Planisphaerium* codex scope."
+    },
+    "0333": {
+      "page": "123",
+      "leaf": 332,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 123), outside the *Planisphaerium* codex scope."
+    },
+    "0334": {
+      "page": "124",
+      "leaf": 333,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 124), outside the *Planisphaerium* codex scope."
+    },
+    "0335": {
+      "page": "125",
+      "leaf": 334,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 125), outside the *Planisphaerium* codex scope."
+    },
+    "0336": {
+      "page": "126",
+      "leaf": 335,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 126), outside the *Planisphaerium* codex scope."
+    },
+    "0337": {
+      "page": "127",
+      "leaf": 336,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 127), outside the *Planisphaerium* codex scope."
+    },
+    "0338": {
+      "page": "128",
+      "leaf": 337,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 128), outside the *Planisphaerium* codex scope."
+    },
+    "0339": {
+      "page": "129",
+      "leaf": 338,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 129), outside the *Planisphaerium* codex scope."
+    },
+    "0340": {
+      "page": "130",
+      "leaf": 339,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 130), outside the *Planisphaerium* codex scope."
+    },
+    "0341": {
+      "page": "131",
+      "leaf": 340,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 131), outside the *Planisphaerium* codex scope."
+    },
+    "0342": {
+      "page": "132",
+      "leaf": 341,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 132), outside the *Planisphaerium* codex scope."
+    },
+    "0343": {
+      "page": "133",
+      "leaf": 342,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 133), outside the *Planisphaerium* codex scope."
+    },
+    "0344": {
+      "page": "134",
+      "leaf": 343,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 134), outside the *Planisphaerium* codex scope."
+    },
+    "0345": {
+      "page": "135",
+      "leaf": 344,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 135), outside the *Planisphaerium* codex scope."
+    },
+    "0346": {
+      "page": "136",
+      "leaf": 345,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 136), outside the *Planisphaerium* codex scope."
+    },
+    "0347": {
+      "page": "137",
+      "leaf": 346,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 137), outside the *Planisphaerium* codex scope."
+    },
+    "0348": {
+      "page": "138",
+      "leaf": 347,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 138), outside the *Planisphaerium* codex scope."
+    },
+    "0349": {
+      "page": "139",
+      "leaf": 348,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 139), outside the *Planisphaerium* codex scope."
+    },
+    "0350": {
+      "page": "140",
+      "leaf": 349,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 140), outside the *Planisphaerium* codex scope."
+    },
+    "0351": {
+      "page": "141",
+      "leaf": 350,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 141), outside the *Planisphaerium* codex scope."
+    },
+    "0352": {
+      "page": "142",
+      "leaf": 351,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 142), outside the *Planisphaerium* codex scope."
+    },
+    "0353": {
+      "page": "143",
+      "leaf": 352,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 143), outside the *Planisphaerium* codex scope."
+    },
+    "0354": {
+      "page": "144",
+      "leaf": 353,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 144), outside the *Planisphaerium* codex scope."
+    },
+    "0355": {
+      "page": "145",
+      "leaf": 354,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 145), outside the *Planisphaerium* codex scope."
+    },
+    "0356": {
+      "page": "146",
+      "leaf": 355,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [146]) separating bound-with treatises in Heiberg Vol. II."
+    },
+    "0357": {
+      "page": "147",
+      "leaf": 356,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 147), outside the *Planisphaerium* codex scope."
+    },
+    "0358": {
+      "page": "148",
+      "leaf": 357,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 148), outside the *Planisphaerium* codex scope."
+    },
+    "0359": {
+      "page": "149",
+      "leaf": 358,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 149), outside the *Planisphaerium* codex scope."
+    },
+    "0360": {
+      "page": "150",
+      "leaf": 359,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 150), outside the *Planisphaerium* codex scope."
+    },
+    "0361": {
+      "page": "151",
+      "leaf": 360,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 151), outside the *Planisphaerium* codex scope."
+    },
+    "0362": {
+      "page": "152",
+      "leaf": 361,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 152), outside the *Planisphaerium* codex scope."
+    },
+    "0363": {
+      "page": "153",
+      "leaf": 362,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 153), outside the *Planisphaerium* codex scope."
+    },
+    "0364": {
+      "page": "154",
+      "leaf": 363,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 154), outside the *Planisphaerium* codex scope."
+    },
+    "0365": {
+      "page": "155",
+      "leaf": 364,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 155), outside the *Planisphaerium* codex scope."
+    },
+    "0366": {
+      "page": "156",
+      "leaf": 365,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [156]) separating bound-with treatises in Heiberg Vol. II."
+    },
+    "0367": {
+      "page": "157",
+      "leaf": 366,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 157), outside the *Planisphaerium* codex scope."
+    },
+    "0368": {
+      "page": "158",
+      "leaf": 367,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [158]) separating bound-with treatises in Heiberg Vol. II."
+    },
+    "0369": {
+      "page": "159",
+      "leaf": 368,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 159), outside the *Planisphaerium* codex scope."
+    },
+    "0370": {
+      "page": "160",
+      "leaf": 369,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 160), outside the *Planisphaerium* codex scope."
+    },
+    "0371": {
+      "page": "161",
+      "leaf": 370,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 161), outside the *Planisphaerium* codex scope."
+    },
+    "0372": {
+      "page": "162",
+      "leaf": 371,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 162), outside the *Planisphaerium* codex scope."
+    },
+    "0373": {
+      "page": "163",
+      "leaf": 372,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 163), outside the *Planisphaerium* codex scope."
+    },
+    "0374": {
+      "page": "164",
+      "leaf": 373,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 164), outside the *Planisphaerium* codex scope."
+    },
+    "0375": {
+      "page": "165",
+      "leaf": 374,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 165), outside the *Planisphaerium* codex scope."
+    },
+    "0376": {
+      "page": "166",
+      "leaf": 375,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 166), outside the *Planisphaerium* codex scope."
+    },
+    "0377": {
+      "page": "167",
+      "leaf": 376,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 167), outside the *Planisphaerium* codex scope."
+    },
+    "0378": {
+      "page": "168",
+      "leaf": 377,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 168), outside the *Planisphaerium* codex scope."
+    },
+    "0379": {
+      "page": "169",
+      "leaf": 378,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 169), outside the *Planisphaerium* codex scope."
+    },
+    "0380": {
+      "page": "170",
+      "leaf": 379,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 170), outside the *Planisphaerium* codex scope."
+    },
+    "0381": {
+      "page": "171",
+      "leaf": 380,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 171), outside the *Planisphaerium* codex scope."
+    },
+    "0382": {
+      "page": "172",
+      "leaf": 381,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 172), outside the *Planisphaerium* codex scope."
+    },
+    "0383": {
+      "page": "173",
+      "leaf": 382,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 173), outside the *Planisphaerium* codex scope."
+    },
+    "0384": {
+      "page": "174",
+      "leaf": 383,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 174), outside the *Planisphaerium* codex scope."
+    },
+    "0385": {
+      "page": "175",
+      "leaf": 384,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 175), outside the *Planisphaerium* codex scope."
+    },
+    "0386": {
+      "page": "176",
+      "leaf": 385,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 176), outside the *Planisphaerium* codex scope."
+    },
+    "0387": {
+      "page": "177",
+      "leaf": 386,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 177), outside the *Planisphaerium* codex scope."
+    },
+    "0388": {
+      "page": "178",
+      "leaf": 387,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 178), outside the *Planisphaerium* codex scope."
+    },
+    "0389": {
+      "page": "179",
+      "leaf": 388,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 179), outside the *Planisphaerium* codex scope."
+    },
+    "0390": {
+      "page": "180",
+      "leaf": 389,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 180), outside the *Planisphaerium* codex scope."
+    },
+    "0391": {
+      "page": "181",
+      "leaf": 390,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 181), outside the *Planisphaerium* codex scope."
+    },
+    "0392": {
+      "page": "182",
+      "leaf": 391,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 182), outside the *Planisphaerium* codex scope."
+    },
+    "0393": {
+      "page": "183",
+      "leaf": 392,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 183), outside the *Planisphaerium* codex scope."
+    },
+    "0394": {
+      "page": "184",
+      "leaf": 393,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 184), outside the *Planisphaerium* codex scope."
+    },
+    "0395": {
+      "page": "185",
+      "leaf": 394,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 185), outside the *Planisphaerium* codex scope."
+    },
+    "0396": {
+      "page": "186",
+      "leaf": 395,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [186]) separating bound-with treatises in Heiberg Vol. II."
+    },
+    "0397": {
+      "page": "187",
+      "leaf": 396,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 187), outside the *Planisphaerium* codex scope."
+    },
+    "0398": {
+      "page": "188",
+      "leaf": 397,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [188]) separating bound-with treatises in Heiberg Vol. II."
+    },
+    "0399": {
+      "page": "189",
+      "leaf": 398,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 189), outside the *Planisphaerium* codex scope."
+    },
+    "0400": {
+      "page": "190",
+      "leaf": 399,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 190), outside the *Planisphaerium* codex scope."
+    },
+    "0401": {
+      "page": "191",
+      "leaf": 400,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 191), outside the *Planisphaerium* codex scope."
+    },
+    "0402": {
+      "page": "192",
+      "leaf": 401,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 192), outside the *Planisphaerium* codex scope."
+    },
+    "0403": {
+      "page": "193",
+      "leaf": 402,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 193), outside the *Planisphaerium* codex scope."
+    },
+    "0404": {
+      "page": "194",
+      "leaf": 403,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 194), outside the *Planisphaerium* codex scope."
+    },
+    "0405": {
+      "page": "195",
+      "leaf": 404,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 195), outside the *Planisphaerium* codex scope."
+    },
+    "0406": {
+      "page": "196",
+      "leaf": 405,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 196), outside the *Planisphaerium* codex scope."
+    },
+    "0407": {
+      "page": "197",
+      "leaf": 406,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 197), outside the *Planisphaerium* codex scope."
+    },
+    "0408": {
+      "page": "198",
+      "leaf": 407,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 198), outside the *Planisphaerium* codex scope."
+    },
+    "0409": {
+      "page": "199",
+      "leaf": 408,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 199), outside the *Planisphaerium* codex scope."
+    },
+    "0410": {
+      "page": "200",
+      "leaf": 409,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 200), outside the *Planisphaerium* codex scope."
+    },
+    "0411": {
+      "page": "201",
+      "leaf": 410,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 201), outside the *Planisphaerium* codex scope."
+    },
+    "0412": {
+      "page": "202",
+      "leaf": 411,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 202), outside the *Planisphaerium* codex scope."
+    },
+    "0413": {
+      "page": "203",
+      "leaf": 412,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 203), outside the *Planisphaerium* codex scope."
+    },
+    "0414": {
+      "page": "204",
+      "leaf": 413,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 204), outside the *Planisphaerium* codex scope."
+    },
+    "0415": {
+      "page": "205",
+      "leaf": 414,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 205), outside the *Planisphaerium* codex scope."
+    },
+    "0416": {
+      "page": "206",
+      "leaf": 415,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 206), outside the *Planisphaerium* codex scope."
+    },
+    "0417": {
+      "page": "207",
+      "leaf": 416,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 207), outside the *Planisphaerium* codex scope."
+    },
+    "0418": {
+      "page": "208",
+      "leaf": 417,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 208), outside the *Planisphaerium* codex scope."
+    },
+    "0419": {
+      "page": "209",
+      "leaf": 418,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 209), outside the *Planisphaerium* codex scope."
+    },
+    "0420": {
+      "page": "210",
+      "leaf": 419,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 210), outside the *Planisphaerium* codex scope."
+    },
+    "0421": {
+      "page": "211",
+      "leaf": 420,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 211), outside the *Planisphaerium* codex scope."
+    },
+    "0422": {
+      "page": "212",
+      "leaf": 421,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 212), outside the *Planisphaerium* codex scope."
+    },
+    "0423": {
+      "page": "213",
+      "leaf": 422,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 213), outside the *Planisphaerium* codex scope."
+    },
+    "0424": {
+      "page": "214",
+      "leaf": 423,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 214), outside the *Planisphaerium* codex scope."
+    },
+    "0425": {
+      "page": "215",
+      "leaf": 424,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 215), outside the *Planisphaerium* codex scope."
+    },
+    "0426": {
+      "page": "216",
+      "leaf": 425,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 216), outside the *Planisphaerium* codex scope."
+    },
+    "0427": {
+      "page": "217",
+      "leaf": 426,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 217), outside the *Planisphaerium* codex scope."
+    },
+    "0428": {
+      "page": "218",
+      "leaf": 427,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 218), outside the *Planisphaerium* codex scope."
+    },
+    "0429": {
+      "page": "219",
+      "leaf": 428,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 219), outside the *Planisphaerium* codex scope."
+    },
+    "0430": {
+      "page": "220",
+      "leaf": 429,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 220), outside the *Planisphaerium* codex scope."
+    },
+    "0431": {
+      "page": "221",
+      "leaf": 430,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 221), outside the *Planisphaerium* codex scope."
+    },
+    "0432": {
+      "page": "222",
+      "leaf": 431,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 222), outside the *Planisphaerium* codex scope."
+    },
+    "0433": {
+      "page": "223",
+      "leaf": 432,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 223), outside the *Planisphaerium* codex scope."
+    },
+    "0434": {
+      "page": "224",
+      "leaf": 433,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [224]) immediately preceding the Planisphaerium half-title."
+    },
+    "0435": {
+      "page": "225",
+      "leaf": 434,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Section half-title leaf for the *Planisphaerium* (Heiberg Vol. II, p. 225, gathering signature ``Ptolemaeus, ed. Heiberg. III.   15``)."
+    },
+    "0436": {
+      "page": "226",
+      "leaf": 435,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Verso of the *Planisphaerium* half-title (Heiberg Vol. II, p. 226), recording the Suda lexicon testimonium preserving the lost Greek title *Ἅπλωσις ἐπιφανείας σφαίρας* ('Unfolding of the Surface of a Sphere')."
+    },
+    "0437": {
+      "page": "227",
+      "leaf": 436,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_01",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 227, unit ``prop_01``). Contains 1 calibrated geometric diagram(s) (0437.g1.svg)."
+    },
+    "0438": {
+      "page": "228",
+      "leaf": 437,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_01",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 228, unit ``prop_01``)."
+    },
+    "0439": {
+      "page": "229",
+      "leaf": 438,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_01",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 229, unit ``prop_01``)."
+    },
+    "0440": {
+      "page": "230",
+      "leaf": 439,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_01",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 230, unit ``prop_01, prop_02``). Shared boundary folio spanning ``prop_01 -> prop_02`` via ``.. unit-break::``. Contains 1 calibrated geometric diagram(s) (0440.g1.svg)."
+    },
+    "0441": {
+      "page": "231",
+      "leaf": 440,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_02",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 231, unit ``prop_02, prop_03``). Shared boundary folio spanning ``prop_02 -> prop_03`` via ``.. unit-break::``."
+    },
+    "0442": {
+      "page": "232",
+      "leaf": 441,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_03",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 232, unit ``prop_03, prop_04``). Shared boundary folio spanning ``prop_03 -> prop_04`` via ``.. unit-break::``. Contains 1 calibrated geometric diagram(s) (0442.g1.svg)."
+    },
+    "0443": {
+      "page": "233",
+      "leaf": 442,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_04",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 233, unit ``prop_04``). Contains 1 calibrated geometric diagram(s) (0443.g1.svg)."
+    },
+    "0444": {
+      "page": "234",
+      "leaf": 443,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_04",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 234, unit ``prop_04``)."
+    },
+    "0445": {
+      "page": "235",
+      "leaf": 444,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_04",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 235, unit ``prop_04, prop_05, prop_06``). Shared boundary folio spanning ``prop_04 -> prop_05 -> prop_06`` via ``.. unit-break::``."
+    },
+    "0446": {
+      "page": "236",
+      "leaf": 445,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_06",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 236, unit ``prop_06, prop_07, prop_08``). Shared boundary folio spanning ``prop_06 -> prop_07 -> prop_08`` via ``.. unit-break::``."
+    },
+    "0447": {
+      "page": "237",
+      "leaf": 446,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_08",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 237, unit ``prop_08``). Contains 1 calibrated geometric diagram(s) (0447.g1.svg)."
+    },
+    "0448": {
+      "page": "238",
+      "leaf": 447,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_08",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 238, unit ``prop_08``)."
+    },
+    "0449": {
+      "page": "239",
+      "leaf": 448,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_08",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 239, unit ``prop_08``)."
+    },
+    "0450": {
+      "page": "240",
+      "leaf": 449,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_08",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 240, unit ``prop_08, prop_09``). Shared boundary folio spanning ``prop_08 -> prop_09`` via ``.. unit-break::``."
+    },
+    "0451": {
+      "page": "241",
+      "leaf": 450,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_09",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 241, unit ``prop_09, prop_10``). Shared boundary folio spanning ``prop_09 -> prop_10`` via ``.. unit-break::``."
+    },
+    "0452": {
+      "page": "242",
+      "leaf": 451,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_10",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 242, unit ``prop_10``). Contains 1 calibrated geometric diagram(s) (0452.g1.svg)."
+    },
+    "0453": {
+      "page": "243",
+      "leaf": 452,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_10",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 243, unit ``prop_10``)."
+    },
+    "0454": {
+      "page": "244",
+      "leaf": 453,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_10",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 244, unit ``prop_10, prop_11``). Shared boundary folio spanning ``prop_10 -> prop_11`` via ``.. unit-break::``."
+    },
+    "0455": {
+      "page": "245",
+      "leaf": 454,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_11",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 245, unit ``prop_11``). Contains 1 calibrated geometric diagram(s) (0455.g1.svg)."
+    },
+    "0456": {
+      "page": "246",
+      "leaf": 455,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_12",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 246, unit ``prop_12``). Contains 1 calibrated geometric diagram(s) (0456.g1.svg)."
+    },
+    "0457": {
+      "page": "247",
+      "leaf": 456,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_12",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 247, unit ``prop_12, prop_13``). Shared boundary folio spanning ``prop_12 -> prop_13`` via ``.. unit-break::``."
+    },
+    "0458": {
+      "page": "248",
+      "leaf": 457,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_13",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 248, unit ``prop_13``). Contains 1 calibrated geometric diagram(s) (0458.g1.svg)."
+    },
+    "0459": {
+      "page": "249",
+      "leaf": 458,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_13",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 249, unit ``prop_13, prop_14``). Shared boundary folio spanning ``prop_13 -> prop_14`` via ``.. unit-break::``."
+    },
+    "0460": {
+      "page": "250",
+      "leaf": 459,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_14",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 250, unit ``prop_14``). Contains 1 calibrated geometric diagram(s) (0460.g1.svg)."
+    },
+    "0461": {
+      "page": "251",
+      "leaf": 460,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_14",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 251, unit ``prop_14, prop_15``). Shared boundary folio spanning ``prop_14 -> prop_15`` via ``.. unit-break::``. Contains 1 calibrated geometric diagram(s) (0461.g1.svg)."
+    },
+    "0462": {
+      "page": "252",
+      "leaf": 461,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_15",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 252, unit ``prop_15, prop_16``). Shared boundary folio spanning ``prop_15 -> prop_16`` via ``.. unit-break::``."
+    },
+    "0463": {
+      "page": "253",
+      "leaf": 462,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_16",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 253, unit ``prop_16``). Contains 1 calibrated geometric diagram(s) (0463.g1.svg)."
+    },
+    "0464": {
+      "page": "254",
+      "leaf": 463,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_16",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 254, unit ``prop_16, prop_17``). Shared boundary folio spanning ``prop_16 -> prop_17`` via ``.. unit-break::``. Contains 1 calibrated geometric diagram(s) (0464.g1.svg)."
+    },
+    "0465": {
+      "page": "255",
+      "leaf": 464,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_17",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 255, unit ``prop_17, prop_18``). Shared boundary folio spanning ``prop_17 -> prop_18`` via ``.. unit-break::``."
+    },
+    "0466": {
+      "page": "256",
+      "leaf": 465,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_18",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 256, unit ``prop_18``). Contains 1 calibrated geometric diagram(s) (0466.g1.svg)."
+    },
+    "0467": {
+      "page": "257",
+      "leaf": 466,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_18",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 257, unit ``prop_18, prop_19``). Shared boundary folio spanning ``prop_18 -> prop_19`` via ``.. unit-break::``. Contains 1 calibrated geometric diagram(s) (0467.g1.svg)."
+    },
+    "0468": {
+      "page": "258",
+      "leaf": 467,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_19",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 258, unit ``prop_19, prop_20``). Shared boundary folio spanning ``prop_19 -> prop_20`` via ``.. unit-break::``."
+    },
+    "0469": {
+      "page": "259",
+      "leaf": 468,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "prop_20",
+      "note": "*Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 259, unit ``prop_20``)."
+    },
+    "0470": {
+      "page": "260",
+      "leaf": 469,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [260]) immediately following the close of Planisphaerium (§20, p. 259)."
+    },
+    "0471": {
+      "page": "261",
+      "leaf": 470,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Half-title leaf *FRAGMENTA* (Heiberg Vol. II, p. 261), opening Ptolemy's minor fragments outside the *Planisphaerium*."
+    },
+    "0472": {
+      "page": "262",
+      "leaf": 471,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso (p. [262]) following the Fragmenta half-title."
+    },
+    "0473": {
+      "page": "263",
+      "leaf": 472,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 263), bound after the *Planisphaerium*."
+    },
+    "0474": {
+      "page": "264",
+      "leaf": 473,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 264), bound after the *Planisphaerium*."
+    },
+    "0475": {
+      "page": "265",
+      "leaf": 474,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 265), bound after the *Planisphaerium*."
+    },
+    "0476": {
+      "page": "266",
+      "leaf": 475,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 266), bound after the *Planisphaerium*."
+    },
+    "0477": {
+      "page": "267",
+      "leaf": 476,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 267), bound after the *Planisphaerium*."
+    },
+    "0478": {
+      "page": "268",
+      "leaf": 477,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 268), bound after the *Planisphaerium*."
+    },
+    "0479": {
+      "page": "269",
+      "leaf": 478,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 269), bound after the *Planisphaerium*."
+    },
+    "0480": {
+      "page": "270",
+      "leaf": 479,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 270), bound after the *Planisphaerium*."
+    },
+    "0481": {
+      "page": "271",
+      "leaf": 480,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 271), bound after the *Planisphaerium*."
+    },
+    "0482": {
+      "page": "272",
+      "leaf": 481,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 272), bound after the *Planisphaerium*."
+    },
+    "0483": {
+      "page": "273",
+      "leaf": 482,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 273), bound after the *Planisphaerium*."
+    },
+    "0484": {
+      "page": "274",
+      "leaf": 483,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 274), bound after the *Planisphaerium*."
+    },
+    "0485": {
+      "page": "275",
+      "leaf": 484,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 275), bound after the *Planisphaerium*."
+    },
+    "0486": {
+      "page": "276",
+      "leaf": 485,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 276), bound after the *Planisphaerium*."
+    },
+    "0487": {
+      "page": "277",
+      "leaf": 486,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 277), bound after the *Planisphaerium*."
+    },
+    "0488": {
+      "page": "278",
+      "leaf": 487,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 278), bound after the *Planisphaerium*."
+    },
+    "0489": {
+      "page": "279",
+      "leaf": 488,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 279), bound after the *Planisphaerium*."
+    },
+    "0490": {
+      "page": "280",
+      "leaf": 489,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 280), bound after the *Planisphaerium*."
+    },
+    "0491": {
+      "page": "281",
+      "leaf": 490,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 281), bound after the *Planisphaerium*."
+    },
+    "0492": {
+      "page": "282",
+      "leaf": 491,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 282), bound after the *Planisphaerium*."
+    }
+  },
+  "units": [
+    {
+      "slug": "prop_01",
+      "unit_id": "planisphaerium/prop_01",
+      "order": 1,
+      "canonical_id": "§ 1",
+      "breadcrumb_title": "§ 1",
+      "title_en": "Section 1 · Stereographic Projection of Equator, Tropics & Ecliptic",
+      "title_la": "§1 · Principium Repraesentationis Planae",
+      "folios": [
+        "0437",
+        "0438",
+        "0439",
+        "0440"
+      ],
+      "pages": "227–230",
+      "excerpt": "South-Pole stereographic projection of the celestial equator, concentric tropics, and the oblique ecliptic circle bisecting the equator at opposite points.",
+      "header_figure": "/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "anchors_en": [
+        "unit-4-planisphaerium-en",
+        "planisphaerium-prop-01-en"
+      ],
+      "anchors_la": [
+        "unit-4-planisphaerium-la",
+        "planisphaerium-prop-01-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-01-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-01-notes"
+      ]
+    },
+    {
+      "slug": "prop_02",
+      "unit_id": "planisphaerium/prop_02",
+      "order": 2,
+      "canonical_id": "§ 2",
+      "breadcrumb_title": "§ 2",
+      "title_en": "Section 2 · The Horizon & Division of Equator and Zodiac",
+      "title_la": "§2 · Designatio Orizontis",
+      "folios": [
+        "0440",
+        "0441"
+      ],
+      "pages": "230–231",
+      "excerpt": "Proof that any great circle passing through the poles of the sphere projects to a straight line or circle whose intersections bisect the equatorial circle.",
+      "header_figure": "/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "anchors_en": [
+        "planisphaerium-prop-02-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-02-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-02-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-02-notes"
+      ]
+    },
+    {
+      "slug": "prop_03",
+      "unit_id": "planisphaerium/prop_03",
+      "order": 3,
+      "canonical_id": "§ 3",
+      "breadcrumb_title": "§ 3",
+      "title_en": "Section 3 · Inclined Great Circles & Ecliptic Diameters",
+      "title_la": "§3 · Circulus Declivis Loco Orizontis",
+      "folios": [
+        "0441",
+        "0442"
+      ],
+      "pages": "231–232",
+      "excerpt": "Theorem via Euclid III.35 that every inclined horizon circle cuts the projected ecliptic at diametrically opposite points collinear with the North Pole.",
+      "header_figure": "/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "anchors_en": [
+        "planisphaerium-prop-03-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-03-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-03-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-03-notes"
+      ]
+    },
+    {
+      "slug": "prop_04",
+      "unit_id": "planisphaerium/prop_04",
+      "order": 4,
+      "canonical_id": "§ 4",
+      "breadcrumb_title": "§ 4",
+      "title_en": "Section 4 · Circular Inversion & Astrolabe Radii from the Almagest",
+      "title_la": "§4 · Proportio Semidiametrorum Equidistantium Circulorum",
+      "folios": [
+        "0442",
+        "0443",
+        "0444",
+        "0445"
+      ],
+      "pages": "232–235",
+      "excerpt": "Exact derivation of projected radii for the Tropics of Cancer and Capricorn and the circular-inversion relation equating their product to the square of the equatorial radius.",
+      "header_figure": "/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "anchors_en": [
+        "planisphaerium-prop-04-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-04-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-04-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-04-notes"
+      ]
+    },
+    {
+      "slug": "prop_05",
+      "unit_id": "planisphaerium/prop_05",
+      "order": 5,
+      "canonical_id": "§ 5",
+      "breadcrumb_title": "§ 5",
+      "title_en": "Section 5 · Parallel Circles at 30° from the Tropics",
+      "title_la": "§5 · Paralleli per Trigenos Gradus Zodiaci",
+      "folios": [
+        "0445"
+      ],
+      "pages": "235",
+      "excerpt": "Computation of the stereographic radii for parallel circles at 30 degrees on either side of the solstices using the Almagest declination tables.",
+      "header_figure": "/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "anchors_en": [
+        "planisphaerium-prop-05-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-05-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-05-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-05-notes"
+      ]
+    },
+    {
+      "slug": "prop_06",
+      "unit_id": "planisphaerium/prop_06",
+      "order": 6,
+      "canonical_id": "§ 6",
+      "breadcrumb_title": "§ 6",
+      "title_en": "Section 6 · Parallel Circles at 60° from the Tropics",
+      "title_la": "§6 · Paralleli per Sexagenos Gradus Zodiaci",
+      "folios": [
+        "0445",
+        "0446"
+      ],
+      "pages": "235–236",
+      "excerpt": "Computation of the stereographic radii for parallel circles at 60 degrees from the solstices, completing the zodiacal declination parallels.",
+      "header_figure": "/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "anchors_en": [
+        "planisphaerium-prop-06-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-06-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-06-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-06-notes"
+      ]
+    },
+    {
+      "slug": "prop_07",
+      "unit_id": "planisphaerium/prop_07",
+      "order": 7,
+      "canonical_id": "§ 7",
+      "breadcrumb_title": "§ 7",
+      "title_en": "Section 7 · The Horizon Circle for the Clime of Rhodes",
+      "title_la": "§7 · Orizon in Climate Rhodos",
+      "folios": [
+        "0446"
+      ],
+      "pages": "236",
+      "excerpt": "Geometric construction of the projected horizon circle for the parallel of Rhodes (36 degrees north latitude, longest day 14.5 equinoctial hours).",
+      "header_figure": "/_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+      "anchors_en": [
+        "planisphaerium-prop-07-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-07-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-07-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-07-notes"
+      ]
+    },
+    {
+      "slug": "prop_08",
+      "unit_id": "planisphaerium/prop_08",
+      "order": 8,
+      "canonical_id": "§ 8",
+      "breadcrumb_title": "§ 8",
+      "title_en": "Section 8 · Rising of the Signs in the Right Sphere: First Sign",
+      "title_la": "§8 · Ortus Signorum in Spera Recta: Primum Signum",
+      "folios": [
+        "0446",
+        "0447",
+        "0448",
+        "0449",
+        "0450"
+      ],
+      "pages": "236–240",
+      "excerpt": "Planispheric computation of the right-sphere rising time of the first zodiacal sign from the equinoxes using chord ratios in the equatorial plane.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-08-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-08-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-08-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-08-notes"
+      ]
+    },
+    {
+      "slug": "prop_09",
+      "unit_id": "planisphaerium/prop_09",
+      "order": 9,
+      "canonical_id": "§ 9",
+      "breadcrumb_title": "§ 9",
+      "title_en": "Section 9 · Rising of the Signs in the Right Sphere: Second and Third Signs",
+      "title_la": "§9 · Ortus Signorum in Spera Recta: Secundum et Tertium Signum",
+      "folios": [
+        "0450",
+        "0451"
+      ],
+      "pages": "240–241",
+      "excerpt": "Planispheric computation of the right-sphere rising times of the second and third zodiacal signs, completing the symmetric quadrant ascensions.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-09-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-09-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-09-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-09-notes"
+      ]
+    },
+    {
+      "slug": "prop_10",
+      "unit_id": "planisphaerium/prop_10",
+      "order": 10,
+      "canonical_id": "§ 10",
+      "breadcrumb_title": "§ 10",
+      "title_en": "Section 10 · Rising of the Signs in the Oblique Sphere: General Theorem",
+      "title_la": "§10 · Ortus Signorum in Spera Declivi: Theorema Generale",
+      "folios": [
+        "0451",
+        "0452",
+        "0453",
+        "0454"
+      ],
+      "pages": "241–244",
+      "excerpt": "General theorem in the oblique sphere relating the difference between right and oblique rising times to the intersection of the horizon with the declination parallel.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-10-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-10-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-10-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-10-notes"
+      ]
+    },
+    {
+      "slug": "prop_11",
+      "unit_id": "planisphaerium/prop_11",
+      "order": 11,
+      "canonical_id": "§ 11",
+      "breadcrumb_title": "§ 11",
+      "title_en": "Section 11 · Difference of Days in the Clime of Rhodes",
+      "title_la": "§11 · Differentia Dierum in Climate Rhodos",
+      "folios": [
+        "0454",
+        "0455"
+      ],
+      "pages": "244–245",
+      "excerpt": "Numerical verification of the longest and shortest daylight arcs at the clime of Rhodes directly from the stereographic horizon and tropic circles.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-11-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-11-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-11-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-11-notes"
+      ]
+    },
+    {
+      "slug": "prop_12",
+      "unit_id": "planisphaerium/prop_12",
+      "order": 12,
+      "canonical_id": "§ 12",
+      "breadcrumb_title": "§ 12",
+      "title_en": "Section 12 · Rising of the Signs in the Clime of Rhodes: First Sign",
+      "title_la": "§12 · Ortus Signorum in Climate Rhodos: Primum Signum",
+      "folios": [
+        "0456",
+        "0457"
+      ],
+      "pages": "246–247",
+      "excerpt": "Computation of the oblique rising times of Aries and Pisces in the clime of Rhodes from the projected horizon-parallel intersections.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-12-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-12-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-12-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-12-notes"
+      ]
+    },
+    {
+      "slug": "prop_13",
+      "unit_id": "planisphaerium/prop_13",
+      "order": 13,
+      "canonical_id": "§ 13",
+      "breadcrumb_title": "§ 13",
+      "title_en": "Section 13 · Rising Times of the Remaining Signs in the Inclined Sphere",
+      "title_la": "§13 · Ortus Sequentium Signorum in Spera Declivi",
+      "folios": [
+        "0457",
+        "0458",
+        "0459"
+      ],
+      "pages": "247–249",
+      "excerpt": "Computation of the oblique rising times of Aquarius and the remaining zodiacal signs in the inclined sphere at Rhodes.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-13-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-13-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-13-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-13-notes"
+      ]
+    },
+    {
+      "slug": "prop_14",
+      "unit_id": "planisphaerium/prop_14",
+      "order": 14,
+      "canonical_id": "§ 14",
+      "breadcrumb_title": "§ 14",
+      "title_en": "Section 14 · Construction of Parallels to the Zodiac via the Equinoctial",
+      "title_la": "§14 · Equidistantes Zodiaco et Aranea",
+      "folios": [
+        "0459",
+        "0460",
+        "0461"
+      ],
+      "pages": "249–251",
+      "excerpt": "Stereographic construction of circles parallel to the ecliptic and their structural role in plotting fixed stars upon the astrolabe rete.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-14-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-14-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-14-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-14-notes"
+      ]
+    },
+    {
+      "slug": "prop_15",
+      "unit_id": "planisphaerium/prop_15",
+      "order": 15,
+      "canonical_id": "§ 15",
+      "breadcrumb_title": "§ 15",
+      "title_en": "Section 15 · Pole of the Zodiac and Great Circles Through the Poles",
+      "title_la": "§15 · Polus Zodiaci et Circuli per Eum",
+      "folios": [
+        "0461",
+        "0462"
+      ],
+      "pages": "251–252",
+      "excerpt": "Determination of the projected pole of the zodiac and the great circles passing through the ecliptic poles orthogonal to both equator and ecliptic.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-15-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-15-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-15-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-15-notes"
+      ]
+    },
+    {
+      "slug": "prop_16",
+      "unit_id": "planisphaerium/prop_16",
+      "order": 16,
+      "canonical_id": "§ 16",
+      "breadcrumb_title": "§ 16",
+      "title_en": "Section 16 · Drawing a Parallel to the Zodiac in the Planisphere",
+      "title_la": "§16 · Descriptio Equidistantium Zodiaco",
+      "folios": [
+        "0462",
+        "0463",
+        "0464"
+      ],
+      "pages": "252–254",
+      "excerpt": "Direct planar construction of a circle parallel to the zodiac in the planisphere from its intersections with the solstitial colure.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-16-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-16-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-16-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-16-notes"
+      ]
+    },
+    {
+      "slug": "prop_17",
+      "unit_id": "planisphaerium/prop_17",
+      "order": 17,
+      "canonical_id": "§ 17",
+      "breadcrumb_title": "§ 17",
+      "title_en": "Section 17 · Non-Concentricity of Projected Parallels to the Zodiac",
+      "title_la": "§17 · Diversitas Centrorum Equidistantium Zodiaco",
+      "folios": [
+        "0464",
+        "0465"
+      ],
+      "pages": "254–255",
+      "excerpt": "Proof that the centers of projected circles parallel to the zodiac do not coincide with the projected ecliptic pole, establishing non-concentricity under stereographic inversion.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-17-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-17-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-17-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-17-notes"
+      ]
+    },
+    {
+      "slug": "prop_18",
+      "unit_id": "planisphaerium/prop_18",
+      "order": 18,
+      "canonical_id": "§ 18",
+      "breadcrumb_title": "§ 18",
+      "title_en": "Section 18 · Parallels to the Zodiac Intersecting Perpetually Invisible Circles",
+      "title_la": "§18 · Equidistantes Zodiaco Circa Polum Australem",
+      "folios": [
+        "0465",
+        "0466",
+        "0467"
+      ],
+      "pages": "255–257",
+      "excerpt": "Analysis of zodiacal parallels intersecting the perpetually invisible circles about the South Celestial Pole, including Maslama's constructive method.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-18-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-18-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-18-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-18-notes"
+      ]
+    },
+    {
+      "slug": "prop_19",
+      "unit_id": "planisphaerium/prop_19",
+      "order": 19,
+      "canonical_id": "§ 19",
+      "breadcrumb_title": "§ 19",
+      "title_en": "Section 19 · A Parallel to the Zodiac Passing Through the South Pole",
+      "title_la": "§19 · Equidistans Zodiaco per Polum Australem",
+      "folios": [
+        "0467",
+        "0468"
+      ],
+      "pages": "257–258",
+      "excerpt": "Special limiting case of a circle parallel to the zodiac passing directly through the South Celestial Pole, which projects into a straight line in the equatorial plane.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-19-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-19-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-19-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-19-notes"
+      ]
+    },
+    {
+      "slug": "prop_20",
+      "unit_id": "planisphaerium/prop_20",
+      "order": 20,
+      "canonical_id": "§ 20",
+      "breadcrumb_title": "§ 20",
+      "title_en": "Section 20 · General Conclusion on the Construction of the Planisphere",
+      "title_la": "§20 · Conclusio de Constitutione Planisperii",
+      "folios": [
+        "0468",
+        "0469"
+      ],
+      "pages": "258–259",
+      "excerpt": "Concluding synthesis summarizing the complete stereographic construction of equinoctial, horizon, and zodiacal circles on the astrolabe planisphere.",
+      "header_figure": "",
+      "anchors_en": [
+        "planisphaerium-prop-20-en"
+      ],
+      "anchors_la": [
+        "planisphaerium-prop-20-la"
+      ],
+      "anchors_summary": [
+        "planisphaerium-prop-20-summary"
+      ],
+      "anchors_notes": [
+        "planisphaerium-prop-20-notes"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "path": "",
+      "title": "Planisphere",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": 2,
+        "nav_title": "Planisphere",
+        "breadcrumb_title": "Planisphere",
+        "book_title": "Planisphere",
+        "book_subtitle": "Stereographic Projection & Astrolabe Geometry — Claudius Ptolemy (ed. Heiberg)",
+        "author": "Claudius Ptolemy",
+        "year": 150,
+        "year_label": "ca. 150 CE",
+        "edition_year": 1907,
+        "folio": "heiberg_1907_opera_minora_vol2:0437",
+        "tracks": "English: index | Latin: title-la | Summary: summary",
+        "excerpt": "Ptolemy's foundational treatise on stereographic projection of the celestial sphere onto the equatorial plane, conformal circle preservation, and the mathematical geometry of the planispheric astrolabe.",
+        "kicker": "Hermann of Carinthia 1143 & Heiberg 1907 · 20 Sections",
+        "description": "Preserved through Hermann of Carinthia's twelfth-century Latin translation from Arabic, proving that stereographic projection from the South Celestial Pole onto the equatorial plane maps circles to circles.",
+        "card_image": "_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "planisphaerium-codex"
+      ],
+      "rubric": "*Planisphaerium* (*De Sphaera in Plano Proiecta*) — Hermann of Carinthia (1143) / J. L. Heiberg (1907)",
+      "title_page_lines": [
+        "**Claudius Ptolemy**",
+        "*Planisphere (Sections 1–20)*",
+        "|",
+        "Latin Edition: Hermann of Carinthia (1143), ed. J. L. Heiberg (Leipzig: B. G. Teubner, 1907)",
+        "English Translation, Mathematical Proofs & Demonstrations: GEOMETOR Scriptorium",
+        "|",
+        "GEOMETOR Digital Edition · Synchronized Multi-Track Book Codex"
+      ],
+      "separator_before_collection": false,
+      "collection_heading": "Table of Contents",
+      "intro": "Composed at Alexandria by :person:`Claudius Ptolemy <ptolemy>` and translated into Latin in 1143 by :person:`Hermann of Carinthia <hermann>`, the *Planisphere* (*Planisphaerium*) is the foundational ancient text establishing the mathematical geometry of **stereographic projection** and the planispheric astrolabe. Each of the twenty sections of this **Multi-Track Book Codex** provides synchronized reading tracks (**English**, **Latin**, **Summary**, and **Notes**) wired to Heiberg's 1907 critical witness.",
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "For Ptolemy's primary mathematical treatise on spherical cosmology and chord trigonometry, see :doc:`The Almagest <../almagest_geometry/index>`.",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-la\n   summary"
+      ]
+    }
+  ]
+}

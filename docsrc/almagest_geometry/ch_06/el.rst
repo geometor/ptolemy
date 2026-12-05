@@ -1,8 +1,15 @@
+:layout: book
 :order: 6
 :type: chapter
+:language: el
 :book: Almagest (Book I)
+:canonical_id: I.6
+:breadcrumb_title: Ch. 6
 :title: Κεφάλαιον ϛʹ · Ὅτι σημείου λόγον ἔχει πρὸς τὰ οὐράνια ἡ γῆ
+:excerpt: Demonstrations from constant angular star sizes and universal horizon bisection that the earth has the ratio of a point to the sphere of the fixed stars.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0030
+:folios: heiberg_1898_syntaxis_vol1_pt1:0030, heiberg_1898_syntaxis_vol1_pt1:0031
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-06-el:
 
@@ -15,9 +22,6 @@
 Ed. :person:`J. L. Heiberg <heiberg>` (*Syntaxis Mathematica*, Pars I, Leipzig: B. G. Teubner, 1898, pp. 20–21).
 
 .. container:: greek-text
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0030
-      :page: p. 20
 
    ϛʹ. Ὅτι σημείου λόγον ἔχει πρὸς τὰ οὐράνια ἡ γῆ.
 
@@ -40,12 +44,7 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Syntaxis Mathematica*, Pars I, Leipzig: 
    ἐναργὲς δὲ σημεῖον τοῦ ταῦθ' οὕτως ἔχειν καὶ τὸ
    πανταχῇ τὰ διὰ τῶν ὄψεων ἐκβαλλόμενα ἐπίπεδα, ἃ
    καλοῦμεν ὁρίζοντας, διχοτομεῖν πάντοτε τὴν ὅλην
-   σφαῖραν τοῦ οὐρανοῦ, ὅπερ οὐκ ἂν συνέβαινεν, εἰ τὸ
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0031
-      :page: p. 21
-
-   μέγεθος τῆς γῆς αἰσθητὸν ἦν πρὸς τὴν τῶν οὐρανίων
+   σφαῖραν τοῦ οὐρανοῦ, ὅπερ οὐκ ἂν συνέβαινεν, εἰ τὸ μέγεθος τῆς γῆς αἰσθητὸν ἦν πρὸς τὴν τῶν οὐρανίων
    ἀπόστασιν,
    ἀλλὰ μόνον μὲν ἂν τὸ διὰ τοῦ κατὰ τὸ
    κέντρον τῆς γῆς σημείου διεκβαλλόμενον ἐπίπεδον

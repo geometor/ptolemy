@@ -1,0 +1,6 @@
+Folio 0561 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``pocket`` (``archive_boilerplate``, IA leaf ``n560``).
+- **Assessment**: Rear marbled pastedown bearing the University of Toronto Library card pocket (call no. PA 4404 A2 1898 v.1 pars 1).

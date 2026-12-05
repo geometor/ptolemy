@@ -1,0 +1,28 @@
+{
+  "folio": "0437",
+  "page": "227",
+  "leaf": 436,
+  "kind": "body",
+  "unit": "prop_01",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0437.g1.png",
+      "svg_file": "0437.g1.svg",
+      "svg": "0437.g1.svg",
+      "bbox": [
+        300,
+        910,
+        582,
+        629
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §1 Equator, Tropics and Oblique Ecliptic (Folio 0437)",
+      "alt": "Planisphaerium §1 Equator, Tropics and Oblique Ecliptic (Folio 0437)"
+    }
+  ]
+}

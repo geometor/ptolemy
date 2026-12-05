@@ -1,13 +1,20 @@
+:layout: book
 :order: 13
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 13
+:breadcrumb_title: § 13
 :title: §13 · Ortus Sequentium Signorum in Spera Declivi
+:excerpt: Computation of the oblique rising times of Aquarius and the remaining zodiacal signs in the inclined sphere at Rhodes.
 :folio: heiberg_1907_opera_minora_vol2:0457
+:folios: heiberg_1907_opera_minora_vol2:0457, heiberg_1907_opera_minora_vol2:0458, heiberg_1907_opera_minora_vol2:0459
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-13-la:
 
 §13 · Ortus Sequentium Signorum in Spera Declivi
-=================================================
+================================================
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------
@@ -16,22 +23,8 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0457
-      :page: p. 247
-
    Simili exemplo metiri licet et sequentium ortum, ut si resecemus arcum :g:`bt`
-   ad quantitatem duorum signorum, piscium scilicet et aquarii, quousque et cetera superiori
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0458
-      :page: p. 248
-
-   .. picture:: 0458.g1.png
-      :alt: Folio 0458 diagram (archival scan)
-
-   .. picture:: 0458.g1.svg
-      :alt: Folio 0458 diagram (interactive vector)
-
-   modo perficiantur. unde lineam :g:`et` utpote semidiametron
+   ad quantitatem duorum signorum, piscium scilicet et aquarii, quousque et cetera superiori modo perficiantur. unde lineam :g:`et` utpote semidiametron
    equidistantis circuli designati ad caput aquarii accrescere necesse est, quousque partes quidem LXXXVI puncta XXIX secundas XLII contineat;
    per quam ubi diuiserimus supradictam differentiam IIIDC sequentiaque per ordinem supradicto modo expleuerimus, colligemus ut ante lineam :g:`ey`
    partium XXII cum punctis XXV secundis XLII. ex partibus igitur, quas in linea :g:`ec` recto angulo opposita numeremus CXX, continebit
@@ -40,8 +33,8 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
    qui quoniam equalis angulo :g:`tem`, metientur et arcum :g:`am` gradus XV puncta XLVI, augmentum uidelicet ortus horum duorum signorum
    super ortum eorum in spera aplanes, quem, ut supra dictum est, metiuntur gradus LVII puncta XLIIII. de qua summa ubi gradus XV puncta XLVI
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0459
-      :page: p. 249
+   .. picture:: 0458.g1.svg
+      :alt: Planisphaerium §13 Rising Times of Aquarius (Folio 0458)
 
    subtraxerimus,
    relinquitur ortus piscium simul et aquarii graduum XLI cum punctis LVIII; unde portione piscium dempta relinquitur ortus aquarii in gradibus XXII punctis XLVI.

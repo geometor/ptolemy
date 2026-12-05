@@ -1,8 +1,14 @@
+:layout: book
 :order: 3
 :type: section
 :book: Planisphaerium
+:canonical_id: § 3
+:breadcrumb_title: § 3
 :title: Section 3 · Inclined Great Circles & Ecliptic Diameters
+:excerpt: Theorem via Euclid III.35 that every inclined horizon circle cuts the projected ecliptic at diametrically opposite points collinear with the North Pole.
 :folio: heiberg_1907_opera_minora_vol2:0441
+:folios: heiberg_1907_opera_minora_vol2:0441, heiberg_1907_opera_minora_vol2:0442
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-03-en:
 
@@ -17,9 +23,6 @@ Section 3 · Inclined Great Circles & Ecliptic Diameters
 Intersection of the Horizon and Zodiac (`Heiberg II, p. 231`)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. folio:: heiberg_1907_opera_minora_vol2:0441
-   :page: p. 231
-
 We next designate another circle inclined to the equinoctial circle in place of the horizon, such that it bisects only the equinoctial; whence it is necessary that the two points where this circle and the zodiac intersect each other be potentially opposite across a diameter; by which I mean that the line joining those points passes through the center of the equinoctial.
 
 For let the equinoctial circle, as we are accustomed, be :g:`abgd <cABGD>` around center :g:`e <E>`, and the zodiac circle :g:`hbtd <cMBTD>`, whose points of intersection with the equator are joined by diameter :g:`bed <BD_ast>`. Let the horizon :g:`hatg` bisect the equinoctial into equal halves along diameter :g:`aeg <MK>`, and let the common intersection of the horizon and the zodiac be at points :g:`h` and :g:`t <T>`.
@@ -29,14 +32,8 @@ For let the equinoctial circle, as we are accustomed, be :g:`abgd <cABGD>` aroun
 Demonstration via Intersecting Chords (`Heiberg II, p. 232`)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. folio:: heiberg_1907_opera_minora_vol2:0442
-   :page: p. 232
-
-.. picture:: 0442.g1.png
-   :alt: Folio 0442 diagram (archival scan)
-
 .. picture:: 0442.g1.svg
-   :alt: Folio 0442 diagram (interactive vector)
+   :alt: Planisphaerium §3 Horizon Bisecting Ecliptic (Folio 0442)
 
 *Demonstration.* Let the straight line :g:`he` be drawn, and let it go straight until it strikes the horizon, and let it strike it at point :g:`t <T>`.
 

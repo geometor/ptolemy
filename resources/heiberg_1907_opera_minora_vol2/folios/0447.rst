@@ -1,0 +1,24 @@
+:folio: 0447
+:page: 237
+:book: planisphaerium
+:unit: prop_08
+:section: §8
+:title: Heiberg 1907, p. 237 (§8)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0447.g1.svg
+   :alt: Planisphaerium §8 Right Ascension of Quadrants (Folio 0447)
+
+Esto enim, ut
+solet, circulus equinoctialis :g:`abgd` circa centrum :g:`e`, zodiacus vero :g:`zbhd` circa centrum :g:`t`, diametrorum ortogonaliter super :g:`e` deductorum
+loco meridiani circuli alterum puncta sectionum continuans :g:`b` et :g:`d`, que et equinoctialia, alterum per utrumque centrum :g:`gh` et :g:`az`,
+quorum puncta tropica :g:`h` et :g:`z`.
+
+Quoniam igitur intentio nostra demonstrandi, quantum in spera recta oriatur de circulo equinoctiali cum quotlibet
+partibus zodiaci, orizontis autem in spera recta positio qualis circuli meridiani potentia quidem linearum rectarum per polum equinoctialis circuli,
+punctum videlicet :g:`e`, transeuntium, que est positio circuli meridiani, constat igitur, quoniam arcus :g:`zb` et :g:`hd` quadrantes sunt circuli declivis,
+eos oriri cum arcubus :g:`ab` et :g:`gd` quadrantibus equinoctialis circuli cum eisque celum mediare pariter et cum eisdem occumbere;
+lineam siquidem :g:`bd` in circulo :g:`abgd` per medium secet semidiametros :g:`th` et ortogonaliter ad punctum :g:`e`,
+equales duos arcus de zodiaco resecari necesse est, :g:`bk` videlicet et :g:`dl`. perducentur itaque linee :g:`kmen`

@@ -1,8 +1,15 @@
+:layout: book
 :order: 20
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 20
+:breadcrumb_title: § 20
 :title: §20 · Conclusio de Constitutione Planisperii
+:excerpt: Concluding synthesis summarizing the complete stereographic construction of equinoctial, horizon, and zodiacal circles on the astrolabe planisphere.
 :folio: heiberg_1907_opera_minora_vol2:0468
+:folios: heiberg_1907_opera_minora_vol2:0468, heiberg_1907_opera_minora_vol2:0469
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-20-la:
 
@@ -16,9 +23,6 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0468
-      :page: p. 258
-
    Hac itaque ratione conuenit in planisperio fieri constitutionem eorum que in spera corporea circulorum,
    uidelicet quorum inuentio causa circuli equinoctialis, qui eorum equidistantes ei, qui etiam circuli meridiani, circulorum quoque,
    quorum inuentio causa zodiaci, et qui eorum equidistantes ei, qui etiam orizontis; tum quidem in huiusmodi constitutione
@@ -28,12 +32,7 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
    neque ulli equidistantium ei; quibus id euenit, quod unus eorum sine centro est, id est linea fit recta.
    in circulis uero magnis per hunc polum transeuntibus aliter; transeuntes enim per utrumque polum recte fiunt linee,
    in quibus centra equidistantium zodiaco locantur minime equalium. unde in assignatione stellarum utrumlibet fiat positio
-   habitudine ad circulum equinoctialem siue habitudine ad zodiacum, in utraque et
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0469
-      :page: p. 259
-
-   equinoctialem et zodiacum diuidimus;
+   habitudine ad circulum equinoctialem siue habitudine ad zodiacum, in utraque et equinoctialem et zodiacum diuidimus;
    sed si fuerit habitudine ad equinoctialem, diuidemus cum ipso pariter et equidistantes ei, si uero habitudine ad zodiacum,
    cum ipso etiam equidistantes ei. utrumlibet itaque fiat, positionem stellarum assignat; certissimum autem inter hec, ut utroque modo
    adequetur, quod fit in spera corporea; determinatis uidelicet eis, quorum inuentio propter circulum equinoctialem, hii, qui propter zodiacum

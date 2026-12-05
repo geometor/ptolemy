@@ -1,0 +1,6 @@
+Folio 0049 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``39`` (``body``, IA leaf ``n48``).
+- **Assessment**: Almagest Book I Greek witness (Heiberg 1898, p. 39, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0049.g1.svg).

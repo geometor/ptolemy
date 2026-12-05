@@ -1,0 +1,6 @@
+Folio 0083 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``73`` (``body``, IA leaf ``n82``).
+- **Assessment**: Almagest Book I Greek witness (Heiberg 1898, p. 73, unit ``ch_13``). Contains 1 calibrated geometric diagram(s) (0083.g1.svg).

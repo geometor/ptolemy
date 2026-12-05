@@ -1,0 +1,28 @@
+{
+  "folio": "0049",
+  "page": "39",
+  "leaf": 48,
+  "kind": "body",
+  "unit": "ch_10",
+  "source_url": "https://archive.org/details/pt1claudiiptolemaei01ptoluoft/page/n48/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0049.g1.png",
+      "svg_file": "0049.g1.svg",
+      "svg": "0049.g1.svg",
+      "bbox": [
+        58,
+        492,
+        388,
+        241
+      ],
+      "white_point": 229,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Almagest I.10 Half-Arc Chord Lemma (Folio 0049)",
+      "alt": "Almagest I.10 Half-Arc Chord Lemma (Folio 0049)"
+    }
+  ]
+}

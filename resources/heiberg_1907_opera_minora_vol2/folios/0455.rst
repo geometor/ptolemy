@@ -1,0 +1,22 @@
+:folio: 0455
+:page: 245
+:book: planisphaerium
+:unit: prop_11
+:section: §11
+:title: Heiberg 1907, p. 245 (§11)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0455.g1.svg
+   :alt: Planisphaerium §11 Longest and Shortest Day Calculation (Folio 0455)
+
+videlicet,
+quarum lineam :g:`et`, distantiam scilicet centrorum equinoctialis et zodiaci, continent XXVI puncta XXXI secunde LVIII, ex partibus,
+quarum in linea :g:`ec` recto angulo opposita numeramus CXX, erunt partes XXXVIII puncta XXXIII; cuius corde arcus graduum XXXVII cum punctis XXX
+ex CCCLX gradibus totius circuli triangulum :g:`ect` continentis. ex gradibus itaque CCCLX, quos in IIII rectis angulis numeramus,
+continebit angulus :g:`ect` gradus XVIII puncta XLV, angulus vero :g:`cet` rectum cum hoc perficiens gradus LXXI cum punctis XV.
+necesse est igitur et angulum :g:`aek` constare ex gradibus XVIII punctis XLV, unde et arcum :g:`ak` eiusdem esse quantitatis consequens est.
+metiuntur igitur ortum utriusque quadrantis a vernali equinoctio gradus LXXI puncta XV, ab autumnali vero gradus CVIII puncta XLV;
+unde dierum longissimi et brevissimi ab equinoctiali die differentia graduum XXXVII cum punctis XXX,
+que sunt equales hore II et semis, prout in spera corporea constitutum est.

@@ -1,0 +1,26 @@
+:folio: 0462
+:page: 252
+:book: planisphaerium
+:unit: prop_15
+:section: §15 / §16
+:title: Heiberg 1907, p. 252 (§15 / §16)
+:language: la
+:kind: body
+:status: transcribed
+
+linea recta per utrumque centrum transiens :g:`lahg`,
+sectiones uero circulorum continuans linea :g:`bed`. resecamus itaque arcum :g:`bt` ad quantitatem arcus distantie inter polum equinoctialis circuli
+et polum zodiaci; transibit et linea per :g:`dkt`, punctum uero :g:`k` potentia erit polus zodiaci. constat igitur, quod, si hec
+distantia statuto terminetur compoto, circulus ab hoc puncto per gemina zodiaci puncta per diametron opposita transiens secet etiam equinoctialem
+circulum per medium; constat enim, omnem circulum, qui alterutrum horum per diametron secuerit, et alterum necessario per diametron
+secare; eritque circulus hic magnus ille ambiens utrumque ortogonaliter intercipiens.
+
+.. unit-break:: planisphaerium/prop_16
+
+Nunc equidistantium zodiaco in planisperio descriptio notanda. describimus itaque circulum meridianum per utrumque
+polum transeuntem :g:`abgd` circa centrum :g:`e`, axem intelligibilem lineam :g:`deb`, punctum :g:`d` polum australem intelligentes, diametron equinoctialis circuli :g:`aeg`,
+diametron circuli equidistantis zodiaco :g:`zht`, quem in planisperio describere propositum sit. deducimus itaque per punctum :g:`h` lineam equidistantem
+linee :g:`ag` notis :g:`k`, :g:`l` terminatam, lineas :g:`dmz` et :g:`dcl` atque :g:`dnt` continuantes. dico igitur, circulum, cuius diametros :g:`zt`,
+designari posse circa diametron :g:`mn`. probatio eius. continget enim hinc inde circulos duos equidistantes equinoctiali, quorum ab eo
+distantia in quantitate arcuum :g:`az` et :g:`gt`; et idcirco describemus istos duos circulos cum duabus longitudinibus :g:`em`, :g:`en`;
+et ipse secabit etiam circulum equidistantem equinoctiali, cuius diametros :g:`lk`, per medium

@@ -1,0 +1,28 @@
+{
+  "folio": "0047",
+  "page": "37",
+  "leaf": 46,
+  "kind": "body",
+  "unit": "ch_10",
+  "source_url": "https://archive.org/details/pt1claudiiptolemaei01ptoluoft/page/n46/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0047.g1.png",
+      "svg_file": "0047.g1.svg",
+      "svg": "0047.g1.svg",
+      "bbox": [
+        41,
+        278,
+        371,
+        361
+      ],
+      "white_point": 218,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Almagest I.10 Ptolemy's Cyclic Quadrilateral Theorem (Folio 0047)",
+      "alt": "Almagest I.10 Ptolemy's Cyclic Quadrilateral Theorem (Folio 0047)"
+    }
+  ]
+}

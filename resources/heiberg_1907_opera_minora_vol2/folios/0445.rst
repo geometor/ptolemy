@@ -1,0 +1,31 @@
+:folio: 0445
+:page: 235
+:book: planisphaerium
+:unit: prop_04
+:section: §4 / §5 / §6
+:title: Heiberg 1907, p. 235 (§4 / §5 / §6)
+:language: la
+:kind: body
+:status: transcribed
+
+semidiametrum zodiaci constare ex partibus LXV punctis XXXVI secundis XVII, centrumque eius ab equinoctiali centro distare partibus XXVI punctis XXXI secundis LVIII.
+
+.. unit-break:: planisphaerium/prop_05
+
+Ponemus deinde utrumque arcuum :g:`gh` et :g:`gt` partes XX puncta XXX secundas IX, quanta est distantia inter equinoctialem et equidistantes
+infra puncta tropica trigenis gradibus zodiaci, eritque arcus :g:`bt` gradus CX puncta XXX secunde IX, cuius arcus corda partes XCVIII
+puncta XXXV secunde LIX, arcus vero :g:`bh` gradus LXIX puncta XXIX secunde LI, cuius corda partes LXVIII puncta XXIII secunde LI.
+
+Hic ergo, que fuerit proportio partium XCVIII cum punctis XXXV secundis LVIIII ad partes LXVIII puncta XXIII secundas LI, eam esse
+necesse est linee :g:`ez` ad lineam :g:`ed <BD_ast>` atque :g:`ed <BD_ast>` ad lineam :g:`ek <EK>`; unde ex partibus, que LX lineam :g:`ed <BD_ast>` metiuntur,
+numerari necesse est in linea :g:`ez` partes LXXXVI puncta XXIX secundas XLII, in linea vero :g:`ek <EK>` partes XLI puncta XXXVIIII secundas XV.
+
+.. unit-break:: planisphaerium/prop_06
+
+Nec aliter, si ponamus utrumque arcuum :g:`gh` et :g:`gt` partes XI puncta XXXVIIII secundas LIX, quanta est distantia
+inter equinoctialem et equidistantes infra tropica puncta sexagenis gradibus, erit totus arcus :g:`bt` gradus CI puncta XXXIX secunde LIX,
+corda eius partes XCIII puncta II secunde XIIII, arcus vero :g:`bh` gradus LXXVIII puncta XX secunda I, corda eius
+partes LXXV puncta XLVII secunde XXIII.
+
+Quoniam igitur, que proportio est partium XCIII cum punctis II secundis XIIII ad partes LXXV
+cum punctis XLVII secundis XXIII, eadem linee :g:`ez` ad lineam :g:`ed <BD_ast>`

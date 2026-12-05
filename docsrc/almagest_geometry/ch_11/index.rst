@@ -1,16 +1,19 @@
+:layout: book
 :order: 11
 :type: chapter
 :book: Almagest (Book I)
+:canonical_id: I.11
+:breadcrumb_title: Ch. 11
 :title: Chapter 11 · Table of Chords in a Circle
+:excerpt: Complete 360-row sexagesimal Table of Chords subtending arcs from 0.5 to 180 degrees in half-degree steps with thirtieths for linear interpolation.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0058
+:folios: heiberg_1898_syntaxis_vol1_pt1:0058, heiberg_1898_syntaxis_vol1_pt1:0059, heiberg_1898_syntaxis_vol1_pt1:0060, heiberg_1898_syntaxis_vol1_pt1:0061, heiberg_1898_syntaxis_vol1_pt1:0062, heiberg_1898_syntaxis_vol1_pt1:0063, heiberg_1898_syntaxis_vol1_pt1:0064, heiberg_1898_syntaxis_vol1_pt1:0065, heiberg_1898_syntaxis_vol1_pt1:0066, heiberg_1898_syntaxis_vol1_pt1:0067, heiberg_1898_syntaxis_vol1_pt1:0068, heiberg_1898_syntaxis_vol1_pt1:0069, heiberg_1898_syntaxis_vol1_pt1:0070, heiberg_1898_syntaxis_vol1_pt1:0071, heiberg_1898_syntaxis_vol1_pt1:0072, heiberg_1898_syntaxis_vol1_pt1:0073
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-11-en:
 
 Chapter 11 · Table of Chords in a Circle
 ========================================
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0058
-   :page: p. 48
 
 .. list-table::
    :header-rows: 1
@@ -92,9 +95,6 @@ Chapter 11 · Table of Chords in a Circle
      - ``12;32,36``
      - ``0;01,02,28``
 
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0059
-   :page: p. 49
-
 .. list-table::
    :header-rows: 1
    :widths: 22 39 39
@@ -165,9 +165,6 @@ Chapter 11 · Table of Chords in a Circle
    * - 22°30′
      - ``23;24,39``
      - ``0;01,01,36``
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0060
-   :page: p. 50
 
 .. list-table::
    :header-rows: 1
@@ -249,9 +246,6 @@ Chapter 11 · Table of Chords in a Circle
      - ``35;35,06``
      - ``0;00,59,57``
 
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0061
-   :page: p. 51
-
 .. list-table::
    :header-rows: 1
    :widths: 22 39 39
@@ -322,9 +316,6 @@ Chapter 11 · Table of Chords in a Circle
    * - 45°00′
      - ``45;55,19``
      - ``0;00,58,00``
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0062
-   :page: p. 52
 
 .. list-table::
    :header-rows: 1
@@ -406,9 +397,6 @@ Chapter 11 · Table of Chords in a Circle
      - ``57;15,33``
      - ``0;00,55,09``
 
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0063
-   :page: p. 53
-
 .. list-table::
    :header-rows: 1
    :widths: 22 39 39
@@ -479,9 +467,6 @@ Chapter 11 · Table of Chords in a Circle
    * - 67°30′
      - ``66;40,07``
      - ``0;00,52,10``
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0064
-   :page: p. 54
 
 .. list-table::
    :header-rows: 1
@@ -563,9 +548,6 @@ Chapter 11 · Table of Chords in a Circle
      - ``76;43,58``
      - ``0;00,48,13``
 
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0065
-   :page: p. 55
-
 .. list-table::
    :header-rows: 1
    :widths: 22 39 39
@@ -636,9 +618,6 @@ Chapter 11 · Table of Chords in a Circle
    * - 90°00′
      - ``84;51,10``
      - ``0;00,44,20``
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0066
-   :page: p. 56
 
 .. list-table::
    :header-rows: 1
@@ -720,9 +699,6 @@ Chapter 11 · Table of Chords in a Circle
      - ``93;15,27``
      - ``0;00,39,26``
 
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0067
-   :page: p. 57
-
 .. list-table::
    :header-rows: 1
    :widths: 22 39 39
@@ -793,9 +769,6 @@ Chapter 11 · Table of Chords in a Circle
    * - 112°30′
      - ``99;46,35``
      - ``0;00,34,48``
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0068
-   :page: p. 58
 
 .. list-table::
    :header-rows: 1
@@ -877,9 +850,6 @@ Chapter 11 · Table of Chords in a Circle
      - ``106;11,55``
      - ``0;00,29,08``
 
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0069
-   :page: p. 59
-
 .. list-table::
    :header-rows: 1
    :widths: 22 39 39
@@ -950,9 +920,6 @@ Chapter 11 · Table of Chords in a Circle
    * - 135°00′
      - ``110;51,56``
      - ``0;00,23,55``
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0070
-   :page: p. 60
 
 .. list-table::
    :header-rows: 1
@@ -1034,9 +1001,6 @@ Chapter 11 · Table of Chords in a Circle
      - ``115;03,30``
      - ``0;00,17,43``
 
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0071
-   :page: p. 61
-
 .. list-table::
    :header-rows: 1
    :widths: 22 39 39
@@ -1107,9 +1071,6 @@ Chapter 11 · Table of Chords in a Circle
    * - 157°30′
      - ``117;41,40``
      - ``0;00,12,07``
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0072
-   :page: p. 62
 
 .. list-table::
    :header-rows: 1
@@ -1190,9 +1151,6 @@ Chapter 11 · Table of Chords in a Circle
    * - 169°30′
      - ``119;29,49``
      - ``0;00,05,37``
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0073
-   :page: p. 63
 
 .. list-table::
    :header-rows: 1

@@ -1,0 +1,27 @@
+:folio: 0464
+:page: 254
+:book: planisphaerium
+:unit: prop_16
+:section: §16 / §17
+:title: Heiberg 1907, p. 254 (§16 / §17)
+:language: la
+:kind: body
+:status: transcribed
+
+tantum :g:`rh` in :g:`hq`. est autem :g:`rq` equidistans linee :g:`nm`;
+est igitur, quanta :g:`em` in :g:`en`, tanta :g:`ec` in se ipsam ducta. que quoniam equalis est linee :g:`ey` et :g:`ef`,
+puncta :g:`n`, :g:`y`, :g:`m`, :g:`f` super circumferentiam circuli locata esse consequens est.
+
+.. unit-break:: planisphaerium/prop_17
+
+.. picture:: 0464.g1.svg
+   :alt: Planisphaerium §17 Eccentricity of Zodiac Parallels (Folio 0464)
+
+Circulorum equidistantium zodiaco in hunc modum designatorum diuersa semper esse centra necesse est.
+sit enim ut ante circulus meridianus :g:`abgd` circa centrum :g:`e`, axis linea :g:`bed`, diametros circuli equinoctialis linea :g:`ag`,
+diametra circulorum equidistantium zodiaco linee :g:`zh` et :g:`tk`; producentur et linee :g:`dlz`, :g:`dmh`, :g:`dnt`, :g:`dck`. designamus deinde
+circa triangulum :g:`dnc` circulum :g:`dyf` perductaque linea :g:`yf` diuidemus lineam :g:`lm` per medium apud punctum :g:`o`.
+cum igitur constans sit, circulum, cuius diametros :g:`zh`, describi posse circa diametron :g:`lm` sicque circulum, cuius diametros :g:`tk`,
+circa diametron :g:`nc`, dico, hos duos circulos nequaquam eiusdem esse centri, id est punctum :g:`o` minime in diametro :g:`nc` medium esse.
+quoniam enim arcus :g:`zt` equalis est arcui :g:`kh`, erit et arcus :g:`yn` equalis arcui :g:`cf`; unde linee :g:`lm` et :g:`fy` equidistantes.
+igitur, que proportio linee :g:`dl` ad lineam :g:`ly`, eadem linee :g:`dm` ad :g:`mf`. at uero,

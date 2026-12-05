@@ -1,8 +1,14 @@
+:layout: book
 :order: 8
-:type: section
+:type: notes
 :book: Planisphaerium
+:canonical_id: § 8 (Notes)
+:breadcrumb_title: Notes
 :title: Section 8 · Notes
+:excerpt: Planispheric computation of the right-sphere rising time of the first zodiacal sign from the equinoxes using chord ratios in the equatorial plane.
 :folio: heiberg_1907_opera_minora_vol2:0446
+:folios: heiberg_1907_opera_minora_vol2:0446, heiberg_1907_opera_minora_vol2:0447, heiberg_1907_opera_minora_vol2:0448, heiberg_1907_opera_minora_vol2:0449, heiberg_1907_opera_minora_vol2:0450
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-08-notes:
 
@@ -20,3 +26,7 @@ Planar Proof of Right Ascension & Comparison with the *Almagest*
 
 3. **Agreement with Spherical Trigonometry**:
    In *Almagest* I.16, Ptolemy computes :math:`\tan \alpha = \cos \varepsilon \tan \lambda` via Menelaus's Theorem on the sphere; for :math:`\lambda = 30^\circ` and :math:`\varepsilon = 23^\circ 51' 20''`, :math:`\alpha(30^\circ) = 27^\circ 50'` identically, demonstrating that the stereographic planisphere reproduces spherical astronomy purely in the plane.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0446``–``0450`` (pp. 236–240) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ptolemy/tree/main/resources/heiberg_1907_opera_minora_vol2/folios>`_ · `Edit this unit <https://github.com/geometor/ptolemy/tree/main/docsrc/planisphaerium/prop_08>`_.

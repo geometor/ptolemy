@@ -8,7 +8,7 @@
 :persons_label: Index Nominum
 :bibliography_label: Bibliographia
 :glossary_label: Glossarium
-:tracks: English: index | Latin: title-la
+:tracks: English: index | Latin: title-la | Summary: summary
 
 .. _planisphaerium-title-la:
 

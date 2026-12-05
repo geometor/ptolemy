@@ -1,8 +1,14 @@
+:layout: book
 :order: 7
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.7 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 7 · Summary
+:excerpt: Physical and astronomical arguments establishing that the earth undergoes neither linear displacement nor diurnal rotation at the center of the cosmos.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0031
+:folios: heiberg_1898_syntaxis_vol1_pt1:0031, heiberg_1898_syntaxis_vol1_pt1:0032, heiberg_1898_syntaxis_vol1_pt1:0033, heiberg_1898_syntaxis_vol1_pt1:0034, heiberg_1898_syntaxis_vol1_pt1:0035, heiberg_1898_syntaxis_vol1_pt1:0036
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-07-summary:
 

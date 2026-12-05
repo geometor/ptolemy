@@ -1,0 +1,6 @@
+Folio 0464 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``254`` (``body``, scan leaf ``n463``).
+- **Assessment**: *Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 254, unit ``prop_16, prop_17``). Shared boundary folio spanning ``prop_16 -> prop_17`` via ``.. unit-break::``. Contains 1 calibrated geometric diagram(s) (0464.g1.svg).

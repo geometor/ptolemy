@@ -1,0 +1,28 @@
+{
+  "folio": "0079",
+  "page": "69",
+  "leaf": 78,
+  "kind": "body",
+  "unit": "ch_13",
+  "source_url": "https://archive.org/details/pt1claudiiptolemaei01ptoluoft/page/n78/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0079.g1.png",
+      "svg_file": "0079.g1.svg",
+      "svg": "0079.g1.svg",
+      "bbox": [
+        45,
+        480,
+        362,
+        421
+      ],
+      "white_point": 230,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Almagest I.13 Planar Menelaus Theorem (Folio 0079)",
+      "alt": "Almagest I.13 Planar Menelaus Theorem (Folio 0079)"
+    }
+  ]
+}

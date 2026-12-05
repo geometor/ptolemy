@@ -1,8 +1,14 @@
+:layout: book
 :order: 4
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 4 (Summary)
+:breadcrumb_title: Summary
 :title: Section 4 · Summary
+:excerpt: Exact derivation of projected radii for the Tropics of Cancer and Capricorn and the circular-inversion relation equating their product to the square of the equatorial radius.
 :folio: heiberg_1907_opera_minora_vol2:0442
+:folios: heiberg_1907_opera_minora_vol2:0442, heiberg_1907_opera_minora_vol2:0443, heiberg_1907_opera_minora_vol2:0444, heiberg_1907_opera_minora_vol2:0445
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-04-summary:
 

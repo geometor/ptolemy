@@ -1,0 +1,6 @@
+Folio 0078 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``68`` (``body``, IA leaf ``n77``).
+- **Assessment**: Almagest Book I Greek witness (Heiberg 1898, p. 68, unit ``ch_12, ch_13``). Shared boundary folio spanning ``ch_12 -> ch_13`` via ``.. unit-break::``.

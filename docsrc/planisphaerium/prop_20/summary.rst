@@ -1,8 +1,14 @@
+:layout: book
 :order: 20
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 20 (Summary)
+:breadcrumb_title: Summary
 :title: Section 20 · Summary
+:excerpt: Concluding synthesis summarizing the complete stereographic construction of equinoctial, horizon, and zodiacal circles on the astrolabe planisphere.
 :folio: heiberg_1907_opera_minora_vol2:0468
+:folios: heiberg_1907_opera_minora_vol2:0468, heiberg_1907_opera_minora_vol2:0469
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-20-summary:
 

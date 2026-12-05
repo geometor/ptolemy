@@ -1,0 +1,6 @@
+Folio 0055 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``45`` (``body``, IA leaf ``n54``).
+- **Assessment**: Almagest Book I Greek witness (Heiberg 1898, p. 45, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0055.g1.svg).

@@ -1,0 +1,18 @@
+:folio: 0439
+:page: 229
+:book: planisphaerium
+:unit: prop_01
+:section: §1
+:title: Heiberg 1907, p. 229 (§1)
+:language: la
+:kind: body
+:status: transcribed
+
+Hinc itaque constat inter circulos equidistantes recto, cum duplicamus ex utraque parte puncti :g:`g <K>` arcus equales, quantitatem eorum metiri arcum totius declinationis; quorum fines ubi continuamus rectis lineis cum puncto :g:`d <D>`, ponimus, quas resecant lineas rectas de linea :g:`ek <EK>`, distantias circulorum, quos circa centrum :g:`e <E>` descripsimus, artificio dati exempli, ut sit intrinsecus quidem tropicus cancri, extrinsecus vero tropicus capricorni attingentis hos zodiaci ysemerinum per equalia secantis, ut descriptum est.
+
+Metitur igitur deprehensio nostra utrumque arcuum :g:`ng <arcGN>` et :g:`gh <arcGH>` partibus XXIII punctis fere LI ex eis, que CCCLX totum :g:`abgd <cABGD>` circulum metiuntur, que par est distantia utriusque tropicorum a circulo equinoctiali.
+Est igitur hinc inde equidistantium circulorum :g:`tl <cTL>` quidem tropicus estivus, :g:`km <cKM>` tropicus hyemalis; ex quo constans est circulum :g:`mbtd <cMBTD>` medium attingentem circulos tropicos, apud :g:`t <T>` quidem solstitium estivum, apud :g:`m <M>` vero solstitium hyemale,
+equinoctialem per equalia secantem, ac si principio a puncto :g:`b <B>` sumpto per :g:`a <MK>` transiens in :g:`d <D>` perducatur; propter quod declinantis circuli partes non convenit ut sint equalium arcuum, sed quemadmodum in sequenti exemplo adaptabitur.
+
+Id autem dico, ut sumamus principia signorum a punctis, ubi secat circulos equidistantes equinoctiali designatos ratione, qua docuimus,
+ad distantiam uniuscuiusque signi a circulo recto, prout est in spera corporea circuli signorum. Hac itaque ratione erit omnis

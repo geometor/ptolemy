@@ -1,0 +1,13 @@
+:folio: 0011
+:page: 1
+:book: almagest_geometry
+:unit: frontmatter
+:section: frontmatter
+:title: Greek Half-Title — Κλαυδίου Πτολεμαίου Μαθηματικῆς Συντάξεως
+:language: el
+:kind: frontmatter
+:status: transcribed
+:signature: 1
+
+ΚΛΑΥΔΙΟΥ ΠΤΟΛΕΜΑΙΟΥ
+ΜΑΘΗΜΑΤΙΚΗΣ ΣΥΝΤΑΞΕΩΣ

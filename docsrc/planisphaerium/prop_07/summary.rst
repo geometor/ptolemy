@@ -1,8 +1,14 @@
+:layout: book
 :order: 7
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 7 (Summary)
+:breadcrumb_title: Summary
 :title: Section 7 · Summary
+:excerpt: Geometric construction of the projected horizon circle for the parallel of Rhodes (36 degrees north latitude, longest day 14.5 equinoctial hours).
 :folio: heiberg_1907_opera_minora_vol2:0446
+:folios: heiberg_1907_opera_minora_vol2:0446
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-07-summary:
 

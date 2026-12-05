@@ -1,0 +1,27 @@
+:folio: 0454
+:page: 244
+:book: planisphaerium
+:unit: prop_10
+:section: §10 / §11
+:title: Heiberg 1907, p. 244 (§10 / §11)
+:language: la
+:kind: body
+:status: transcribed
+
+equales esse manifestum est sicque :g:`lg` atque :g:`gn` ipsique utrique utrisque.
+
+Quoniam igitur arcus :g:`hb` oritur cum arcu :g:`nb`
+sicque arcus :g:`bz` cum arcu :g:`bk`, qui equalis :g:`bn`, rursumque arcus :g:`zd` cum arcu :g:`kd` atque arcus :g:`dh` cum arcu :g:`dn`,
+qui equalis :g:`dk`, ex his constat, arcus declivis circuli, ut equaliter utrimque ab equinoctialibus punctis distant, equali oriri quantitate.
+amplius, quoniam arcus :g:`bz` decrescit ab ortu suo recte spere quantitate arcus :g:`ka`, oppositus vero arcus :g:`dh` tanto acrescit,
+quantus est arcus :g:`gn`, equalis videlicet :g:`ka`, estivusque tropicus punctus :g:`h`, constans est, signa circa vernale equinoctium
+tanto quidem ab ortu suo recte spere decrescere, quanto opposita his ortum suum spere superant.
+unde consequens est minimum eius climatis diem tanto equinoctiali die minorem, quantum conficiunt utrique arcus :g:`ak` et :g:`gn`, maximumque tanto maiorem.
+
+.. unit-break:: planisphaerium/prop_11
+
+His quoque cognitis videndum in primis in hoc climate, utrumne dierum eius differentia, quam exposuimus, concordet ei,
+que in spera corporea accidit. describemus igitur huiusmodi figuram in eaque ut ante orizontem per puncta :g:`z`, :g:`k`, :g:`h`, :g:`l` singulariter.
+ut ergo, quod intendimus, deprehendamus, quantitatem videlicet arcus :g:`ak`, figemus ut ante centrum orizontis in puncto :g:`c`
+perducemusque lineas :g:`ct` et :g:`ce` perpendiculares lineis :g:`zh` et :g:`kl`. quoniam igitur, ut constitutum est, lineam :g:`ce`
+distantiam scilicet centrorum equinoctialis circuli atque orizontis eius climatis metiuntur partes LXXXII puncta XXXV secunde III ex partibus

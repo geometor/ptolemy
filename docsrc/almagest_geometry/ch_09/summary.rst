@@ -1,8 +1,14 @@
+:layout: book
 :order: 9
-:type: chapter
-:book: Syntaxis Mathematica (Almagest)
+:type: summary
+:book: Almagest (Book I)
+:canonical_id: I.9 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 9 · Summary
+:excerpt: Transition from qualitative spherical preliminaries to quantitative trigonometry, introducing the arc between the tropics and the sexagesimal chord method.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0040
+:folios: heiberg_1898_syntaxis_vol1_pt1:0040, heiberg_1898_syntaxis_vol1_pt1:0041
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-09-summary:
 

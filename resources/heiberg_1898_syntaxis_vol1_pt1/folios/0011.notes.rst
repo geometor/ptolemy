@@ -1,0 +1,6 @@
+Folio 0011 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``1`` (``frontmatter``, IA leaf ``n10``).
+- **Assessment**: Greek half-title leaf (printed p. 1, signature ``Ptolemaeus, ed. Heiberg.   1``) opening the Greek text of the *Syntaxis Mathematica*.

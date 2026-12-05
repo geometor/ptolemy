@@ -1,0 +1,6 @@
+Folio 0436 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``226`` (``frontmatter``, scan leaf ``n435``).
+- **Assessment**: Verso of the *Planisphaerium* half-title (Heiberg Vol. II, p. 226), recording the Suda lexicon testimonium preserving the lost Greek title *Ἅπλωσις ἐπιφανείας σφαίρας* ('Unfolding of the Surface of a Sphere').

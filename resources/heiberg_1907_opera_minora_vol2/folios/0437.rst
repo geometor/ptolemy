@@ -1,0 +1,18 @@
+:folio: 0437
+:page: 227
+:book: planisphaerium
+:unit: prop_01
+:section: §1
+:title: Heiberg 1907, p. 227 (§1)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0437.g1.svg
+   :alt: Planisphaerium §1 Equator, Tropics and Oblique Ecliptic (Folio 0437)
+
+Cum sit possibile, :person:`Jesure <syrus>`, et plerumque necessarium, ut in plano repraesententur circuli in sphaeram corpoream incidentes, tamquam plana esset, consultum visum est in veritate scientiae, ut, qui scire velit hec, describat demonstrantem rationem, qua assignari conveniat circulum declivem ac circulos equidistantes circulo equinoctiali pariter et circulos notos per circulum meridianum, et quicquid intenditur adaptum ei, quod apparet in sphaera corporea.
+
+Cogit igitur huiusmodi intentio loco meridiani circuli rectis uti lineis, inter circulos vero equidistantes recto circulo, ut fiat primum circulus magnus declivem assignans hinc inde attingens equidistantes recto pari utrimque distantia, quem medium secet, in hunc modum.
+
+Describimus circulum equinoctialem notis :g:`a, b, g, d <cABGD>` circa centrum :g:`e <E>`, cuius diametra orthogonaliter se invicem secantia sint :g:`ag <MK>` et :g:`bd <BD_ast>`. Intelligemus igitur alterum diametrum meridianum circulum, punctum vero :g:`e <E>` polum septemtrionalem; nec enim alterum apponi convenit in planitie spectante ad hunc, quemadmodum in sequentibus constabit; quorum cum septemtrionalis in parte nostra perpetuo appareat, is potius accomodatus est in planitie, cuius nostra est assignatio.

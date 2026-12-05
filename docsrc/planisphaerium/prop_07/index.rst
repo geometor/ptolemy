@@ -1,8 +1,14 @@
+:layout: book
 :order: 7
 :type: section
 :book: Planisphaerium
+:canonical_id: § 7
+:breadcrumb_title: § 7
 :title: Section 7 · The Horizon Circle for the Clime of Rhodes
+:excerpt: Geometric construction of the projected horizon circle for the parallel of Rhodes (36 degrees north latitude, longest day 14.5 equinoctial hours).
 :folio: heiberg_1907_opera_minora_vol2:0446
+:folios: heiberg_1907_opera_minora_vol2:0446
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-07-en:
 
@@ -13,9 +19,6 @@ Section 7 · The Horizon Circle for the Clime of Rhodes
 ----------------------------------------------------------------------------------
 
 .. picture:: /_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg
-
-.. folio:: heiberg_1907_opera_minora_vol2:0446
-   :page: p. 236
 
 And if we set each of the arcs :g:`gh` and :g:`gt` to :math:`54^\circ`, which is the distance from the equinoctial of the parallels touched by the horizon in the clime of Rhodes—which clime we take by way of example in the corporeal sphere—arc :g:`bt` will likewise be :math:`144^\circ`, its chord :math:`114^p 7' 37''`, arc :g:`bh` :math:`36^\circ`, and its chord :math:`37^p 4' 55''`.
 

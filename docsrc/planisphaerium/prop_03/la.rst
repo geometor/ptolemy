@@ -1,8 +1,15 @@
+:layout: book
 :order: 3
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 3
+:breadcrumb_title: § 3
 :title: §3 · Circulus Declivis Loco Orizontis
+:excerpt: Theorem via Euclid III.35 that every inclined horizon circle cuts the projected ecliptic at diametrically opposite points collinear with the North Pole.
 :folio: heiberg_1907_opera_minora_vol2:0441
+:folios: heiberg_1907_opera_minora_vol2:0441, heiberg_1907_opera_minora_vol2:0442
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-03-la:
 
@@ -18,23 +25,14 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0441
-      :page: p. 231
-
    Designamus deinde circulum alium declivem a circulo equinoctiali loco orizontis, quousque secet solum equinoctialem per medium; unde puncta duo, ubi hic et zodiacus se invicem interceperint, potentialiter per diametrum esse opposita necesse sit; id autem dico, ut linea continuans ea puncta per centrum equinoctialis transeat.
 
    Sit enim, ut consuevimus, circulus equinoctialis :g:`abgd <cABGD>` circa centrum :g:`e <E>`, zodiacus vero :g:`hbtd <cMBTD>`, quorum sectionis puncta continuans diametros :g:`bed <BD_ast>`, orizon autem :g:`hatg` equinoctialem per equalia secans super diametrum :g:`aeg <MK>`, cuius et zodiaci communis sectio ad puncta :g:`h` et :g:`t <T>`.
 
    Dico igitur, quod si applicuerit punctum :g:`h` cum centro :g:`e <E>` linea recta loco circuli meridiani producaturque in directum, necessario per punctum :g:`t <T>` transibit.
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0442
-      :page: p. 232
-
-   .. picture:: 0442.g1.png
-      :alt: Folio 0442 diagram (archival scan)
-
    .. picture:: 0442.g1.svg
-      :alt: Folio 0442 diagram (interactive vector)
+      :alt: Planisphaerium §3 Horizon Bisecting Ecliptic (Folio 0442)
 
    Applicet igitur :g:`he` linea recta eatque in directum, quousque orizontem feriat atque interim in puncto :g:`t <T>`. Dico itaque punctum :g:`t <T>` commune quoque circulo zodiaci.
 

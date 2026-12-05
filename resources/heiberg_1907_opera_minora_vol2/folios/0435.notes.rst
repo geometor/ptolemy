@@ -1,0 +1,6 @@
+Folio 0435 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``225`` (``frontmatter``, scan leaf ``n434``).
+- **Assessment**: Section half-title leaf for the *Planisphaerium* (Heiberg Vol. II, p. 225, gathering signature ``Ptolemaeus, ed. Heiberg. III.   15``).

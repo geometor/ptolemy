@@ -1,0 +1,24 @@
+:folio: 0453
+:page: 243
+:book: planisphaerium
+:unit: prop_10
+:section: §10
+:title: Heiberg 1907, p. 243 (§10)
+:language: la
+:kind: body
+:status: transcribed
+
+converso,
+id est puncta :g:`n` et :g:`h` simul oriri eademque hora :g:`m` et :g:`z` occumbere, dum motus spere intelligatur, qualem assignavimus,
+fixo videlicet in nota :g:`e` polo septemtrionali.
+
+His constitutis, quoniam, ut supra dictum est, non solus zodiacus equinoctialem medium secat,
+verum etiam orizon omnis tam hunc quam illum, cum eos in hunc modum signaverimus, necesse est, ut linee recte
+puncta sectionum continuantes :g:`kl` et :g:`mn` transeant per centrum :g:`e`; ex quo constans est, arcum :g:`gl` equalem esse arcui :g:`ka`
+sicque arcum :g:`am` equalem arcui :g:`gn`; superest, ut arcus :g:`am` etiam arcui :g:`ak` equalis constituatur. figemus itaque secundum hos arcus
+orizontis duo centra in puncto :g:`c` et puncto :g:`y` perducemusque lineas :g:`ct` et :g:`ty` sicque :g:`ce` et :g:`ye`.
+quoniam igitur, quotiens duo circuli se invicem secant, si lineam puncta sectionum continuantem centra continuans linea producta secet,
+necesse est per equalia et ortogonaliter secare, unam et rectam esse lineam :g:`cty` consequens est lineam :g:`zh` medio et ortogonaliter secantem.
+nec aliter :g:`ce` perpendicularis :g:`kl` sicque :g:`ye` perpendicularis :g:`mn`. sunt igitur utrique trianguli circa :g:`et` inter :g:`c` et :g:`y`
+tam lateribus quam angulis, prout sese respiciunt, equales, angulus videlicet :g:`cet` angulo :g:`yet`. sunt autem et anguli :g:`yem` atque :g:`cek`
+ut qui recti equales; unde residuos quoque angulos, videlicet :g:`aem` atque :g:`aek` equos esse consequens est, sicque et arcus :g:`am` atque :g:`ak`

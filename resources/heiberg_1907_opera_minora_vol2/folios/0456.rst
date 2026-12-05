@@ -1,0 +1,21 @@
+:folio: 0456
+:page: 246
+:book: planisphaerium
+:unit: prop_12
+:section: §12
+:title: Heiberg 1907, p. 246 (§12)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0456.g1.svg
+   :alt: Planisphaerium §12 Rising Times of Aries and Pisces (Folio 0456)
+
+Deinceps igitur ad metiendum signorum ortum in hoc climate constituemus item equinoctialem circulum :g:`abgd` circa centrum :g:`e`, zodiacum vero :g:`hdzb`.
+quo facto de zodiaco resecabimus arcum :g:`bt`, primumque ad mensuram unius signi, quod pisces esse constans est, continuabimus[que] :g:`tel` lineam rectam
+pariterque circinabimus circulum orizontis latitudine graduum XXXVI ut ante per puncta :g:`t` et :g:`l` transeuntem atque equinoctialem ad puncta :g:`m` et :g:`n` secantem
+perducemusque et lineam :g:`nem` sicque et a centro orizontis ut ante locato :g:`c` lineas rectas :g:`ce` et :g:`ct`, postremo et perpendicularem linee :g:`tl`, lineam videlicet :g:`cy`.
+
+Est igitur, ut supra dictum est, arcus :g:`am` ea differentia, qua aries et pisces utrumque in hoc climate decrescit ab ortu suo recte spere,
+eademque, qua oppositorum his utrumque super ortum suum spere applanes accrescit. constat autem et lineam :g:`et` semidiametron equidistantis circuli designati
+ad caput piscium partium quidem LXXIII cum punctis XXXIX secundis VII ex eis scilicet, quarum lineam :g:`ec`, centrorum videlicet distantiam, continent partes LXXXII

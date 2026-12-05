@@ -1,0 +1,30 @@
+:folio: 0448
+:page: 238
+:book: planisphaerium
+:unit: prop_08
+:section: §8
+:title: Heiberg 1907, p. 238 (§8)
+:language: la
+:kind: body
+:status: transcribed
+
+et :g:`lcey`.
+
+Quo facto, quoniam per puncta :g:`k`, :g:`l` et :g:`y`, :g:`n` transeunt circuli equidistantes, quorum par utrimque ab equinoctiali circulo distantia,
+quousque punctum :g:`k` potentia oppositum sit puncto :g:`n` sicque punctum :g:`l` puncto :g:`y`, si ponamus arcum :g:`bk` signum piscium,
+erit :g:`ld` signum libre, eodem modo :g:`by` loco arietis sicque :g:`dn` loco virginis.
+
+Perducta itaque linea :g:`ktl`,
+quoniam triangulus :g:`kte` equalium est et laterum et angulorum triangulo :g:`lte`, erit et angulus :g:`ket` equalis angulo :g:`let`
+sicque reliqui anguli :g:`keb` et :g:`led` sicque his oppositi. qui quoniam apud centrum equinoctialis circuli, arcus etiam eiusdem circuli
+sub his angulis, qui cum singulis his signis oriuntur, equos esse necesse est, ex quibus unius ad cuiusque ortum metiendum
+quantitatem indagari sufficiat atque, si placeat, :g:`bm`.
+
+Producimus igitur super lineam :g:`ke` perpendicularem :g:`tf`. quo facto, quoniam de eis,
+que LX semidiametron equinoctialis circuli continent, lineam quidem :g:`tk` semidiametron zodiaci metiuntur partes LXV puncta XXXVI secunde XVII,
+lineam vero :g:`et` inter circulorum centra partes quidem XXVI puncta XXXI secunde LVIII, lineam autem :g:`ek` semidiametron equidistantis circuli
+designati ad caput piscium et caput scorpionis, puncta videlicet :g:`k` et :g:`l`, partes quidem LXXIII puncta XXXVIIII secunde VII,
+notus est triangulus :g:`tke`. si ergo comparemus ad lineam :g:`ke` tetragonum :g:`tk`, subtracto ei tetragono :g:`te` determinabitur augmentum linee :g:`kf`
+super lineam :g:`ef`.
+
+Quotiens enim duorum se invicem

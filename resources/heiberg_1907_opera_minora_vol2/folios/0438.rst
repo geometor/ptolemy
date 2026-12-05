@@ -1,0 +1,17 @@
+:folio: 0438
+:page: 228
+:book: planisphaerium
+:unit: prop_01
+:section: §1
+:title: Heiberg 1907, p. 228 (§1)
+:language: la
+:kind: body
+:status: transcribed
+
+Oportet igitur circulorum equidistantium recto septemtrionalem intrinsecus describi, australem vero extrinsecus. Quod ut recte fiat, producimus lineam :g:`ag <MK>` utramque in partem sicque de circulo :g:`abgd <cABGD>` utraque ex parte :g:`g <K>` duos arcus equales resecamus, desuper :g:`gh <arcGH>`, infra :g:`gn <arcGN>`, continuamusque rectis lineis :g:`d <D>` cum utrisque notis, ita quidem, ut :g:`dh <lineDH>` usque in lineam :g:`ag <MK>` perveniat, locumque :g:`k <K>` signabit, :g:`dn <lineDN>` vero ubi lineam :g:`ag <MK>` tetigerit, :g:`t <T>` notabitur.
+
+Quo facto fixo in :g:`e <E>` centro ad mensuram :g:`ek <EK>` fiet circulus super diametro :g:`km <cKM>`, sicque non moto consequenter et alter fiet ad mensuram :g:`et <ET>` lineae super diametrum :g:`tl <cTL>`. Divisa deinde :g:`tm <MK>` linea per medium circa divisionis punctum :g:`r <R>` describetur circulus ad mensuram medietatis.
+
+Dico igitur illos duos circulos equidistantes equinoctiali pari utrimque distantia, tertium vero super :g:`r <R>` centrum declivem, quem :g:`tm <MK>` linea per equalia secat, quousque utrumque illorum attingat, alterum ad notam :g:`m <M>` alterum ad punctum :g:`t <T>`, equinoctialem per medium secare, quem ad opposita duo puncta :g:`b <B>` et :g:`d <D>` intercipit.
+
+Quod ut ratione constet, continuabit linea recta :g:`d <D>` cum :g:`m <M>` ad punctum :g:`z <Z>` equinoctialem circulum transiens. Quoniam igitur arcus :g:`az <arcAZ>` equalis est arcui :g:`gh <arcGH>`, qui equalis datus est arcui :g:`gn <arcGN>`, arcum :g:`zdn <arcZDN>` totius circuli dimidium esse necesse est; unde **angulum** :g:`mdt <angMDT>` **rectum esse consequens est**. Quoniam itaque circulus super lineam :g:`tm <MK>` descriptus triangulum rectangulum :g:`mdt <triMDT>` circumscribens super punctum :g:`d <D>` transit, et super punctum :g:`b <B>` transire necesse habet; consequenter ergo circulum equinoctialem per equalia secat.

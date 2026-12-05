@@ -1,8 +1,14 @@
+:layout: book
 :order: 19
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 19 (Summary)
+:breadcrumb_title: Summary
 :title: Section 19 · Summary
+:excerpt: Special limiting case of a circle parallel to the zodiac passing directly through the South Celestial Pole, which projects into a straight line in the equatorial plane.
 :folio: heiberg_1907_opera_minora_vol2:0467
+:folios: heiberg_1907_opera_minora_vol2:0467, heiberg_1907_opera_minora_vol2:0468
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-19-summary:
 

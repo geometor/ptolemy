@@ -1,0 +1,28 @@
+{
+  "folio": "0083",
+  "page": "73",
+  "leaf": 82,
+  "kind": "body",
+  "unit": "ch_13",
+  "source_url": "https://archive.org/details/pt1claudiiptolemaei01ptoluoft/page/n82/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0083.g1.png",
+      "svg_file": "0083.g1.svg",
+      "svg": "0083.g1.svg",
+      "bbox": [
+        164,
+        836,
+        772,
+        348
+      ],
+      "white_point": 218,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Almagest I.13 Corollary to Second Chord Lemma (Folio 0083)",
+      "alt": "Almagest I.13 Corollary to Second Chord Lemma (Folio 0083)"
+    }
+  ]
+}

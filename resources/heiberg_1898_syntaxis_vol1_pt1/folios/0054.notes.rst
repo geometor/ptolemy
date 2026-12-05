@@ -1,0 +1,6 @@
+Folio 0054 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``44`` (``body``, IA leaf ``n53``).
+- **Assessment**: Almagest Book I Greek witness (Heiberg 1898, p. 44, unit ``ch_10``).

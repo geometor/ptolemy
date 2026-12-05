@@ -1,8 +1,14 @@
+:layout: book
 :order: 12
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 12 (Summary)
+:breadcrumb_title: Summary
 :title: Section 12 · Summary
+:excerpt: Computation of the oblique rising times of Aries and Pisces in the clime of Rhodes from the projected horizon-parallel intersections.
 :folio: heiberg_1907_opera_minora_vol2:0456
+:folios: heiberg_1907_opera_minora_vol2:0456, heiberg_1907_opera_minora_vol2:0457
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-12-summary:
 

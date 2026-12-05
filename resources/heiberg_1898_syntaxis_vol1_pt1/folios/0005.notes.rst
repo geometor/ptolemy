@@ -1,0 +1,6 @@
+Folio 0005 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``i`` (``frontmatter``, IA leaf ``n4``).
+- **Assessment**: Teubner 1898 title page for *Syntaxis Mathematica*, Vol. I, Pars I (Books I–VI), bearing the University of Toronto Library embossed stamp and accession mark ``60437 / 16/9/03``.

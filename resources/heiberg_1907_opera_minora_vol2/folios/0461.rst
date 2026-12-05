@@ -1,0 +1,28 @@
+:folio: 0461
+:page: 251
+:book: planisphaerium
+:unit: prop_14
+:section: §14 / §15
+:title: Heiberg 1907, p. 251 (§14 / §15)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0461.g1.svg
+   :alt: Planisphaerium §14–15 Zodiac and Equinoctial (Folio 0461)
+
+quod ita plane sumi potest.
+est enim, quanta :g:`de` ad lineam :g:`eg`, tanta :g:`dt` ad lineam :g:`tk`. est autem :g:`de` equalis :g:`eg`; est igitur
+et :g:`dt` equalis :g:`tk`. at uero :g:`tk` equalis :g:`em`; ergo :g:`em` equalis :g:`td`. accepta igitur :g:`tm` in commune medium erit
+et equalis :g:`md`. extitit autem et equalis et equidistans :g:`gh`; sic igitur et :g:`md` equidistans et equalis est eidem :g:`gh`;
+unde et :g:`hd` atque :g:`gm` equales et equidistantes esse necesse est. est igitur angulus :g:`gme` equalis angulo :g:`zde`;
+unde arcum :g:`cln` arcui :g:`bgz` similem esse consequitur, sicque et residuum residuo de semicirculis, id est :g:`mn`
+ei qui est :g:`zd`, similem esse consequens est. si ergo circulus :g:`clm` statuatur equinoctialis, erit circulus :g:`abgd`
+designatus ab eo ad distantiam arcus :g:`ln` arcui :g:`gz` similis.
+
+.. unit-break:: planisphaerium/prop_15
+
+Deinceps conuenit propositum insequi, designandi uidelicet circulos, quorum habitudo
+ad zodiacum, qualis eorum, qui descripti sunt, ad equinoctialem, quousque pateat nobis positio stellarum habitudine earum
+ad hunc circulum preter eam que ad equinoctialem. esto enim primo loco circulus equinoctialis de circulis planisperii descriptus notis
+:g:`a`, :g:`b`, :g:`g`, :g:`d` circa centrum :g:`e`, zodiacus uero :g:`lbhd` circa centrum :g:`k`,

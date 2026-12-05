@@ -1,0 +1,23 @@
+:folio: 0460
+:page: 250
+:book: planisphaerium
+:unit: prop_14
+:section: §14
+:title: Heiberg 1907, p. 250 (§14)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0460.g1.svg
+   :alt: Planisphaerium §14 Southern Parallel Circles (Folio 0460)
+
+alios infra se continet,
+eumque describimus notis :g:`a`, :g:`b`, :g:`g`, :g:`d` circa centrum :g:`e` loco circulorum meridianorum; cuius diametra ortogonaliter se inuicem
+secantia :g:`ag` et :g:`bd`. quo facto resecamus a puncto :g:`d` arcum :g:`dz`, cuius quantitas ad mensuram distantie
+a circulo equinoctiali circuli equidistantis ei descripti ex parte poli australis in spera corporea; producimus deinde lineam
+a puncto :g:`g` equidistantem linee :g:`ed` terminatam notis :g:`g`, :g:`h`, descendetque pariter ex puncto :g:`h` supra
+lineam :g:`ed` perpendicularis :g:`ht`; applicabit etiam :g:`g` cum :g:`d` lineam :g:`ht` transiens ad punctum :g:`k`. dico igitur,
+quod, si de linea :g:`eg` recidamus equum :g:`tk` idque ad punctum :g:`l`, describamusque circa :g:`e` centrum
+ad mensuram :g:`el` circulum :g:`clm`, erit distantia :g:`abgd` a circulo :g:`clm` designata ad quantitatem arcus similis arcui :g:`dz`.
+quod ut plane constet, applicabit :g:`g` cum :g:`m` secans circulum :g:`clm` ad punctum :g:`n`, eritque arcus :g:`mn` similis
+arcui :g:`dz`, sicque arcus :g:`gz` reliquus de quadrante sui circuli est similis arcui :g:`ln` remanenti de quarta circuli;

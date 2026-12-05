@@ -1,8 +1,14 @@
+:layout: book
 :order: 11
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 11 (Summary)
+:breadcrumb_title: Summary
 :title: Section 11 · Summary
+:excerpt: Numerical verification of the longest and shortest daylight arcs at the clime of Rhodes directly from the stereographic horizon and tropic circles.
 :folio: heiberg_1907_opera_minora_vol2:0454
+:folios: heiberg_1907_opera_minora_vol2:0454, heiberg_1907_opera_minora_vol2:0455
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-11-summary:
 

@@ -1,8 +1,14 @@
+:layout: book
 :order: 15
 :type: chapter
-:book: Syntaxis Mathematica (Almagest)
+:book: Almagest (Book I)
+:canonical_id: I.15
+:breadcrumb_title: Ch. 15
 :title: Chapter 15 · Table of Obliquity (Declination)
+:excerpt: Complete 90-degree Table of Obliquity tabulating meridian declination arcs corresponding to every integer degree of ecliptic longitude.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0090
+:folios: heiberg_1898_syntaxis_vol1_pt1:0090, heiberg_1898_syntaxis_vol1_pt1:0091
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-15-en:
 
@@ -11,9 +17,6 @@ Chapter 15 · Table of Obliquity (Declination)
 
 *Almagest* Book I, Chapter 15 (:cite:`Heiberg 1898, Vol. I.1, pp. 80–81 <heiberg:1898>`)
 ----------------------------------------------------------------------------------------
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0090
-   :page: p. 80
 
 .. list-table:: Arcs of the Ecliptic and Meridian (1°–21° · 46°–66°)
    :header-rows: 1
@@ -107,9 +110,6 @@ Chapter 15 · Table of Obliquity (Declination)
      - 8° 20′ 0″
      - 66°
      - 21° 41′ 0″
-
-.. folio:: heiberg_1898_syntaxis_vol1_pt1:0091
-   :page: p. 81
 
 .. list-table:: Arcs of the Ecliptic and Meridian (22°–45° · 67°–90°)
    :header-rows: 1

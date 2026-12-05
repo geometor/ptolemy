@@ -1,0 +1,6 @@
+Folio 0368 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``158`` (``blank``, scan leaf ``n367``).
+- **Assessment**: Blank verso (p. [158]) separating bound-with treatises in Heiberg Vol. II.

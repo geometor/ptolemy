@@ -1,0 +1,6 @@
+Folio 0003 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``flyleaf`` (``archive_boilerplate``, IA leaf ``n2``).
+- **Assessment**: Front floral marbled free endpaper.

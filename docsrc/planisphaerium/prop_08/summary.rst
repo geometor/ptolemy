@@ -1,8 +1,14 @@
+:layout: book
 :order: 8
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 8 (Summary)
+:breadcrumb_title: Summary
 :title: Section 8 · Summary
+:excerpt: Planispheric computation of the right-sphere rising time of the first zodiacal sign from the equinoxes using chord ratios in the equatorial plane.
 :folio: heiberg_1907_opera_minora_vol2:0446
+:folios: heiberg_1907_opera_minora_vol2:0446, heiberg_1907_opera_minora_vol2:0447, heiberg_1907_opera_minora_vol2:0448, heiberg_1907_opera_minora_vol2:0449, heiberg_1907_opera_minora_vol2:0450
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-08-summary:
 

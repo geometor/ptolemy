@@ -1,0 +1,28 @@
+{
+  "folio": "0440",
+  "page": "230",
+  "leaf": 439,
+  "kind": "body",
+  "unit": "prop_01",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0440.g1.png",
+      "svg_file": "0440.g1.svg",
+      "svg": "0440.g1.svg",
+      "bbox": [
+        646,
+        931,
+        721,
+        688
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §2 Projection of Horizon (Folio 0440)",
+      "alt": "Planisphaerium §2 Projection of Horizon (Folio 0440)"
+    }
+  ]
+}

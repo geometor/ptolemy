@@ -1,0 +1,24 @@
+:folio: 0452
+:page: 242
+:book: planisphaerium
+:unit: prop_10
+:section: §10
+:title: Heiberg 1907, p. 242 (§10)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0452.g1.svg
+   :alt: Planisphaerium §10 Oblique Ascension at Rhodes (Folio 0452)
+
+ratio,
+quam qui in spera recta constitutus est. sequemur itaque modum exempli dati in libro Almagesti de circulo transeunte per Rhodos insulam,
+cuius orizonti polus septemtrionalis XXXVI gradibus ascendit, cuius semidiametron, ut inter supradicta constitutum est, metiuntur partes CII puncta IIII secunde XLV,
+centrique eius ab equinoctiali centro distantia partes LXXXII puncta XXXV secunde III.
+
+Esto itaque, ut mos est, circulus equinoctialis :g:`abgd`
+circa centrum :g:`e`, zodiacus vero :g:`zbhd` circa centrum :g:`t`; quo facto intelligemus motum spere tamquam in puncto :g:`e` fixo septemtrionali polo
+a puncto :g:`d` per puncta :g:`g` et :g:`b` in punctum :g:`a`. intelligemus itaque primum de his orizontum circulis duos arcus
+transeuntes pariter per utrumque tropicum punctum, que sunt :g:`z` et :g:`h`, quorum alter :g:`zkhl`, alter :g:`zmhn`.
+constat igitur, cum fuerit orizontis positio, ut situs est arcus :g:`zkhl`, necessario simul oriri punctum :g:`z` et punctum :g:`k`
+oppositaque his puncta :g:`h` et :g:`l` eodem momento occumbere, cum vero, ut situs est arcus :g:`zmhn`,

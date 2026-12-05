@@ -1,0 +1,6 @@
+Folio 0007 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``i`` (``frontmatter``, scan leaf ``n6``).
+- **Assessment**: Teubner 1907 title page for *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II, edited by J. L. Heiberg.

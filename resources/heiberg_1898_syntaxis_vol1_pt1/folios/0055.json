@@ -1,0 +1,28 @@
+{
+  "folio": "0055",
+  "page": "45",
+  "leaf": 54,
+  "kind": "body",
+  "unit": "ch_10",
+  "source_url": "https://archive.org/details/pt1claudiiptolemaei01ptoluoft/page/n54/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0055.g1.png",
+      "svg_file": "0055.g1.svg",
+      "svg": "0055.g1.svg",
+      "bbox": [
+        50,
+        590,
+        409,
+        364
+      ],
+      "white_point": 217,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Almagest I.10 Chord of One Degree Bound (Folio 0055)",
+      "alt": "Almagest I.10 Chord of One Degree Bound (Folio 0055)"
+    }
+  ]
+}

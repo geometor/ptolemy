@@ -1,8 +1,14 @@
+:layout: book
 :order: 16
-:type: chapter
-:book: Syntaxis Mathematica (Almagest)
+:type: summary
+:book: Almagest (Book I)
+:canonical_id: I.16 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 16 · Summary
+:excerpt: Spherical Menelaus computation of right-sphere ascensions, determining the equinoctial arcs that cross the meridian simultaneously with each zodiacal sign.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0092
+:folios: heiberg_1898_syntaxis_vol1_pt1:0092, heiberg_1898_syntaxis_vol1_pt1:0093, heiberg_1898_syntaxis_vol1_pt1:0094, heiberg_1898_syntaxis_vol1_pt1:0095
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-16-summary:
 

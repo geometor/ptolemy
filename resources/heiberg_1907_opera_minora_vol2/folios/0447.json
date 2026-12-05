@@ -1,0 +1,28 @@
+{
+  "folio": "0447",
+  "page": "237",
+  "leaf": 446,
+  "kind": "body",
+  "unit": "prop_08",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0447.g1.png",
+      "svg_file": "0447.g1.svg",
+      "svg": "0447.g1.svg",
+      "bbox": [
+        282,
+        891,
+        667,
+        678
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §8 Right Ascension of Quadrants (Folio 0447)",
+      "alt": "Planisphaerium §8 Right Ascension of Quadrants (Folio 0447)"
+    }
+  ]
+}

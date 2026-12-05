@@ -1,0 +1,13 @@
+:folio: 0435
+:page: 225
+:book: planisphaerium
+:unit: frontmatter
+:section: frontmatter
+:title: Half-Title — Claudii Ptolemaei Planisphaerium
+:language: la
+:kind: frontmatter
+:status: transcribed
+:signature: 15
+
+CLAUDII PTOLEMAEI
+PLANISPHAERIUM

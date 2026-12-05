@@ -1,0 +1,11 @@
+:folio: 0006
+:page: ii
+:book: almagest_geometry
+:unit: frontmatter
+:section: frontmatter
+:title: Title Page Verso — Teubner Printer's Imprint
+:language: la
+:kind: frontmatter
+:status: transcribed
+
+LIPSIAE: TYPIS B. G. TEUBNERI

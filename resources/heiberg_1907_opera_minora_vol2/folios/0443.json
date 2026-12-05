@@ -1,0 +1,28 @@
+{
+  "folio": "0443",
+  "page": "233",
+  "leaf": 442,
+  "kind": "body",
+  "unit": "prop_04",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0443.g1.png",
+      "svg_file": "0443.g1.svg",
+      "svg": "0443.g1.svg",
+      "bbox": [
+        274,
+        809,
+        565,
+        660
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §4 Radii of Parallel Circles (Folio 0443)",
+      "alt": "Planisphaerium §4 Radii of Parallel Circles (Folio 0443)"
+    }
+  ]
+}

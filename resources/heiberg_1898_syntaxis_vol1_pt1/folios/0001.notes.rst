@@ -1,0 +1,6 @@
+Folio 0001 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``cover`` (``archive_boilerplate``, IA leaf ``n0``).
+- **Assessment**: Front cloth binding cover of University of Toronto Library copy (Heiberg 1898, Vol. I.1).

@@ -1,0 +1,46 @@
+{
+  "folio": "0080",
+  "page": "70",
+  "leaf": 79,
+  "kind": "body",
+  "unit": "ch_13",
+  "source_url": "https://archive.org/details/pt1claudiiptolemaei01ptoluoft/page/n79/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0080.g1.png",
+      "svg_file": "0080.g1.svg",
+      "svg": "0080.g1.svg",
+      "bbox": [
+        733,
+        280,
+        406,
+        352
+      ],
+      "white_point": 219,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Almagest I.13 Planar Menelaus Dividendo (Folio 0080)",
+      "alt": "Almagest I.13 Planar Menelaus Dividendo (Folio 0080)"
+    },
+    {
+      "id": "g2",
+      "type": "diagram",
+      "file": "0080.g2.png",
+      "svg_file": "0080.g2.svg",
+      "svg": "0080.g2.svg",
+      "bbox": [
+        691,
+        977,
+        451,
+        405
+      ],
+      "white_point": 221,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Almagest I.13 First Chord Lemma (Folio 0080)",
+      "alt": "Almagest I.13 First Chord Lemma (Folio 0080)"
+    }
+  ]
+}

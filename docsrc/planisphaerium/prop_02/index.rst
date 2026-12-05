@@ -1,8 +1,14 @@
+:layout: book
 :order: 2
 :type: section
 :book: Planisphaerium
+:canonical_id: § 2
+:breadcrumb_title: § 2
 :title: Section 2 · The Horizon & Division of Equator and Zodiac
+:excerpt: Proof that any great circle passing through the poles of the sphere projects to a straight line or circle whose intersections bisect the equatorial circle.
 :folio: heiberg_1907_opera_minora_vol2:0440
+:folios: heiberg_1907_opera_minora_vol2:0440, heiberg_1907_opera_minora_vol2:0441
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-02-en:
 
@@ -17,14 +23,8 @@ Section 2 · The Horizon & Division of Equator and Zodiac
 The Horizon as an Inclined Great Circle (`Heiberg II, p. 230`)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. folio:: heiberg_1907_opera_minora_vol2:0440
-   :page: p. 230
-
-.. picture:: 0440.g1.png
-   :alt: Folio 0440 diagram (archival scan)
-
 .. picture:: 0440.g1.svg
-   :alt: Folio 0440 diagram (interactive vector)
+   :alt: Planisphaerium §2 Projection of Horizon (Folio 0440)
 
 Every horizon will next be designated just as we designated the oblique circle—not only because it bisects the equinoctial circle, but also because it potentially bisects the zodiac; by which I mean that it must be designated through parts that potentially correspond to those diametrically opposite on the corporeal sphere.
 
@@ -38,9 +38,6 @@ Demonstration from Orthogonal Rays (`Heiberg II, pp. 230–231`)
 *Demonstration.* That this may be established, let there rise from point :g:`e <E>` a straight line perpendicular to :g:`ag <MK>` up to the circumference at point :g:`t <T>`; straight lines are then drawn, :g:`tkz` and :g:`ta <MK>`, and likewise :g:`thl` and :g:`tg <MK>`.
 
 Since angle :g:`∠atg` is in a semicircle, it is established to be a right angle (:just:`Eucl. III.31 <III.31>`).
-
-.. folio:: heiberg_1907_opera_minora_vol2:0441
-   :page: p. 231
 
 Furthermore, since the rectangle contained by :g:`ze` and :g:`eh` is equal to the square on :g:`ed <BD_ast>`, and :g:`ed = et <ET>`, it is also equal to the square on :g:`et <ET>`. Whence it is necessary that as :g:`ze` is to :g:`et <ET>`, so is :g:`et <ET>` to :g:`eh`; therefore angle :g:`∠zth` is also a right angle.
 

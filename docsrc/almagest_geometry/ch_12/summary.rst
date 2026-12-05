@@ -1,8 +1,14 @@
+:layout: book
 :order: 12
-:type: chapter
-:book: Syntaxis Mathematica (Almagest)
+:type: summary
+:book: Almagest (Book I)
+:canonical_id: I.12 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 12 · Summary
+:excerpt: Instrumental measurement of the arc between the summer and winter tropics via the meridian armillary and plinth, establishing the obliquity ratio 11/83 of the meridian circle.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0074
+:folios: heiberg_1898_syntaxis_vol1_pt1:0074, heiberg_1898_syntaxis_vol1_pt1:0075, heiberg_1898_syntaxis_vol1_pt1:0076, heiberg_1898_syntaxis_vol1_pt1:0077, heiberg_1898_syntaxis_vol1_pt1:0078
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-12-summary:
 

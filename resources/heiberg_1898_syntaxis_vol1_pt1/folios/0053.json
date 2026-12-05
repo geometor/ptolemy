@@ -1,0 +1,28 @@
+{
+  "folio": "0053",
+  "page": "43",
+  "leaf": 52,
+  "kind": "body",
+  "unit": "ch_10",
+  "source_url": "https://archive.org/details/pt1claudiiptolemaei01ptoluoft/page/n52/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0053.g1.png",
+      "svg_file": "0053.g1.svg",
+      "svg": "0053.g1.svg",
+      "bbox": [
+        53,
+        749,
+        424,
+        390
+      ],
+      "white_point": 225,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Almagest I.10 Chord Inequality Lemma (Folio 0053)",
+      "alt": "Almagest I.10 Chord Inequality Lemma (Folio 0053)"
+    }
+  ]
+}
