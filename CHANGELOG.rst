@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.2.0 (2026-12-05)
+------------------
+
+- Standardized both archival witnesses (``resources/heiberg_1898_syntaxis_vol1_pt1/`` — 562 scans, 86 content folios, 16 paired diagram crops/SVGs; ``resources/heiberg_1907_opera_minora_vol2/`` — 492 scans, 36 content folios, 15 paired diagram crops/SVGs) into the canonical flat ``folios/`` Digital Scriptorium architecture with exact ``[x, y, w, h]`` bounding boxes, complete ``structure_map.json`` and ``folio_map.json``, and full ``publish folio`` side-by-side reviewability.
+- Implemented deterministic multi-book assembler (``geometor.ptolemy.assemble``) compiling both ``docsrc/almagest_geometry/`` (16 chapters) and ``docsrc/planisphaerium/`` (20 propositions) strictly from ``resources/``, with footer-only qualified ``:folios:`` badges (580/580 resolved), curated ``:excerpt:`` cards, book-root summaries, Greek/Latin cross-folio hyphen healing, verified Euclid InterSphinx links, and 9 parity tests (``tests/test_assemble.py``).
+- Retired legacy ``extracted_text/`` and ``extracted_graphics/`` directories and pruned 31 superseded raster diagram PNGs from ``docsrc/`` while preserving them in ``resources/`` for side-by-side folio review.
+- Verified with ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` issues, ``0`` advisories), ``pytest`` (14 passed), ``ruff`` (0 issues), and clean Sphinx build (0 warnings).
+
 0.1.5 (2026-11-29)
 ------------------
 

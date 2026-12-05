@@ -1,0 +1,6 @@
+Folio 0148 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``138`` (``bound_with``, IA leaf ``n147``).
+- **Assessment**: *Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 138), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope.

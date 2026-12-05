@@ -1,8 +1,14 @@
+:layout: book
 :order: 6
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 6 (Summary)
+:breadcrumb_title: Summary
 :title: Section 6 · Summary
+:excerpt: Computation of the stereographic radii for parallel circles at 60 degrees from the solstices, completing the zodiacal declination parallels.
 :folio: heiberg_1907_opera_minora_vol2:0445
+:folios: heiberg_1907_opera_minora_vol2:0445, heiberg_1907_opera_minora_vol2:0446
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-06-summary:
 

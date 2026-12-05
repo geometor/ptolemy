@@ -1,24 +1,26 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 2
-:type: book
 :nav_title: Planisphere
 :breadcrumb_title: Planisphere
-:layout: book
+:title: Planisphere
 :book_title: Planisphere
 :book_subtitle: Stereographic Projection & Astrolabe Geometry — Claudius Ptolemy (ed. Heiberg)
 :author: Claudius Ptolemy
 :year: 150
 :year_label: ca. 150 CE
 :edition_year: 1907
+:tracks: English: index | Latin: title-la | Summary: summary
 :folio: heiberg_1907_opera_minora_vol2:0437
-:tracks: English: index | Latin: title-la
-:excerpt: Ptolemy's foundational treatise on stereographic projection of the celestial sphere onto the equatorial plane, conformal circle preservation, and the mathematical geometry of the planispheric astrolabe.
 :kicker: Hermann of Carinthia 1143 & Heiberg 1907 · 20 Sections
-:description: Preserved through Hermann of Carinthia's twelfth-century Latin translation from Arabic, proving that stereographic projection from the South Celestial Pole onto the equatorial plane maps circles…
+:description: Preserved through Hermann of Carinthia's twelfth-century Latin translation from Arabic, proving that stereographic projection from the South Celestial Pole onto the equatorial plane maps circles to circles.
+:excerpt: Ptolemy's foundational treatise on stereographic projection of the celestial sphere onto the equatorial plane, conformal circle preservation, and the mathematical geometry of the planispheric astrolabe.
+:card_image: _static/figures/fig09_planisphaerium_stereographic_astrolabe.svg
+:media_style: vector
 
 .. _planisphaerium-codex:
 
-===========
 Planisphere
 ===========
 
@@ -34,10 +36,10 @@ Planisphere
    |
    | GEOMETOR Digital Edition · Synchronized Multi-Track Book Codex
 
+Composed at Alexandria by :person:`Claudius Ptolemy <ptolemy>` and translated into Latin in 1143 by :person:`Hermann of Carinthia <hermann>`, the *Planisphere* (*Planisphaerium*) is the foundational ancient text establishing the mathematical geometry of **stereographic projection** and the planispheric astrolabe. Each of the twenty sections of this **Multi-Track Book Codex** provides synchronized reading tracks (**English**, **Latin**, **Summary**, and **Notes**) wired to Heiberg's 1907 critical witness.
+
 Table of Contents
 -----------------
-
-Composed at Alexandria by :person:`Claudius Ptolemy <ptolemy>` and translated into Latin in 1143 by :person:`Hermann of Carinthia <hermann>`, the *Planisphere* (*Planisphaerium*) is the foundational ancient text establishing the mathematical geometry of **stereographic projection** and the planispheric astrolabe. Each of the twenty sections of this **Multi-Track Book Codex** provides synchronized reading tracks (**English**, **Latin**, **Summary**, and **Notes**) wired to Heiberg's 1907 critical witness.
 
 .. collection::
    :type: section
@@ -51,3 +53,4 @@ For Ptolemy's primary mathematical treatise on spherical cosmology and chord tri
    :caption: Title Pages
 
    title-la
+   summary

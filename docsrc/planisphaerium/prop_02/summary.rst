@@ -1,8 +1,14 @@
+:layout: book
 :order: 2
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 2 (Summary)
+:breadcrumb_title: Summary
 :title: Section 2 · Summary
+:excerpt: Proof that any great circle passing through the poles of the sphere projects to a straight line or circle whose intersections bisect the equatorial circle.
 :folio: heiberg_1907_opera_minora_vol2:0440
+:folios: heiberg_1907_opera_minora_vol2:0440, heiberg_1907_opera_minora_vol2:0441
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-02-summary:
 

@@ -1,0 +1,6 @@
+Folio 0002 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``pastedown`` (``archive_boilerplate``, IA leaf ``n1``).
+- **Assessment**: Front floral marbled pastedown endpaper.

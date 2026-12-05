@@ -1,8 +1,14 @@
+:layout: book
 :order: 9
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 9 (Summary)
+:breadcrumb_title: Summary
 :title: Section 9 · Summary
+:excerpt: Planispheric computation of the right-sphere rising times of the second and third zodiacal signs, completing the symmetric quadrant ascensions.
 :folio: heiberg_1907_opera_minora_vol2:0450
+:folios: heiberg_1907_opera_minora_vol2:0450, heiberg_1907_opera_minora_vol2:0451
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-09-summary:
 

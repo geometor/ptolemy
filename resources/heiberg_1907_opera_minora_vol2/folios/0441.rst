@@ -1,0 +1,21 @@
+:folio: 0441
+:page: 231
+:book: planisphaerium
+:unit: prop_02
+:section: §2 / §3
+:title: Heiberg 1907, p. 231 (§2 / §3)
+:language: la
+:kind: body
+:status: transcribed
+
+At vero, quoniam, quanta est :g:`ze` in :g:`eh`, tanta :g:`ed <BD_ast>` in se ipsam ducta, erit etiam tanta :g:`et <ET>` in se ipsam; unde necesse est, ut, que fuerit proportio :g:`ze` ad :g:`et <ET>`, ea sit :g:`et <ET>` ad :g:`eh`; rectus est ergo et angulus :g:`zth`. Constitit autem rectus et :g:`atg`; sublato igitur communi medio anguli :g:`atk` et :g:`gtl` necessario equales relinquuntur; unde et arcus :g:`ak` et :g:`lg` equos esse consequens est.
+
+Ex his igitur, quoniam linee :g:`tk` et :g:`tl` applicant ad arcus, quorum eadem distantia a puncto de circulo equinoctiali, que educte a puncto :g:`t <T>` equidistante oppositis punctis :g:`a <MK>` et :g:`g <K>` per quadrantes feriunt in linea :g:`zg` puncta :g:`z` et :g:`h`, per que designari habent circuli duo equidistantes recto pari utrimque distantia, necesse est, lineam :g:`zeh` continuare puncta potentia diametrum circuli declivis terminantia.
+
+.. unit-break:: planisphaerium/prop_03
+
+Designamus deinde circulum alium declivem a circulo equinoctiali loco orizontis, quousque secet solum equinoctialem per medium; unde puncta duo, ubi hic et zodiacus se invicem interceperint, potentialiter per diametrum esse opposita necesse sit; id autem dico, ut linea continuans ea puncta per centrum equinoctialis transeat.
+
+Sit enim, ut consuevimus, circulus equinoctialis :g:`abgd <cABGD>` circa centrum :g:`e <E>`, zodiacus vero :g:`hbtd <cMBTD>`, quorum sectionis puncta continuans diametros :g:`bed <BD_ast>`, orizon autem :g:`hatg` equinoctialem per equalia secans super diametrum :g:`aeg <MK>`, cuius et zodiaci communis sectio ad puncta :g:`h` et :g:`t <T>`.
+
+Dico igitur, quod si applicuerit punctum :g:`h` cum centro :g:`e <E>` linea recta loco circuli meridiani producaturque in directum, necessario per punctum :g:`t <T>` transibit.

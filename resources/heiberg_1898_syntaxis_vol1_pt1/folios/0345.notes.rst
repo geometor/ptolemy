@@ -1,0 +1,6 @@
+Folio 0345 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``335`` (``bound_with``, IA leaf ``n344``).
+- **Assessment**: *Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 335), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope.

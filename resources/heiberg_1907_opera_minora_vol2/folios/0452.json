@@ -1,0 +1,28 @@
+{
+  "folio": "0452",
+  "page": "242",
+  "leaf": 451,
+  "kind": "body",
+  "unit": "prop_10",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0452.g1.png",
+      "svg_file": "0452.g1.svg",
+      "svg": "0452.g1.svg",
+      "bbox": [
+        676,
+        777,
+        742,
+        755
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §10 Oblique Ascension at Rhodes (Folio 0452)",
+      "alt": "Planisphaerium §10 Oblique Ascension at Rhodes (Folio 0452)"
+    }
+  ]
+}

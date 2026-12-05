@@ -1,0 +1,28 @@
+:folio: 0450
+:page: 240
+:book: planisphaerium
+:unit: prop_08
+:section: §8 / §9
+:title: Heiberg 1907, p. 240 (§8 / §9)
+:language: la
+:kind: body
+:status: transcribed
+
+fuerint in IIII rectis angulis CCCLX, continebit angulus :g:`fte` XXVII cum punctis L.
+hic autem cum angulo :g:`fet` angulo recto equatur, qui ipse cum angulo :g:`bek` nichilominus angulum rectum complet;
+subtracto igitur communi medio relinquitur angulus :g:`bek` equalis angulo :g:`fte`; metiuntur itaque angulum :g:`bek` gradus XXVII puncta L.
+qui quoniam apud centrum equinoctialis circuli, et subiectum ei arcum :g:`bm` metiri necesse est gradus XXVII puncta L ex CCCLX totius circuli equinoctialis.
+hii sunt itaque gradus et puncta, prout in spera corporea positum est, ex gradibus equinoctialis circuli, quibus IIII signa
+circumposita punctis equinoctialibus in spere aplanes situ oriuntur.
+
+Possumus autem et leviori modo ad hoc pervenire. quanta est enim :g:`ke` in :g:`en`,
+tanta :g:`be` in :g:`ed`. est autem :g:`be` in :g:`ed` partes IIIDC; quod cum divisum fuerit per lineam :g:`ek`, colligetur linea :g:`en`;
+itaque notam esse constans est. quam quoniam :g:`ke` superat duplo linee :g:`fe`, pariter et :g:`fe` notam esse consequens est.
+est autem et :g:`et` nota; que quoniam recto angulo apud :g:`f` opponitur, erit et angulus :g:`fte` notus, angulo videlicet :g:`keb` equalis, quem arcus :g:`bm` notitia consequitur.
+
+.. unit-break:: planisphaerium/prop_09
+
+Simili exemplo metiri licet et sequentium ortum, ut si ponamus arcum declivis circuli :g:`bk` arcum duorum signorum,
+quousque punctum :g:`k` notet principium aquarii punctumque :g:`l` caput sagittarii, quorum opposita per diametron :g:`n` quidem caput leonis,
+:g:`y` vero principium geminorum. ceteris itaque simili modo perductis remanebunt quidem :g:`kt` et :g:`te` eiusdem quantitatis, linea vero :g:`ke`
+ac-

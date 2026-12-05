@@ -1,0 +1,21 @@
+:folio: 0458
+:page: 248
+:book: planisphaerium
+:unit: prop_13
+:section: §13
+:title: Heiberg 1907, p. 248 (§13)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0458.g1.svg
+   :alt: Planisphaerium §13 Rising Times of Aquarius (Folio 0458)
+
+modo perficiantur. unde lineam :g:`et` utpote semidiametron
+equidistantis circuli designati ad caput aquarii accrescere necesse est, quousque partes quidem LXXXVI puncta XXIX secundas XLII contineat;
+per quam ubi diuiserimus supradictam differentiam IIIDC sequentiaque per ordinem supradicto modo expleuerimus, colligemus ut ante lineam :g:`ey`
+partium XXII cum punctis XXV secundis XLII. ex partibus igitur, quas in linea :g:`ec` recto angulo opposita numeremus CXX, continebit
+linea :g:`ey` partes XXXII puncta XXXVI; cuius corde arcus gradus XXXI puncta XXXII ex CCCLX totius circuli triangulum rectangulum :g:`ecy` continentis;
+ex gradibus igitur, quos CCCLX in IIII rectis angulis numeremus, habebit angulus :g:`ecy` gradus XV puncta XLVI.
+qui quoniam equalis angulo :g:`tem`, metientur et arcum :g:`am` gradus XV puncta XLVI, augmentum uidelicet ortus horum duorum signorum
+super ortum eorum in spera aplanes, quem, ut supra dictum est, metiuntur gradus LVII puncta XLIIII. de qua summa ubi gradus XV puncta XLVI

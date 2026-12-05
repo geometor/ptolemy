@@ -1,0 +1,6 @@
+Folio 0477 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``267`` (``bound_with``, scan leaf ``n476``).
+- **Assessment**: Ptolemaic *Fragmenta* (*Περὶ ῥοπῶν*, etc.) and *Index Nominum* (Heiberg Vol. II, p. 267), bound after the *Planisphaerium*.

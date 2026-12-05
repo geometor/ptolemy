@@ -1,8 +1,14 @@
+:layout: book
 :order: 4
-:type: section
+:type: notes
 :book: Planisphaerium
+:canonical_id: § 4 (Notes)
+:breadcrumb_title: Notes
 :title: Section 4 · Notes
+:excerpt: Exact derivation of projected radii for the Tropics of Cancer and Capricorn and the circular-inversion relation equating their product to the square of the equatorial radius.
 :folio: heiberg_1907_opera_minora_vol2:0442
+:folios: heiberg_1907_opera_minora_vol2:0442, heiberg_1907_opera_minora_vol2:0443, heiberg_1907_opera_minora_vol2:0444, heiberg_1907_opera_minora_vol2:0445
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-04-notes:
 
@@ -24,3 +30,7 @@ Connection to the *Almagest* & Practical Astrolabe Fabrication
 
 3. **Symbolic Verification in ``geometor.ptolemy``**:
    In :func:`geometor.ptolemy.stereographic.construct_astrolabe_planisphere`, the geometric relationship :math:`ez \cdot eh = ed^2` is verified symbolically in pure algebra, establishing that the product of the radii is independent of the choice of obliquity :math:`\varepsilon`, being a geometric property of stereographic projection itself.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0442``–``0445`` (pp. 232–235) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ptolemy/tree/main/resources/heiberg_1907_opera_minora_vol2/folios>`_ · `Edit this unit <https://github.com/geometor/ptolemy/tree/main/docsrc/planisphaerium/prop_04>`_.

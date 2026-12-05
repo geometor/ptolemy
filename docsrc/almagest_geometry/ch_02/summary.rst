@@ -1,8 +1,14 @@
+:layout: book
 :order: 2
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.2 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 2 · Summary
+:excerpt: Programmatic outline of the Syntaxis Mathematica ordering spherical cosmology, solar and lunar motions, fixed stars, and the five wandering planets.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0018
+:folios: heiberg_1898_syntaxis_vol1_pt1:0018, heiberg_1898_syntaxis_vol1_pt1:0019, heiberg_1898_syntaxis_vol1_pt1:0020
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-02-summary:
 

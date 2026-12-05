@@ -1,0 +1,6 @@
+Folio 0006 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``ii`` (``frontmatter``, IA leaf ``n5``).
+- **Assessment**: Verso of the 1898 Teubner title page carrying the printer's colophon ``LIPSIAE: TYPIS B. G. TEUBNERI`` and University of Toronto Library penciled call number ``PA 4404 A2 1898 v.1 pars 1``.

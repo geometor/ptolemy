@@ -1,8 +1,14 @@
+:layout: book
 :order: 10
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 10 (Summary)
+:breadcrumb_title: Summary
 :title: Section 10 · Summary
+:excerpt: General theorem in the oblique sphere relating the difference between right and oblique rising times to the intersection of the horizon with the declination parallel.
 :folio: heiberg_1907_opera_minora_vol2:0451
+:folios: heiberg_1907_opera_minora_vol2:0451, heiberg_1907_opera_minora_vol2:0452, heiberg_1907_opera_minora_vol2:0453, heiberg_1907_opera_minora_vol2:0454
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-10-summary:
 

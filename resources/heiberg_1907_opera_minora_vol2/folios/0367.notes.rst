@@ -1,0 +1,6 @@
+Folio 0367 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``157`` (``bound_with``, scan leaf ``n366``).
+- **Assessment**: Earlier treatises bound in Heiberg Vol. II (*Phaseis*, *Hypotheses Planetarum*, *Inscriptio Canobi*, *Analemma*; p. 157), outside the *Planisphaerium* codex scope.

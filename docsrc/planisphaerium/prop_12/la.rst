@@ -1,8 +1,15 @@
+:layout: book
 :order: 12
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 12
+:breadcrumb_title: § 12
 :title: §12 · Ortus Signorum in Climate Rhodos: Primum Signum
+:excerpt: Computation of the oblique rising times of Aries and Pisces in the clime of Rhodes from the projected horizon-parallel intersections.
 :folio: heiberg_1907_opera_minora_vol2:0456
+:folios: heiberg_1907_opera_minora_vol2:0456, heiberg_1907_opera_minora_vol2:0457
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-12-la:
 
@@ -16,14 +23,8 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0456
-      :page: p. 246
-
-   .. picture:: 0456.g1.png
-      :alt: Folio 0456 diagram (archival scan)
-
    .. picture:: 0456.g1.svg
-      :alt: Folio 0456 diagram (interactive vector)
+      :alt: Planisphaerium §12 Rising Times of Aries and Pisces (Folio 0456)
 
    Deinceps igitur ad metiendum signorum ortum in hoc climate constituemus item equinoctialem circulum :g:`abgd` circa centrum :g:`e`, zodiacum vero :g:`hdzb`.
    quo facto de zodiaco resecabimus arcum :g:`bt`, primumque ad mensuram unius signi, quod pisces esse constans est, continuabimus[que] :g:`tel` lineam rectam
@@ -32,12 +33,7 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
    Est igitur, ut supra dictum est, arcus :g:`am` ea differentia, qua aries et pisces utrumque in hoc climate decrescit ab ortu suo recte spere,
    eademque, qua oppositorum his utrumque super ortum suum spere applanes accrescit. constat autem et lineam :g:`et` semidiametron equidistantis circuli designati
-   ad caput piscium partium quidem LXXIII cum punctis XXXIX secundis VII ex eis scilicet, quarum lineam :g:`ec`, centrorum videlicet distantiam, continent partes LXXXII
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0457
-      :page: p. 247
-
-   puncta XXXV secunde III.
+   ad caput piscium partium quidem LXXIII cum punctis XXXIX secundis VII ex eis scilicet, quarum lineam :g:`ec`, centrorum videlicet distantiam, continent partes LXXXII puncta XXXV secunde III.
 
    Quoniam igitur augmentum tetragoni :g:`tc` super tetragonum :g:`ec` in partibus IIIDC, is numerus si per lineam :g:`et` dividatur
    prosequamurque sequentia per ordinem quemadmodum in spera recta, colligemus lineam :g:`ey` ut ante partium XII cum punctis XXII secundis XII.

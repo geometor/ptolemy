@@ -1,0 +1,26 @@
+:folio: 0005
+:page: i
+:book: almagest_geometry
+:unit: frontmatter
+:section: frontmatter
+:title: Title Page — Syntaxis Mathematica, Pars I (Heiberg, 1898)
+:language: la
+:kind: frontmatter
+:status: transcribed
+
+CLAUDII PTOLEMAEI
+OPERA QUAE EXSTANT OMNIA
+VOLUMEN I.
+
+SYNTAXIS MATHEMATICA
+
+EDIDIT
+J. L. HEIBERG,
+PROFESSOR HAUNIENSIS.
+
+PARS I
+LIBROS I—VI CONTINENS.
+
+LIPSIAE
+IN AEDIBUS B. G. TEUBNERI.
+MDCCCLXXXXVIII.

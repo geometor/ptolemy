@@ -1,0 +1,26 @@
+:folio: 0468
+:page: 258
+:book: planisphaerium
+:unit: prop_19
+:section: §19 / §20
+:title: Heiberg 1907, p. 258 (§19 / §20)
+:language: la
+:kind: body
+:status: transcribed
+
+horum circulorum in eadem sint planicie, que planicies est circuli; cuius planiciei atque planiciei
+circuli equinoctialis commune medium linea :g:`bcy`. planicies quoque circuli meridiani, que super lineam :g:`fd`,
+eadem et super utramque illarum planicierum ortogonaliter.
+
+.. unit-break:: planisphaerium/prop_20
+
+Hac itaque ratione conuenit in planisperio fieri constitutionem eorum que in spera corporea circulorum,
+uidelicet quorum inuentio causa circuli equinoctialis, qui eorum equidistantes ei, qui etiam circuli meridiani, circulorum quoque,
+quorum inuentio causa zodiaci, et qui eorum equidistantes ei, qui etiam orizontis; tum quidem in huiusmodi constitutione
+polus equinoctialis circuli centri locum optinet et ipsi circulo recto et cunctis recto equidistantibus. que ratio cogit
+septemtrionales semper esse minores, australes semper maiores, illos quidem decrescendo ut in spera, hos uero crescendo
+conuersa uice atque in spera, pariter et meridianos omnes in rectum extendens. polus autem zodiaci neque ipsi centrum est
+neque ulli equidistantium ei; quibus id euenit, quod unus eorum sine centro est, id est linea fit recta.
+in circulis uero magnis per hunc polum transeuntibus aliter; transeuntes enim per utrumque polum recte fiunt linee,
+in quibus centra equidistantium zodiaco locantur minime equalium. unde in assignatione stellarum utrumlibet fiat positio
+habitudine ad circulum equinoctialem siue habitudine ad zodiacum, in utraque et

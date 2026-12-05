@@ -1,8 +1,14 @@
+:layout: book
 :order: 11
-:type: chapter
+:type: notes
 :book: Almagest (Book I)
+:canonical_id: I.11 (Notes)
+:breadcrumb_title: Notes
 :title: Chapter 11 · Notes
+:excerpt: Complete 360-row sexagesimal Table of Chords subtending arcs from 0.5 to 180 degrees in half-degree steps with thirtieths for linear interpolation.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0058
+:folios: heiberg_1898_syntaxis_vol1_pt1:0058, heiberg_1898_syntaxis_vol1_pt1:0059, heiberg_1898_syntaxis_vol1_pt1:0060, heiberg_1898_syntaxis_vol1_pt1:0061, heiberg_1898_syntaxis_vol1_pt1:0062, heiberg_1898_syntaxis_vol1_pt1:0063, heiberg_1898_syntaxis_vol1_pt1:0064, heiberg_1898_syntaxis_vol1_pt1:0065, heiberg_1898_syntaxis_vol1_pt1:0066, heiberg_1898_syntaxis_vol1_pt1:0067, heiberg_1898_syntaxis_vol1_pt1:0068, heiberg_1898_syntaxis_vol1_pt1:0069, heiberg_1898_syntaxis_vol1_pt1:0070, heiberg_1898_syntaxis_vol1_pt1:0071, heiberg_1898_syntaxis_vol1_pt1:0072, heiberg_1898_syntaxis_vol1_pt1:0073
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-11-notes:
 
@@ -29,3 +35,7 @@ Historical, Philological & Numerical Analysis
 
 4. **From Hipparchus to Sine Tables**:
    :person:`Hipparchus <hipparchus>` (ca. 140 BCE) reportedly tabulated chords at :math:`7\frac{1}{2}^\circ` steps in a circle of radius :math:`R = 3438'`. Ptolemy refined the grid fifteen-fold to :math:`0^\circ 30'` with sexagesimal radius :math:`R = 60^p`. In Indian and Islamic astronomy, halving the chord produced the half-chord (*ardha-jya* / *jya* → Arabic *jayb* → Latin *sinus*), directly bridging Ptolemy's table to modern trigonometry.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0058``–``0073`` (pp. 48–63) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ptolemy/tree/main/resources/heiberg_1898_syntaxis_vol1_pt1/folios>`_ · `Edit this unit <https://github.com/geometor/ptolemy/tree/main/docsrc/almagest_geometry/ch_11>`_.

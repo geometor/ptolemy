@@ -1,0 +1,6 @@
+Folio 0210 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``cciv`` (``blank``, scan leaf ``n209``).
+- **Assessment**: Blank verso closing Heiberg's Latin Prolegomena (p. [cciv]).

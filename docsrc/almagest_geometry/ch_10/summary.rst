@@ -1,8 +1,14 @@
+:layout: book
 :order: 10
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.10 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 10 · Summary
+:excerpt: Complete geometric derivation of chord trigonometry: golden decagon and pentagon construction, Ptolemy's cyclic quadrilateral theorem, difference and half-arc lemmas, and the chord-inequality bound for 1 degree.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0041
+:folios: heiberg_1898_syntaxis_vol1_pt1:0041, heiberg_1898_syntaxis_vol1_pt1:0042, heiberg_1898_syntaxis_vol1_pt1:0043, heiberg_1898_syntaxis_vol1_pt1:0044, heiberg_1898_syntaxis_vol1_pt1:0045, heiberg_1898_syntaxis_vol1_pt1:0046, heiberg_1898_syntaxis_vol1_pt1:0047, heiberg_1898_syntaxis_vol1_pt1:0048, heiberg_1898_syntaxis_vol1_pt1:0049, heiberg_1898_syntaxis_vol1_pt1:0050, heiberg_1898_syntaxis_vol1_pt1:0051, heiberg_1898_syntaxis_vol1_pt1:0052, heiberg_1898_syntaxis_vol1_pt1:0053, heiberg_1898_syntaxis_vol1_pt1:0054, heiberg_1898_syntaxis_vol1_pt1:0055, heiberg_1898_syntaxis_vol1_pt1:0056, heiberg_1898_syntaxis_vol1_pt1:0057
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-10-summary:
 

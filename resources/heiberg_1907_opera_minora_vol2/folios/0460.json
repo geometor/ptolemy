@@ -1,0 +1,28 @@
+{
+  "folio": "0460",
+  "page": "250",
+  "leaf": 459,
+  "kind": "body",
+  "unit": "prop_14",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0460.g1.png",
+      "svg_file": "0460.g1.svg",
+      "svg": "0460.g1.svg",
+      "bbox": [
+        756,
+        765,
+        648,
+        644
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §14 Southern Parallel Circles (Folio 0460)",
+      "alt": "Planisphaerium §14 Southern Parallel Circles (Folio 0460)"
+    }
+  ]
+}

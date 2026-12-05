@@ -1,8 +1,14 @@
+:layout: book
 :order: 1
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.1 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 1 · Summary
+:excerpt: Epistemological preface to Syrus dividing theoretical philosophy into theology, physics, and mathematics, establishing astronomy as the surest contemplative science.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0014
+:folios: heiberg_1898_syntaxis_vol1_pt1:0014, heiberg_1898_syntaxis_vol1_pt1:0015, heiberg_1898_syntaxis_vol1_pt1:0016, heiberg_1898_syntaxis_vol1_pt1:0017, heiberg_1898_syntaxis_vol1_pt1:0018
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-01-summary:
 

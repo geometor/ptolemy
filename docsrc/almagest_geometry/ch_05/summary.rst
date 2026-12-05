@@ -1,8 +1,14 @@
+:layout: book
 :order: 5
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.5 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 5 · Summary
+:excerpt: Proofs from equinoctial horizon bisection, gnomon shadows, and diametrically opposite lunar eclipses that the earth occupies the center of the heavens.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0026
+:folios: heiberg_1898_syntaxis_vol1_pt1:0026, heiberg_1898_syntaxis_vol1_pt1:0027, heiberg_1898_syntaxis_vol1_pt1:0028, heiberg_1898_syntaxis_vol1_pt1:0029, heiberg_1898_syntaxis_vol1_pt1:0030
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-05-summary:
 

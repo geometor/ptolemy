@@ -1,8 +1,15 @@
+:layout: book
 :order: 2
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 2
+:breadcrumb_title: § 2
 :title: §2 · Designatio Orizontis
+:excerpt: Proof that any great circle passing through the poles of the sphere projects to a straight line or circle whose intersections bisect the equatorial circle.
 :folio: heiberg_1907_opera_minora_vol2:0440
+:folios: heiberg_1907_opera_minora_vol2:0440, heiberg_1907_opera_minora_vol2:0441
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-02-la:
 
@@ -18,14 +25,8 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0440
-      :page: p. 230
-
-   .. picture:: 0440.g1.png
-      :alt: Folio 0440 diagram (archival scan)
-
    .. picture:: 0440.g1.svg
-      :alt: Folio 0440 diagram (interactive vector)
+      :alt: Planisphaerium §2 Projection of Horizon (Folio 0440)
 
    Designabitur deinde omnis orizon, quemadmodum circulum declivem designavimus, non quia equinoctialem per equalia secat, quin etiam zodiacum potentia per medium secet; id autem dico, quoniam designari habet per partes potentia respicientes eas, que per diametrum opponuntur in spera corporea.
 
@@ -34,9 +35,6 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
    Dico itaque, puncta :g:`z` et :g:`h` respicientia ea, que per diametrum opponuntur in spera; id autem dico, ut circuli equidistantes recto ad hec puncta designati resecent arcus equales ex utraque parte circuli equinoctialis, quo modo exposuimus, ac si esset in ipsa spera.
 
    Quod ut ratum fiat, consurget a puncto :g:`e <E>` linea recta perpendicularis super :g:`ag <MK>` usque ad circumferentiam in punctum :g:`t <T>`; perducentur deinde linee recte :g:`tkz` et :g:`ta` sicque :g:`thl` et :g:`tg`. Quoniam igitur in semicirculo est angulus :g:`atg`, rectum esse constans est.
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0441
-      :page: p. 231
 
    At vero, quoniam, quanta est :g:`ze` in :g:`eh`, tanta :g:`ed <BD_ast>` in se ipsam ducta, erit etiam tanta :g:`et <ET>` in se ipsam; unde necesse est, ut, que fuerit proportio :g:`ze` ad :g:`et <ET>`, ea sit :g:`et <ET>` ad :g:`eh`; rectus est ergo et angulus :g:`zth`. Constitit autem rectus et :g:`atg`; sublato igitur communi medio anguli :g:`atk` et :g:`gtl` necessario equales relinquuntur; unde et arcus :g:`ak` et :g:`lg` equos esse consequens est.
 

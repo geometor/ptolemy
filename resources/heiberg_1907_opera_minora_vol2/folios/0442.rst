@@ -1,0 +1,22 @@
+:folio: 0442
+:page: 232
+:book: planisphaerium
+:unit: prop_03
+:section: §3 / §4
+:title: Heiberg 1907, p. 232 (§3 / §4)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0442.g1.svg
+   :alt: Planisphaerium §3 Horizon Bisecting Ecliptic (Folio 0442)
+
+Applicet igitur :g:`he` linea recta eatque in directum, quousque orizontem feriat atque interim in puncto :g:`t <T>`. Dico itaque punctum :g:`t <T>` commune quoque circulo zodiaci.
+
+Quoniam enim in circulo :g:`hatg` linee due se invicem secant :g:`ag <MK>` et :g:`ht`, erit, quanta :g:`ae` in :g:`eg`, tanta :g:`he` in :g:`et`; igitur et quanta :g:`be` in :g:`ed <BD_ast>`; unde et :g:`bd <BD_ast>` atque :g:`ht` in eodem esse circulo necesse est.
+
+Quapropter et super zodiacum :g:`t <T>` signatum esse consequens est. Fuit autem :g:`t <T>` signatum super orizontem, qui est circulus :g:`hatg`; quorum communem sectionem continuat linea :g:`th`, quam per centrum equinoctialis transire constans est. Unde manifestum est, et **zodiacum nichilominus ab orizonte secari ad puncta per diametrum opposita**.
+
+.. unit-break:: planisphaerium/prop_04
+
+His ita constitutis nunc intuenda est proportio semidiametrorum equidistantium circulorum, qui designati sunt

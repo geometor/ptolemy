@@ -1,0 +1,6 @@
+Folio 0093 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``83`` (``body``, IA leaf ``n92``).
+- **Assessment**: Almagest Book I Greek witness (Heiberg 1898, p. 83, unit ``ch_16``).

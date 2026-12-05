@@ -1,0 +1,6 @@
+Folio 0438 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``228`` (``body``, scan leaf ``n437``).
+- **Assessment**: *Planisphaerium* Latin witness (Hermann of Carinthia 1143, ed. Heiberg 1907, p. 228, unit ``prop_01``).

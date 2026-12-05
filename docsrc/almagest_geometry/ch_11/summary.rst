@@ -1,8 +1,14 @@
+:layout: book
 :order: 11
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.11 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 11 · Summary
+:excerpt: Complete 360-row sexagesimal Table of Chords subtending arcs from 0.5 to 180 degrees in half-degree steps with thirtieths for linear interpolation.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0058
+:folios: heiberg_1898_syntaxis_vol1_pt1:0058, heiberg_1898_syntaxis_vol1_pt1:0059, heiberg_1898_syntaxis_vol1_pt1:0060, heiberg_1898_syntaxis_vol1_pt1:0061, heiberg_1898_syntaxis_vol1_pt1:0062, heiberg_1898_syntaxis_vol1_pt1:0063, heiberg_1898_syntaxis_vol1_pt1:0064, heiberg_1898_syntaxis_vol1_pt1:0065, heiberg_1898_syntaxis_vol1_pt1:0066, heiberg_1898_syntaxis_vol1_pt1:0067, heiberg_1898_syntaxis_vol1_pt1:0068, heiberg_1898_syntaxis_vol1_pt1:0069, heiberg_1898_syntaxis_vol1_pt1:0070, heiberg_1898_syntaxis_vol1_pt1:0071, heiberg_1898_syntaxis_vol1_pt1:0072, heiberg_1898_syntaxis_vol1_pt1:0073
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-11-summary:
 

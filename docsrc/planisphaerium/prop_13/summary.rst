@@ -1,8 +1,14 @@
+:layout: book
 :order: 13
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 13 (Summary)
+:breadcrumb_title: Summary
 :title: Section 13 · Summary
+:excerpt: Computation of the oblique rising times of Aquarius and the remaining zodiacal signs in the inclined sphere at Rhodes.
 :folio: heiberg_1907_opera_minora_vol2:0457
+:folios: heiberg_1907_opera_minora_vol2:0457, heiberg_1907_opera_minora_vol2:0458, heiberg_1907_opera_minora_vol2:0459
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-13-summary:
 

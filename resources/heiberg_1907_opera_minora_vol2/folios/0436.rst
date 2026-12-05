@@ -1,0 +1,11 @@
+:folio: 0436
+:page: 226
+:book: planisphaerium
+:unit: frontmatter
+:section: frontmatter
+:title: Testimonium Verso — Suidas on Ptolemy's Planisphaerium
+:language: el
+:kind: frontmatter
+:status: transcribed
+
+Suidas s. u. Πτολεμαῖος ὁ Κλαύδιος χρηματίσας: οὗτος ἔγραψε .... ἅπλωσιν ἐπιφανείας σφαίρας.

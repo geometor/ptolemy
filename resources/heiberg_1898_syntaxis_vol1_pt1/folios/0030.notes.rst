@@ -1,0 +1,6 @@
+Folio 0030 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``20`` (``body``, IA leaf ``n29``).
+- **Assessment**: Almagest Book I Greek witness (Heiberg 1898, p. 20, unit ``ch_05, ch_06``). Shared boundary folio spanning ``ch_05 -> ch_06`` via ``.. unit-break::``.

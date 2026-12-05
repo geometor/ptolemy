@@ -1,0 +1,28 @@
+{
+  "folio": "0442",
+  "page": "232",
+  "leaf": 441,
+  "kind": "body",
+  "unit": "prop_03",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0442.g1.png",
+      "svg_file": "0442.g1.svg",
+      "svg": "0442.g1.svg",
+      "bbox": [
+        417,
+        825,
+        838,
+        682
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §3 Horizon Bisecting Ecliptic (Folio 0442)",
+      "alt": "Planisphaerium §3 Horizon Bisecting Ecliptic (Folio 0442)"
+    }
+  ]
+}

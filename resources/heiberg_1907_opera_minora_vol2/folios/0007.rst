@@ -1,0 +1,26 @@
+:folio: 0007
+:page: i
+:book: planisphaerium
+:unit: frontmatter
+:section: frontmatter
+:title: Title Page — Opera Astronomica Minora, Vol. II (Heiberg, 1907)
+:language: la
+:kind: frontmatter
+:status: transcribed
+
+CLAUDII PTOLEMAEI
+OPERA QUAE EXSTANT OMNIA
+VOLUMEN II
+
+OPERA ASTRONOMICA
+MINORA
+
+EDIDIT
+J. L. HEIBERG
+PROFESSOR HAUNIENSIS
+
+ACCEDIT TABULA PHOTOTYPICA
+
+MDCCCCVII
+LIPSIAE
+IN AEDIBUS B. G. TEUBNERI

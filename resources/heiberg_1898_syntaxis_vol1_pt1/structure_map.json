@@ -1,0 +1,5079 @@
+{
+  "schema_version": "1.0.0",
+  "edition": "heiberg_1898_syntaxis_vol1_pt1",
+  "book_docsrc": "almagest_geometry",
+  "title": "The Almagest (Book I)",
+  "author": "Claudius Ptolemy (ed. J. L. Heiberg)",
+  "year": 1898,
+  "publisher": "Leipzig: B. G. Teubner",
+  "source_ia": "pt1claudiiptolemaei01ptoluoft",
+  "total_scans": 562,
+  "folios": {
+    "0001": {
+      "page": "cover",
+      "leaf": 0,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Front cloth binding cover of University of Toronto Library copy (Heiberg 1898, Vol. I.1)."
+    },
+    "0002": {
+      "page": "pastedown",
+      "leaf": 1,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Front floral marbled pastedown endpaper."
+    },
+    "0003": {
+      "page": "flyleaf",
+      "leaf": 2,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Front floral marbled free endpaper."
+    },
+    "0004": {
+      "page": "blank",
+      "leaf": 3,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Front blank flyleaf preceding the Teubner title page."
+    },
+    "0005": {
+      "page": "i",
+      "leaf": 4,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Teubner 1898 title page for *Syntaxis Mathematica*, Vol. I, Pars I (Books I–VI), bearing the University of Toronto Library embossed stamp and accession mark ``60437 / 16/9/03``."
+    },
+    "0006": {
+      "page": "ii",
+      "leaf": 5,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Verso of the 1898 Teubner title page carrying the printer's colophon ``LIPSIAE: TYPIS B. G. TEUBNERI`` and University of Toronto Library penciled call number ``PA 4404 A2 1898 v.1 pars 1``."
+    },
+    "0007": {
+      "page": "iii",
+      "leaf": 6,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's 1898 Latin *Praefatio* to Vols. I–VI (p. III, dated Copenhagen, May 1898), editorial apparatus outside Ptolemy's Book I Greek treatise."
+    },
+    "0008": {
+      "page": "iv",
+      "leaf": 7,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's 1898 Latin *Praefatio* to Vols. I–VI (p. IV, dated Copenhagen, May 1898), editorial apparatus outside Ptolemy's Book I Greek treatise."
+    },
+    "0009": {
+      "page": "v",
+      "leaf": 8,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's 1898 Latin *Praefatio* to Vols. I–VI (p. V, dated Copenhagen, May 1898), editorial apparatus outside Ptolemy's Book I Greek treatise."
+    },
+    "0010": {
+      "page": "vi",
+      "leaf": 9,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "Heiberg's 1898 Latin *Praefatio* to Vols. I–VI (p. VI, dated Copenhagen, May 1898), editorial apparatus outside Ptolemy's Book I Greek treatise."
+    },
+    "0011": {
+      "page": "1",
+      "leaf": 10,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Greek half-title leaf (printed p. 1, signature ``Ptolemaeus, ed. Heiberg.   1``) opening the Greek text of the *Syntaxis Mathematica*."
+    },
+    "0012": {
+      "page": "2",
+      "leaf": 11,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank verso of the Greek half-title leaf (p. [2])."
+    },
+    "0013": {
+      "page": "3",
+      "leaf": 12,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Printed Greek Table of Contents for Book I (Heiberg p. 3, signature ``1*``), listing Chapters ``αʹ`` through ``ιαʹ`` (Chapters ``ιβʹ``–``ιϛʹ`` conclude at the top of p. 4, folio ``0014``) with Heiberg's critical apparatus at foot."
+    },
+    "0014": {
+      "page": "4",
+      "leaf": 13,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_01",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 4, unit ``ch_01``)."
+    },
+    "0015": {
+      "page": "5",
+      "leaf": 14,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_01",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 5, unit ``ch_01``)."
+    },
+    "0016": {
+      "page": "6",
+      "leaf": 15,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_01",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 6, unit ``ch_01``)."
+    },
+    "0017": {
+      "page": "7",
+      "leaf": 16,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_01",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 7, unit ``ch_01``)."
+    },
+    "0018": {
+      "page": "8",
+      "leaf": 17,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_01",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 8, unit ``ch_01, ch_02``). Shared boundary folio spanning ``ch_01 -> ch_02`` via ``.. unit-break::``."
+    },
+    "0019": {
+      "page": "9",
+      "leaf": 18,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_02",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 9, unit ``ch_02``)."
+    },
+    "0020": {
+      "page": "10",
+      "leaf": 19,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_02",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 10, unit ``ch_02, ch_03``). Shared boundary folio spanning ``ch_02 -> ch_03`` via ``.. unit-break::``."
+    },
+    "0021": {
+      "page": "11",
+      "leaf": 20,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_03",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 11, unit ``ch_03``)."
+    },
+    "0022": {
+      "page": "12",
+      "leaf": 21,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_03",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 12, unit ``ch_03``)."
+    },
+    "0023": {
+      "page": "13",
+      "leaf": 22,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_03",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 13, unit ``ch_03``)."
+    },
+    "0024": {
+      "page": "14",
+      "leaf": 23,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_03",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 14, unit ``ch_03, ch_04``). Shared boundary folio spanning ``ch_03 -> ch_04`` via ``.. unit-break::``."
+    },
+    "0025": {
+      "page": "15",
+      "leaf": 24,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_04",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 15, unit ``ch_04``)."
+    },
+    "0026": {
+      "page": "16",
+      "leaf": 25,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_04",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 16, unit ``ch_04, ch_05``). Shared boundary folio spanning ``ch_04 -> ch_05`` via ``.. unit-break::``."
+    },
+    "0027": {
+      "page": "17",
+      "leaf": 26,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_05",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 17, unit ``ch_05``)."
+    },
+    "0028": {
+      "page": "18",
+      "leaf": 27,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_05",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 18, unit ``ch_05``)."
+    },
+    "0029": {
+      "page": "19",
+      "leaf": 28,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_05",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 19, unit ``ch_05``)."
+    },
+    "0030": {
+      "page": "20",
+      "leaf": 29,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_05",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 20, unit ``ch_05, ch_06``). Shared boundary folio spanning ``ch_05 -> ch_06`` via ``.. unit-break::``."
+    },
+    "0031": {
+      "page": "21",
+      "leaf": 30,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_06",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 21, unit ``ch_06, ch_07``). Shared boundary folio spanning ``ch_06 -> ch_07`` via ``.. unit-break::``."
+    },
+    "0032": {
+      "page": "22",
+      "leaf": 31,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_07",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 22, unit ``ch_07``)."
+    },
+    "0033": {
+      "page": "23",
+      "leaf": 32,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_07",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 23, unit ``ch_07``)."
+    },
+    "0034": {
+      "page": "24",
+      "leaf": 33,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_07",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 24, unit ``ch_07``)."
+    },
+    "0035": {
+      "page": "25",
+      "leaf": 34,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_07",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 25, unit ``ch_07``)."
+    },
+    "0036": {
+      "page": "26",
+      "leaf": 35,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_07",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 26, unit ``ch_07, ch_08``). Shared boundary folio spanning ``ch_07 -> ch_08`` via ``.. unit-break::``."
+    },
+    "0037": {
+      "page": "27",
+      "leaf": 36,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_08",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 27, unit ``ch_08``)."
+    },
+    "0038": {
+      "page": "28",
+      "leaf": 37,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_08",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 28, unit ``ch_08``)."
+    },
+    "0039": {
+      "page": "29",
+      "leaf": 38,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_08",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 29, unit ``ch_08``)."
+    },
+    "0040": {
+      "page": "30",
+      "leaf": 39,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_08",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 30, unit ``ch_08, ch_09``). Shared boundary folio spanning ``ch_08 -> ch_09`` via ``.. unit-break::``."
+    },
+    "0041": {
+      "page": "31",
+      "leaf": 40,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_09",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 31, unit ``ch_09, ch_10``). Shared boundary folio spanning ``ch_09 -> ch_10`` via ``.. unit-break::``."
+    },
+    "0042": {
+      "page": "32",
+      "leaf": 41,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 32, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0042.g1.svg)."
+    },
+    "0043": {
+      "page": "33",
+      "leaf": 42,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 33, unit ``ch_10``)."
+    },
+    "0044": {
+      "page": "34",
+      "leaf": 43,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 34, unit ``ch_10``)."
+    },
+    "0045": {
+      "page": "35",
+      "leaf": 44,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 35, unit ``ch_10``)."
+    },
+    "0046": {
+      "page": "36",
+      "leaf": 45,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 36, unit ``ch_10``)."
+    },
+    "0047": {
+      "page": "37",
+      "leaf": 46,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 37, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0047.g1.svg)."
+    },
+    "0048": {
+      "page": "38",
+      "leaf": 47,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 38, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0048.g1.svg)."
+    },
+    "0049": {
+      "page": "39",
+      "leaf": 48,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 39, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0049.g1.svg)."
+    },
+    "0050": {
+      "page": "40",
+      "leaf": 49,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 40, unit ``ch_10``)."
+    },
+    "0051": {
+      "page": "41",
+      "leaf": 50,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 41, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0051.g1.svg)."
+    },
+    "0052": {
+      "page": "42",
+      "leaf": 51,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 42, unit ``ch_10``)."
+    },
+    "0053": {
+      "page": "43",
+      "leaf": 52,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 43, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0053.g1.svg)."
+    },
+    "0054": {
+      "page": "44",
+      "leaf": 53,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 44, unit ``ch_10``)."
+    },
+    "0055": {
+      "page": "45",
+      "leaf": 54,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 45, unit ``ch_10``). Contains 1 calibrated geometric diagram(s) (0055.g1.svg)."
+    },
+    "0056": {
+      "page": "46",
+      "leaf": 55,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 46, unit ``ch_10``)."
+    },
+    "0057": {
+      "page": "47",
+      "leaf": 56,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_10",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 47, unit ``ch_10``)."
+    },
+    "0058": {
+      "page": "48",
+      "leaf": 57,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 48, unit ``ch_11``)."
+    },
+    "0059": {
+      "page": "49",
+      "leaf": 58,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 49, unit ``ch_11``)."
+    },
+    "0060": {
+      "page": "50",
+      "leaf": 59,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 50, unit ``ch_11``)."
+    },
+    "0061": {
+      "page": "51",
+      "leaf": 60,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 51, unit ``ch_11``)."
+    },
+    "0062": {
+      "page": "52",
+      "leaf": 61,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 52, unit ``ch_11``)."
+    },
+    "0063": {
+      "page": "53",
+      "leaf": 62,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 53, unit ``ch_11``)."
+    },
+    "0064": {
+      "page": "54",
+      "leaf": 63,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 54, unit ``ch_11``)."
+    },
+    "0065": {
+      "page": "55",
+      "leaf": 64,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 55, unit ``ch_11``)."
+    },
+    "0066": {
+      "page": "56",
+      "leaf": 65,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 56, unit ``ch_11``)."
+    },
+    "0067": {
+      "page": "57",
+      "leaf": 66,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 57, unit ``ch_11``)."
+    },
+    "0068": {
+      "page": "58",
+      "leaf": 67,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 58, unit ``ch_11``)."
+    },
+    "0069": {
+      "page": "59",
+      "leaf": 68,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 59, unit ``ch_11``)."
+    },
+    "0070": {
+      "page": "60",
+      "leaf": 69,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 60, unit ``ch_11``)."
+    },
+    "0071": {
+      "page": "61",
+      "leaf": 70,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 61, unit ``ch_11``)."
+    },
+    "0072": {
+      "page": "62",
+      "leaf": 71,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 62, unit ``ch_11``)."
+    },
+    "0073": {
+      "page": "63",
+      "leaf": 72,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_11",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 63, unit ``ch_11``)."
+    },
+    "0074": {
+      "page": "64",
+      "leaf": 73,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_12",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 64, unit ``ch_12``)."
+    },
+    "0075": {
+      "page": "65",
+      "leaf": 74,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_12",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 65, unit ``ch_12``)."
+    },
+    "0076": {
+      "page": "66",
+      "leaf": 75,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_12",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 66, unit ``ch_12``)."
+    },
+    "0077": {
+      "page": "67",
+      "leaf": 76,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_12",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 67, unit ``ch_12``)."
+    },
+    "0078": {
+      "page": "68",
+      "leaf": 77,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_12",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 68, unit ``ch_12, ch_13``). Shared boundary folio spanning ``ch_12 -> ch_13`` via ``.. unit-break::``."
+    },
+    "0079": {
+      "page": "69",
+      "leaf": 78,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_13",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 69, unit ``ch_13``). Contains 1 calibrated geometric diagram(s) (0079.g1.svg)."
+    },
+    "0080": {
+      "page": "70",
+      "leaf": 79,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_13",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 70, unit ``ch_13``). Contains 2 calibrated geometric diagram(s) (0080.g1.svg, 0080.g2.svg)."
+    },
+    "0081": {
+      "page": "71",
+      "leaf": 80,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_13",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 71, unit ``ch_13``). Contains 1 calibrated geometric diagram(s) (0081.g1.svg)."
+    },
+    "0082": {
+      "page": "72",
+      "leaf": 81,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_13",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 72, unit ``ch_13``). Contains 1 calibrated geometric diagram(s) (0082.g1.svg)."
+    },
+    "0083": {
+      "page": "73",
+      "leaf": 82,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_13",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 73, unit ``ch_13``). Contains 1 calibrated geometric diagram(s) (0083.g1.svg)."
+    },
+    "0084": {
+      "page": "74",
+      "leaf": 83,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_13",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 74, unit ``ch_13``)."
+    },
+    "0085": {
+      "page": "75",
+      "leaf": 84,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_13",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 75, unit ``ch_13``). Contains 1 calibrated geometric diagram(s) (0085.g1.svg)."
+    },
+    "0086": {
+      "page": "76",
+      "leaf": 85,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_13",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 76, unit ``ch_13, ch_14``). Shared boundary folio spanning ``ch_13 -> ch_14`` via ``.. unit-break::``. Contains 1 calibrated geometric diagram(s) (0086.g1.svg)."
+    },
+    "0087": {
+      "page": "77",
+      "leaf": 86,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_14",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 77, unit ``ch_14``)."
+    },
+    "0088": {
+      "page": "78",
+      "leaf": 87,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_14",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 78, unit ``ch_14``)."
+    },
+    "0089": {
+      "page": "79",
+      "leaf": 88,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_14",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 79, unit ``ch_14``)."
+    },
+    "0090": {
+      "page": "80",
+      "leaf": 89,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_15",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 80, unit ``ch_15``)."
+    },
+    "0091": {
+      "page": "81",
+      "leaf": 90,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_15",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 81, unit ``ch_15``)."
+    },
+    "0092": {
+      "page": "82",
+      "leaf": 91,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_16",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 82, unit ``ch_16``). Contains 1 calibrated geometric diagram(s) (0092.g1.svg)."
+    },
+    "0093": {
+      "page": "83",
+      "leaf": 92,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_16",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 83, unit ``ch_16``)."
+    },
+    "0094": {
+      "page": "84",
+      "leaf": 93,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_16",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 84, unit ``ch_16``)."
+    },
+    "0095": {
+      "page": "85",
+      "leaf": 94,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "ch_16",
+      "note": "Almagest Book I Greek witness (Heiberg 1898, p. 85, unit ``ch_16``)."
+    },
+    "0096": {
+      "page": "86",
+      "leaf": 95,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 86), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0097": {
+      "page": "87",
+      "leaf": 96,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 87), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0098": {
+      "page": "88",
+      "leaf": 97,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 88), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0099": {
+      "page": "89",
+      "leaf": 98,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 89), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0100": {
+      "page": "90",
+      "leaf": 99,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 90), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0101": {
+      "page": "91",
+      "leaf": 100,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 91), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0102": {
+      "page": "92",
+      "leaf": 101,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 92), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0103": {
+      "page": "93",
+      "leaf": 102,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 93), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0104": {
+      "page": "94",
+      "leaf": 103,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 94), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0105": {
+      "page": "95",
+      "leaf": 104,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 95), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0106": {
+      "page": "96",
+      "leaf": 105,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 96), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0107": {
+      "page": "97",
+      "leaf": 106,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 97), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0108": {
+      "page": "98",
+      "leaf": 107,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 98), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0109": {
+      "page": "99",
+      "leaf": 108,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 99), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0110": {
+      "page": "100",
+      "leaf": 109,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 100), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0111": {
+      "page": "101",
+      "leaf": 110,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 101), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0112": {
+      "page": "102",
+      "leaf": 111,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 102), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0113": {
+      "page": "103",
+      "leaf": 112,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 103), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0114": {
+      "page": "104",
+      "leaf": 113,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 104), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0115": {
+      "page": "105",
+      "leaf": 114,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 105), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0116": {
+      "page": "106",
+      "leaf": 115,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 106), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0117": {
+      "page": "107",
+      "leaf": 116,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 107), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0118": {
+      "page": "108",
+      "leaf": 117,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 108), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0119": {
+      "page": "109",
+      "leaf": 118,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 109), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0120": {
+      "page": "110",
+      "leaf": 119,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 110), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0121": {
+      "page": "111",
+      "leaf": 120,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 111), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0122": {
+      "page": "112",
+      "leaf": 121,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 112), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0123": {
+      "page": "113",
+      "leaf": 122,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 113), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0124": {
+      "page": "114",
+      "leaf": 123,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 114), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0125": {
+      "page": "115",
+      "leaf": 124,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 115), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0126": {
+      "page": "116",
+      "leaf": 125,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 116), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0127": {
+      "page": "117",
+      "leaf": 126,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 117), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0128": {
+      "page": "118",
+      "leaf": 127,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 118), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0129": {
+      "page": "119",
+      "leaf": 128,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 119), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0130": {
+      "page": "120",
+      "leaf": 129,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 120), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0131": {
+      "page": "121",
+      "leaf": 130,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 121), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0132": {
+      "page": "122",
+      "leaf": 131,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 122), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0133": {
+      "page": "123",
+      "leaf": 132,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 123), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0134": {
+      "page": "124",
+      "leaf": 133,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 124), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0135": {
+      "page": "125",
+      "leaf": 134,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 125), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0136": {
+      "page": "126",
+      "leaf": 135,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 126), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0137": {
+      "page": "127",
+      "leaf": 136,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 127), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0138": {
+      "page": "128",
+      "leaf": 137,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 128), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0139": {
+      "page": "129",
+      "leaf": 138,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 129), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0140": {
+      "page": "130",
+      "leaf": 139,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 130), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0141": {
+      "page": "131",
+      "leaf": 140,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 131), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0142": {
+      "page": "132",
+      "leaf": 141,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 132), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0143": {
+      "page": "133",
+      "leaf": 142,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 133), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0144": {
+      "page": "134",
+      "leaf": 143,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 134), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0145": {
+      "page": "135",
+      "leaf": 144,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 135), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0146": {
+      "page": "136",
+      "leaf": 145,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 136), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0147": {
+      "page": "137",
+      "leaf": 146,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 137), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0148": {
+      "page": "138",
+      "leaf": 147,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 138), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0149": {
+      "page": "139",
+      "leaf": 148,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 139), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0150": {
+      "page": "140",
+      "leaf": 149,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 140), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0151": {
+      "page": "141",
+      "leaf": 150,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 141), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0152": {
+      "page": "142",
+      "leaf": 151,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 142), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0153": {
+      "page": "143",
+      "leaf": 152,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 143), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0154": {
+      "page": "144",
+      "leaf": 153,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 144), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0155": {
+      "page": "145",
+      "leaf": 154,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 145), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0156": {
+      "page": "146",
+      "leaf": 155,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 146), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0157": {
+      "page": "147",
+      "leaf": 156,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 147), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0158": {
+      "page": "148",
+      "leaf": 157,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 148), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0159": {
+      "page": "149",
+      "leaf": 158,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 149), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0160": {
+      "page": "150",
+      "leaf": 159,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 150), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0161": {
+      "page": "151",
+      "leaf": 160,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 151), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0162": {
+      "page": "152",
+      "leaf": 161,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 152), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0163": {
+      "page": "153",
+      "leaf": 162,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 153), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0164": {
+      "page": "154",
+      "leaf": 163,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 154), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0165": {
+      "page": "155",
+      "leaf": 164,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 155), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0166": {
+      "page": "156",
+      "leaf": 165,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 156), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0167": {
+      "page": "157",
+      "leaf": 166,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 157), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0168": {
+      "page": "158",
+      "leaf": 167,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 158), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0169": {
+      "page": "159",
+      "leaf": 168,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 159), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0170": {
+      "page": "160",
+      "leaf": 169,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 160), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0171": {
+      "page": "161",
+      "leaf": 170,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 161), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0172": {
+      "page": "162",
+      "leaf": 171,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 162), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0173": {
+      "page": "163",
+      "leaf": 172,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 163), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0174": {
+      "page": "164",
+      "leaf": 173,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 164), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0175": {
+      "page": "165",
+      "leaf": 174,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 165), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0176": {
+      "page": "166",
+      "leaf": 175,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 166), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0177": {
+      "page": "167",
+      "leaf": 176,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 167), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0178": {
+      "page": "168",
+      "leaf": 177,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 168), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0179": {
+      "page": "169",
+      "leaf": 178,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 169), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0180": {
+      "page": "170",
+      "leaf": 179,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 170), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0181": {
+      "page": "171",
+      "leaf": 180,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 171), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0182": {
+      "page": "172",
+      "leaf": 181,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 172), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0183": {
+      "page": "173",
+      "leaf": 182,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 173), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0184": {
+      "page": "174",
+      "leaf": 183,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 174), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0185": {
+      "page": "175",
+      "leaf": 184,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 175), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0186": {
+      "page": "176",
+      "leaf": 185,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 176), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0187": {
+      "page": "177",
+      "leaf": 186,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 177), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0188": {
+      "page": "178",
+      "leaf": 187,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 178), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0189": {
+      "page": "179",
+      "leaf": 188,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 179), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0190": {
+      "page": "180",
+      "leaf": 189,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 180), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0191": {
+      "page": "181",
+      "leaf": 190,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 181), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0192": {
+      "page": "182",
+      "leaf": 191,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 182), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0193": {
+      "page": "183",
+      "leaf": 192,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 183), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0194": {
+      "page": "184",
+      "leaf": 193,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 184), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0195": {
+      "page": "185",
+      "leaf": 194,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 185), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0196": {
+      "page": "186",
+      "leaf": 195,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 186), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0197": {
+      "page": "187",
+      "leaf": 196,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 187), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0198": {
+      "page": "188",
+      "leaf": 197,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 188), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0199": {
+      "page": "189",
+      "leaf": 198,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 189), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0200": {
+      "page": "190",
+      "leaf": 199,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 190), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0201": {
+      "page": "191",
+      "leaf": 200,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 191), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0202": {
+      "page": "192",
+      "leaf": 201,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 192), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0203": {
+      "page": "193",
+      "leaf": 202,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 193), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0204": {
+      "page": "194",
+      "leaf": 203,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 194), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0205": {
+      "page": "195",
+      "leaf": 204,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 195), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0206": {
+      "page": "196",
+      "leaf": 205,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 196), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0207": {
+      "page": "197",
+      "leaf": 206,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 197), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0208": {
+      "page": "198",
+      "leaf": 207,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 198), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0209": {
+      "page": "199",
+      "leaf": 208,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 199), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0210": {
+      "page": "200",
+      "leaf": 209,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 200), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0211": {
+      "page": "201",
+      "leaf": 210,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 201), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0212": {
+      "page": "202",
+      "leaf": 211,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 202), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0213": {
+      "page": "203",
+      "leaf": 212,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 203), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0214": {
+      "page": "204",
+      "leaf": 213,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 204), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0215": {
+      "page": "205",
+      "leaf": 214,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 205), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0216": {
+      "page": "206",
+      "leaf": 215,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 206), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0217": {
+      "page": "207",
+      "leaf": 216,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 207), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0218": {
+      "page": "208",
+      "leaf": 217,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 208), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0219": {
+      "page": "209",
+      "leaf": 218,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 209), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0220": {
+      "page": "210",
+      "leaf": 219,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 210), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0221": {
+      "page": "211",
+      "leaf": 220,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 211), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0222": {
+      "page": "212",
+      "leaf": 221,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 212), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0223": {
+      "page": "213",
+      "leaf": 222,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 213), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0224": {
+      "page": "214",
+      "leaf": 223,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 214), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0225": {
+      "page": "215",
+      "leaf": 224,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 215), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0226": {
+      "page": "216",
+      "leaf": 225,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 216), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0227": {
+      "page": "217",
+      "leaf": 226,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 217), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0228": {
+      "page": "218",
+      "leaf": 227,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 218), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0229": {
+      "page": "219",
+      "leaf": 228,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 219), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0230": {
+      "page": "220",
+      "leaf": 229,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 220), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0231": {
+      "page": "221",
+      "leaf": 230,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 221), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0232": {
+      "page": "222",
+      "leaf": 231,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 222), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0233": {
+      "page": "223",
+      "leaf": 232,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 223), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0234": {
+      "page": "224",
+      "leaf": 233,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 224), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0235": {
+      "page": "225",
+      "leaf": 234,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 225), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0236": {
+      "page": "226",
+      "leaf": 235,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 226), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0237": {
+      "page": "227",
+      "leaf": 236,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 227), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0238": {
+      "page": "228",
+      "leaf": 237,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 228), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0239": {
+      "page": "229",
+      "leaf": 238,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 229), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0240": {
+      "page": "230",
+      "leaf": 239,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 230), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0241": {
+      "page": "231",
+      "leaf": 240,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 231), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0242": {
+      "page": "232",
+      "leaf": 241,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 232), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0243": {
+      "page": "233",
+      "leaf": 242,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 233), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0244": {
+      "page": "234",
+      "leaf": 243,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 234), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0245": {
+      "page": "235",
+      "leaf": 244,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 235), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0246": {
+      "page": "236",
+      "leaf": 245,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 236), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0247": {
+      "page": "237",
+      "leaf": 246,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 237), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0248": {
+      "page": "238",
+      "leaf": 247,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 238), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0249": {
+      "page": "239",
+      "leaf": 248,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 239), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0250": {
+      "page": "240",
+      "leaf": 249,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 240), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0251": {
+      "page": "241",
+      "leaf": 250,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 241), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0252": {
+      "page": "242",
+      "leaf": 251,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 242), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0253": {
+      "page": "243",
+      "leaf": 252,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 243), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0254": {
+      "page": "244",
+      "leaf": 253,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 244), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0255": {
+      "page": "245",
+      "leaf": 254,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 245), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0256": {
+      "page": "246",
+      "leaf": 255,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 246), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0257": {
+      "page": "247",
+      "leaf": 256,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 247), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0258": {
+      "page": "248",
+      "leaf": 257,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 248), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0259": {
+      "page": "249",
+      "leaf": 258,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 249), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0260": {
+      "page": "250",
+      "leaf": 259,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 250), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0261": {
+      "page": "251",
+      "leaf": 260,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 251), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0262": {
+      "page": "252",
+      "leaf": 261,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 252), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0263": {
+      "page": "253",
+      "leaf": 262,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 253), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0264": {
+      "page": "254",
+      "leaf": 263,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 254), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0265": {
+      "page": "255",
+      "leaf": 264,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 255), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0266": {
+      "page": "256",
+      "leaf": 265,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 256), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0267": {
+      "page": "257",
+      "leaf": 266,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 257), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0268": {
+      "page": "258",
+      "leaf": 267,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 258), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0269": {
+      "page": "259",
+      "leaf": 268,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 259), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0270": {
+      "page": "260",
+      "leaf": 269,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 260), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0271": {
+      "page": "261",
+      "leaf": 270,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 261), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0272": {
+      "page": "262",
+      "leaf": 271,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 262), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0273": {
+      "page": "263",
+      "leaf": 272,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 263), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0274": {
+      "page": "264",
+      "leaf": 273,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 264), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0275": {
+      "page": "265",
+      "leaf": 274,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 265), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0276": {
+      "page": "266",
+      "leaf": 275,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 266), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0277": {
+      "page": "267",
+      "leaf": 276,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 267), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0278": {
+      "page": "268",
+      "leaf": 277,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 268), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0279": {
+      "page": "269",
+      "leaf": 278,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 269), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0280": {
+      "page": "270",
+      "leaf": 279,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 270), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0281": {
+      "page": "271",
+      "leaf": 280,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 271), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0282": {
+      "page": "272",
+      "leaf": 281,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 272), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0283": {
+      "page": "273",
+      "leaf": 282,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 273), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0284": {
+      "page": "274",
+      "leaf": 283,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 274), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0285": {
+      "page": "275",
+      "leaf": 284,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 275), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0286": {
+      "page": "276",
+      "leaf": 285,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 276), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0287": {
+      "page": "277",
+      "leaf": 286,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 277), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0288": {
+      "page": "278",
+      "leaf": 287,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 278), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0289": {
+      "page": "279",
+      "leaf": 288,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 279), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0290": {
+      "page": "280",
+      "leaf": 289,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 280), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0291": {
+      "page": "281",
+      "leaf": 290,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 281), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0292": {
+      "page": "282",
+      "leaf": 291,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 282), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0293": {
+      "page": "283",
+      "leaf": 292,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 283), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0294": {
+      "page": "284",
+      "leaf": 293,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 284), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0295": {
+      "page": "285",
+      "leaf": 294,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 285), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0296": {
+      "page": "286",
+      "leaf": 295,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 286), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0297": {
+      "page": "287",
+      "leaf": 296,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 287), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0298": {
+      "page": "288",
+      "leaf": 297,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 288), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0299": {
+      "page": "289",
+      "leaf": 298,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 289), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0300": {
+      "page": "290",
+      "leaf": 299,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 290), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0301": {
+      "page": "291",
+      "leaf": 300,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 291), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0302": {
+      "page": "292",
+      "leaf": 301,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 292), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0303": {
+      "page": "293",
+      "leaf": 302,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 293), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0304": {
+      "page": "294",
+      "leaf": 303,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 294), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0305": {
+      "page": "295",
+      "leaf": 304,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 295), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0306": {
+      "page": "296",
+      "leaf": 305,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 296), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0307": {
+      "page": "297",
+      "leaf": 306,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 297), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0308": {
+      "page": "298",
+      "leaf": 307,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 298), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0309": {
+      "page": "299",
+      "leaf": 308,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 299), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0310": {
+      "page": "300",
+      "leaf": 309,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 300), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0311": {
+      "page": "301",
+      "leaf": 310,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 301), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0312": {
+      "page": "302",
+      "leaf": 311,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 302), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0313": {
+      "page": "303",
+      "leaf": 312,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 303), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0314": {
+      "page": "304",
+      "leaf": 313,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 304), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0315": {
+      "page": "305",
+      "leaf": 314,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 305), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0316": {
+      "page": "306",
+      "leaf": 315,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 306), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0317": {
+      "page": "307",
+      "leaf": 316,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 307), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0318": {
+      "page": "308",
+      "leaf": 317,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 308), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0319": {
+      "page": "309",
+      "leaf": 318,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 309), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0320": {
+      "page": "310",
+      "leaf": 319,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 310), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0321": {
+      "page": "311",
+      "leaf": 320,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 311), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0322": {
+      "page": "312",
+      "leaf": 321,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 312), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0323": {
+      "page": "313",
+      "leaf": 322,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 313), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0324": {
+      "page": "314",
+      "leaf": 323,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 314), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0325": {
+      "page": "315",
+      "leaf": 324,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 315), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0326": {
+      "page": "316",
+      "leaf": 325,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 316), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0327": {
+      "page": "317",
+      "leaf": 326,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 317), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0328": {
+      "page": "318",
+      "leaf": 327,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 318), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0329": {
+      "page": "319",
+      "leaf": 328,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 319), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0330": {
+      "page": "320",
+      "leaf": 329,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 320), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0331": {
+      "page": "321",
+      "leaf": 330,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 321), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0332": {
+      "page": "322",
+      "leaf": 331,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 322), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0333": {
+      "page": "323",
+      "leaf": 332,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 323), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0334": {
+      "page": "324",
+      "leaf": 333,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 324), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0335": {
+      "page": "325",
+      "leaf": 334,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 325), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0336": {
+      "page": "326",
+      "leaf": 335,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 326), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0337": {
+      "page": "327",
+      "leaf": 336,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 327), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0338": {
+      "page": "328",
+      "leaf": 337,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 328), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0339": {
+      "page": "329",
+      "leaf": 338,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 329), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0340": {
+      "page": "330",
+      "leaf": 339,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 330), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0341": {
+      "page": "331",
+      "leaf": 340,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 331), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0342": {
+      "page": "332",
+      "leaf": 341,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 332), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0343": {
+      "page": "333",
+      "leaf": 342,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 333), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0344": {
+      "page": "334",
+      "leaf": 343,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 334), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0345": {
+      "page": "335",
+      "leaf": 344,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 335), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0346": {
+      "page": "336",
+      "leaf": 345,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 336), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0347": {
+      "page": "337",
+      "leaf": 346,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 337), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0348": {
+      "page": "338",
+      "leaf": 347,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 338), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0349": {
+      "page": "339",
+      "leaf": 348,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 339), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0350": {
+      "page": "340",
+      "leaf": 349,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 340), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0351": {
+      "page": "341",
+      "leaf": 350,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 341), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0352": {
+      "page": "342",
+      "leaf": 351,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 342), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0353": {
+      "page": "343",
+      "leaf": 352,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 343), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0354": {
+      "page": "344",
+      "leaf": 353,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 344), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0355": {
+      "page": "345",
+      "leaf": 354,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 345), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0356": {
+      "page": "346",
+      "leaf": 355,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 346), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0357": {
+      "page": "347",
+      "leaf": 356,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 347), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0358": {
+      "page": "348",
+      "leaf": 357,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 348), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0359": {
+      "page": "349",
+      "leaf": 358,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 349), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0360": {
+      "page": "350",
+      "leaf": 359,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 350), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0361": {
+      "page": "351",
+      "leaf": 360,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 351), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0362": {
+      "page": "352",
+      "leaf": 361,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 352), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0363": {
+      "page": "353",
+      "leaf": 362,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 353), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0364": {
+      "page": "354",
+      "leaf": 363,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 354), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0365": {
+      "page": "355",
+      "leaf": 364,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 355), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0366": {
+      "page": "356",
+      "leaf": 365,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 356), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0367": {
+      "page": "357",
+      "leaf": 366,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 357), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0368": {
+      "page": "358",
+      "leaf": 367,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 358), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0369": {
+      "page": "359",
+      "leaf": 368,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 359), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0370": {
+      "page": "360",
+      "leaf": 369,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 360), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0371": {
+      "page": "361",
+      "leaf": 370,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 361), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0372": {
+      "page": "362",
+      "leaf": 371,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 362), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0373": {
+      "page": "363",
+      "leaf": 372,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 363), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0374": {
+      "page": "364",
+      "leaf": 373,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 364), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0375": {
+      "page": "365",
+      "leaf": 374,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 365), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0376": {
+      "page": "366",
+      "leaf": 375,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 366), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0377": {
+      "page": "367",
+      "leaf": 376,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 367), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0378": {
+      "page": "368",
+      "leaf": 377,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 368), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0379": {
+      "page": "369",
+      "leaf": 378,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 369), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0380": {
+      "page": "370",
+      "leaf": 379,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 370), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0381": {
+      "page": "371",
+      "leaf": 380,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 371), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0382": {
+      "page": "372",
+      "leaf": 381,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 372), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0383": {
+      "page": "373",
+      "leaf": 382,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 373), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0384": {
+      "page": "374",
+      "leaf": 383,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 374), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0385": {
+      "page": "375",
+      "leaf": 384,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 375), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0386": {
+      "page": "376",
+      "leaf": 385,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 376), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0387": {
+      "page": "377",
+      "leaf": 386,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 377), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0388": {
+      "page": "378",
+      "leaf": 387,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 378), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0389": {
+      "page": "379",
+      "leaf": 388,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 379), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0390": {
+      "page": "380",
+      "leaf": 389,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 380), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0391": {
+      "page": "381",
+      "leaf": 390,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 381), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0392": {
+      "page": "382",
+      "leaf": 391,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 382), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0393": {
+      "page": "383",
+      "leaf": 392,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 383), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0394": {
+      "page": "384",
+      "leaf": 393,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 384), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0395": {
+      "page": "385",
+      "leaf": 394,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 385), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0396": {
+      "page": "386",
+      "leaf": 395,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 386), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0397": {
+      "page": "387",
+      "leaf": 396,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 387), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0398": {
+      "page": "388",
+      "leaf": 397,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 388), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0399": {
+      "page": "389",
+      "leaf": 398,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 389), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0400": {
+      "page": "390",
+      "leaf": 399,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 390), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0401": {
+      "page": "391",
+      "leaf": 400,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 391), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0402": {
+      "page": "392",
+      "leaf": 401,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 392), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0403": {
+      "page": "393",
+      "leaf": 402,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 393), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0404": {
+      "page": "394",
+      "leaf": 403,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 394), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0405": {
+      "page": "395",
+      "leaf": 404,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 395), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0406": {
+      "page": "396",
+      "leaf": 405,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 396), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0407": {
+      "page": "397",
+      "leaf": 406,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 397), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0408": {
+      "page": "398",
+      "leaf": 407,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 398), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0409": {
+      "page": "399",
+      "leaf": 408,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 399), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0410": {
+      "page": "400",
+      "leaf": 409,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 400), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0411": {
+      "page": "401",
+      "leaf": 410,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 401), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0412": {
+      "page": "402",
+      "leaf": 411,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 402), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0413": {
+      "page": "403",
+      "leaf": 412,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 403), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0414": {
+      "page": "404",
+      "leaf": 413,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 404), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0415": {
+      "page": "405",
+      "leaf": 414,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 405), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0416": {
+      "page": "406",
+      "leaf": 415,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 406), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0417": {
+      "page": "407",
+      "leaf": 416,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 407), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0418": {
+      "page": "408",
+      "leaf": 417,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 408), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0419": {
+      "page": "409",
+      "leaf": 418,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 409), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0420": {
+      "page": "410",
+      "leaf": 419,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 410), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0421": {
+      "page": "411",
+      "leaf": 420,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 411), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0422": {
+      "page": "412",
+      "leaf": 421,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 412), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0423": {
+      "page": "413",
+      "leaf": 422,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 413), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0424": {
+      "page": "414",
+      "leaf": 423,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 414), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0425": {
+      "page": "415",
+      "leaf": 424,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 415), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0426": {
+      "page": "416",
+      "leaf": 425,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 416), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0427": {
+      "page": "417",
+      "leaf": 426,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 417), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0428": {
+      "page": "418",
+      "leaf": 427,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 418), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0429": {
+      "page": "419",
+      "leaf": 428,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 419), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0430": {
+      "page": "420",
+      "leaf": 429,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 420), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0431": {
+      "page": "421",
+      "leaf": 430,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 421), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0432": {
+      "page": "422",
+      "leaf": 431,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 422), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0433": {
+      "page": "423",
+      "leaf": 432,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 423), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0434": {
+      "page": "424",
+      "leaf": 433,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 424), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0435": {
+      "page": "425",
+      "leaf": 434,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 425), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0436": {
+      "page": "426",
+      "leaf": 435,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 426), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0437": {
+      "page": "427",
+      "leaf": 436,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 427), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0438": {
+      "page": "428",
+      "leaf": 437,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 428), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0439": {
+      "page": "429",
+      "leaf": 438,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 429), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0440": {
+      "page": "430",
+      "leaf": 439,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 430), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0441": {
+      "page": "431",
+      "leaf": 440,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 431), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0442": {
+      "page": "432",
+      "leaf": 441,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 432), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0443": {
+      "page": "433",
+      "leaf": 442,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 433), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0444": {
+      "page": "434",
+      "leaf": 443,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 434), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0445": {
+      "page": "435",
+      "leaf": 444,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 435), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0446": {
+      "page": "436",
+      "leaf": 445,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 436), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0447": {
+      "page": "437",
+      "leaf": 446,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 437), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0448": {
+      "page": "438",
+      "leaf": 447,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 438), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0449": {
+      "page": "439",
+      "leaf": 448,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 439), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0450": {
+      "page": "440",
+      "leaf": 449,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 440), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0451": {
+      "page": "441",
+      "leaf": 450,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 441), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0452": {
+      "page": "442",
+      "leaf": 451,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 442), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0453": {
+      "page": "443",
+      "leaf": 452,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 443), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0454": {
+      "page": "444",
+      "leaf": 453,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 444), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0455": {
+      "page": "445",
+      "leaf": 454,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 445), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0456": {
+      "page": "446",
+      "leaf": 455,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 446), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0457": {
+      "page": "447",
+      "leaf": 456,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 447), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0458": {
+      "page": "448",
+      "leaf": 457,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 448), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0459": {
+      "page": "449",
+      "leaf": 458,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 449), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0460": {
+      "page": "450",
+      "leaf": 459,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 450), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0461": {
+      "page": "451",
+      "leaf": 460,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 451), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0462": {
+      "page": "452",
+      "leaf": 461,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 452), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0463": {
+      "page": "453",
+      "leaf": 462,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 453), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0464": {
+      "page": "454",
+      "leaf": 463,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 454), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0465": {
+      "page": "455",
+      "leaf": 464,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 455), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0466": {
+      "page": "456",
+      "leaf": 465,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 456), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0467": {
+      "page": "457",
+      "leaf": 466,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 457), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0468": {
+      "page": "458",
+      "leaf": 467,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 458), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0469": {
+      "page": "459",
+      "leaf": 468,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 459), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0470": {
+      "page": "460",
+      "leaf": 469,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 460), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0471": {
+      "page": "461",
+      "leaf": 470,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 461), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0472": {
+      "page": "462",
+      "leaf": 471,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 462), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0473": {
+      "page": "463",
+      "leaf": 472,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 463), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0474": {
+      "page": "464",
+      "leaf": 473,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 464), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0475": {
+      "page": "465",
+      "leaf": 474,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 465), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0476": {
+      "page": "466",
+      "leaf": 475,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 466), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0477": {
+      "page": "467",
+      "leaf": 476,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 467), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0478": {
+      "page": "468",
+      "leaf": 477,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 468), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0479": {
+      "page": "469",
+      "leaf": 478,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 469), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0480": {
+      "page": "470",
+      "leaf": 479,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 470), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0481": {
+      "page": "471",
+      "leaf": 480,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 471), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0482": {
+      "page": "472",
+      "leaf": 481,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 472), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0483": {
+      "page": "473",
+      "leaf": 482,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 473), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0484": {
+      "page": "474",
+      "leaf": 483,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 474), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0485": {
+      "page": "475",
+      "leaf": 484,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 475), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0486": {
+      "page": "476",
+      "leaf": 485,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 476), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0487": {
+      "page": "477",
+      "leaf": 486,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 477), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0488": {
+      "page": "478",
+      "leaf": 487,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 478), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0489": {
+      "page": "479",
+      "leaf": 488,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 479), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0490": {
+      "page": "480",
+      "leaf": 489,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 480), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0491": {
+      "page": "481",
+      "leaf": 490,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 481), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0492": {
+      "page": "482",
+      "leaf": 491,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 482), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0493": {
+      "page": "483",
+      "leaf": 492,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 483), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0494": {
+      "page": "484",
+      "leaf": 493,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 484), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0495": {
+      "page": "485",
+      "leaf": 494,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 485), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0496": {
+      "page": "486",
+      "leaf": 495,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 486), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0497": {
+      "page": "487",
+      "leaf": 496,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 487), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0498": {
+      "page": "488",
+      "leaf": 497,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 488), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0499": {
+      "page": "489",
+      "leaf": 498,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 489), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0500": {
+      "page": "490",
+      "leaf": 499,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 490), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0501": {
+      "page": "491",
+      "leaf": 500,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 491), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0502": {
+      "page": "492",
+      "leaf": 501,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 492), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0503": {
+      "page": "493",
+      "leaf": 502,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 493), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0504": {
+      "page": "494",
+      "leaf": 503,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 494), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0505": {
+      "page": "495",
+      "leaf": 504,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 495), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0506": {
+      "page": "496",
+      "leaf": 505,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 496), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0507": {
+      "page": "497",
+      "leaf": 506,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 497), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0508": {
+      "page": "498",
+      "leaf": 507,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 498), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0509": {
+      "page": "499",
+      "leaf": 508,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 499), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0510": {
+      "page": "500",
+      "leaf": 509,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 500), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0511": {
+      "page": "501",
+      "leaf": 510,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 501), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0512": {
+      "page": "502",
+      "leaf": 511,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 502), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0513": {
+      "page": "503",
+      "leaf": 512,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 503), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0514": {
+      "page": "504",
+      "leaf": 513,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 504), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0515": {
+      "page": "505",
+      "leaf": 514,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 505), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0516": {
+      "page": "506",
+      "leaf": 515,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 506), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0517": {
+      "page": "507",
+      "leaf": 516,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 507), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0518": {
+      "page": "508",
+      "leaf": 517,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 508), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0519": {
+      "page": "509",
+      "leaf": 518,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 509), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0520": {
+      "page": "510",
+      "leaf": 519,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 510), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0521": {
+      "page": "511",
+      "leaf": 520,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 511), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0522": {
+      "page": "512",
+      "leaf": 521,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 512), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0523": {
+      "page": "513",
+      "leaf": 522,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 513), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0524": {
+      "page": "514",
+      "leaf": 523,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 514), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0525": {
+      "page": "515",
+      "leaf": 524,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 515), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0526": {
+      "page": "516",
+      "leaf": 525,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 516), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0527": {
+      "page": "517",
+      "leaf": 526,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 517), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0528": {
+      "page": "518",
+      "leaf": 527,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 518), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0529": {
+      "page": "519",
+      "leaf": 528,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 519), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0530": {
+      "page": "520",
+      "leaf": 529,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 520), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0531": {
+      "page": "521",
+      "leaf": 530,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 521), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0532": {
+      "page": "522",
+      "leaf": 531,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 522), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0533": {
+      "page": "523",
+      "leaf": 532,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 523), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0534": {
+      "page": "524",
+      "leaf": 533,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 524), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0535": {
+      "page": "525",
+      "leaf": 534,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 525), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0536": {
+      "page": "526",
+      "leaf": 535,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 526), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0537": {
+      "page": "527",
+      "leaf": 536,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 527), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0538": {
+      "page": "528",
+      "leaf": 537,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 528), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0539": {
+      "page": "529",
+      "leaf": 538,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 529), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0540": {
+      "page": "530",
+      "leaf": 539,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 530), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0541": {
+      "page": "531",
+      "leaf": 540,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 531), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0542": {
+      "page": "532",
+      "leaf": 541,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 532), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0543": {
+      "page": "533",
+      "leaf": 542,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 533), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0544": {
+      "page": "534",
+      "leaf": 543,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 534), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0545": {
+      "page": "535",
+      "leaf": 544,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 535), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0546": {
+      "page": "536",
+      "leaf": 545,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 536), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0547": {
+      "page": "537",
+      "leaf": 546,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 537), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0548": {
+      "page": "538",
+      "leaf": 547,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 538), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0549": {
+      "page": "539",
+      "leaf": 548,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 539), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0550": {
+      "page": "540",
+      "leaf": 549,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 540), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0551": {
+      "page": "541",
+      "leaf": 550,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 541), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0552": {
+      "page": "542",
+      "leaf": 551,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 542), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0553": {
+      "page": "543",
+      "leaf": 552,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 543), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0554": {
+      "page": "544",
+      "leaf": 553,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 544), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0555": {
+      "page": "545",
+      "leaf": 554,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 545), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0556": {
+      "page": "546",
+      "leaf": 555,
+      "kind": "bound_with",
+      "status": "bound_with",
+      "unit": "",
+      "note": "*Syntaxis Mathematica* Books II–VI (Heiberg 1898, p. 546), bound in the same physical Teubner Vol. I.1 volume outside the Book I geometry codex scope."
+    },
+    "0557": {
+      "page": "blank",
+      "leaf": 556,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Rear blank endpaper flyleaf following Book VI (p. 546)."
+    },
+    "0558": {
+      "page": "blank",
+      "leaf": 557,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Rear blank endpaper flyleaf following Book VI (p. 546)."
+    },
+    "0559": {
+      "page": "blank",
+      "leaf": 558,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Rear blank endpaper flyleaf following Book VI (p. 546)."
+    },
+    "0560": {
+      "page": "flyleaf",
+      "leaf": 559,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Rear floral marbled free endpaper."
+    },
+    "0561": {
+      "page": "pocket",
+      "leaf": 560,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Rear marbled pastedown bearing the University of Toronto Library card pocket (call no. PA 4404 A2 1898 v.1 pars 1)."
+    },
+    "0562": {
+      "page": "cover",
+      "leaf": 561,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Rear cloth binding cover of University of Toronto Library copy."
+    }
+  },
+  "units": [
+    {
+      "slug": "ch_01",
+      "unit_id": "almagest_geometry/ch_01",
+      "order": 1,
+      "canonical_id": "I.1",
+      "breadcrumb_title": "Ch. 1",
+      "title_en": "Chapter 1 · Preface",
+      "title_el": "Κεφάλαιον αʹ · Προοίμιον",
+      "folios": [
+        "0014",
+        "0015",
+        "0016",
+        "0017",
+        "0018"
+      ],
+      "pages": "4–8",
+      "excerpt": "Epistemological preface to Syrus dividing theoretical philosophy into theology, physics, and mathematics, establishing astronomy as the surest contemplative science.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-01-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-01-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-01-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-01-notes"
+      ]
+    },
+    {
+      "slug": "ch_02",
+      "unit_id": "almagest_geometry/ch_02",
+      "order": 2,
+      "canonical_id": "I.2",
+      "breadcrumb_title": "Ch. 2",
+      "title_en": "Chapter 2 · On the Order of the Theorems",
+      "title_el": "Κεφάλαιον βʹ · Περὶ τῆς τάξεως τῶν θεωρημάτων",
+      "folios": [
+        "0018",
+        "0019",
+        "0020"
+      ],
+      "pages": "8–10",
+      "excerpt": "Programmatic outline of the Syntaxis Mathematica ordering spherical cosmology, solar and lunar motions, fixed stars, and the five wandering planets.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-02-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-02-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-02-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-02-notes"
+      ]
+    },
+    {
+      "slug": "ch_03",
+      "unit_id": "almagest_geometry/ch_03",
+      "order": 3,
+      "canonical_id": "I.3",
+      "breadcrumb_title": "Ch. 3",
+      "title_en": "Chapter 3 · That the Heavens Move as a Sphere",
+      "title_el": "Κεφάλαιον γʹ · Ὅτι σφαιροειδῶς ὁ οὐρανὸς φέρεται",
+      "folios": [
+        "0020",
+        "0021",
+        "0022",
+        "0023",
+        "0024"
+      ],
+      "pages": "10–14",
+      "excerpt": "Observational and geometrical demonstrations that the heavens move as a rotating sphere, from circumpolar stars, sundials, and the isoperimetric perfection of the sphere.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-03-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-03-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-03-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-03-notes"
+      ]
+    },
+    {
+      "slug": "ch_04",
+      "unit_id": "almagest_geometry/ch_04",
+      "order": 4,
+      "canonical_id": "I.4",
+      "breadcrumb_title": "Ch. 4",
+      "title_en": "Chapter 4 · That the Earth, Taken as a Whole, Is Sensibly Spherical",
+      "title_el": "Κεφάλαιον δʹ · Ὅτι καὶ ἡ γῆ σφαιροειδής ἐστιν πρὸς αἴσθησιν ὡς καθ' ὅλα μέρη",
+      "folios": [
+        "0024",
+        "0025",
+        "0026"
+      ],
+      "pages": "14–16",
+      "excerpt": "Proofs from east-west eclipse timings and north-south star altitudes that the earth, taken as a whole, is sensibly spherical.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-04-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-04-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-04-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-04-notes"
+      ]
+    },
+    {
+      "slug": "ch_05",
+      "unit_id": "almagest_geometry/ch_05",
+      "order": 5,
+      "canonical_id": "I.5",
+      "breadcrumb_title": "Ch. 5",
+      "title_en": "Chapter 5 · That the Earth Is in the Middle of the Heavens",
+      "title_el": "Κεφάλαιον εʹ · Ὅτι μέση τοῦ οὐρανοῦ ἐστιν ἡ γῆ",
+      "folios": [
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030"
+      ],
+      "pages": "16–20",
+      "excerpt": "Proofs from equinoctial horizon bisection, gnomon shadows, and diametrically opposite lunar eclipses that the earth occupies the center of the heavens.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-05-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-05-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-05-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-05-notes"
+      ]
+    },
+    {
+      "slug": "ch_06",
+      "unit_id": "almagest_geometry/ch_06",
+      "order": 6,
+      "canonical_id": "I.6",
+      "breadcrumb_title": "Ch. 6",
+      "title_en": "Chapter 6 · That the Earth Has the Ratio of a Point to the Heavens",
+      "title_el": "Κεφάλαιον ϛʹ · Ὅτι σημείου λόγον ἔχει πρὸς τὰ οὐράνια ἡ γῆ",
+      "folios": [
+        "0030",
+        "0031"
+      ],
+      "pages": "20–21",
+      "excerpt": "Demonstrations from constant angular star sizes and universal horizon bisection that the earth has the ratio of a point to the sphere of the fixed stars.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-06-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-06-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-06-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-06-notes"
+      ]
+    },
+    {
+      "slug": "ch_07",
+      "unit_id": "almagest_geometry/ch_07",
+      "order": 7,
+      "canonical_id": "I.7",
+      "breadcrumb_title": "Ch. 7",
+      "title_en": "Chapter 7 · That the Earth Makes No Translational Motion Either",
+      "title_el": "Κεφάλαιον ζʹ · Ὅτι οὐδὲ κίνησίν τινα μεταβατικὴν ποιεῖται ἡ γῆ",
+      "folios": [
+        "0031",
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036"
+      ],
+      "pages": "21–26",
+      "excerpt": "Physical and astronomical arguments establishing that the earth undergoes neither linear displacement nor diurnal rotation at the center of the cosmos.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-07-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-07-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-07-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-07-notes"
+      ]
+    },
+    {
+      "slug": "ch_08",
+      "unit_id": "almagest_geometry/ch_08",
+      "order": 8,
+      "canonical_id": "I.8",
+      "breadcrumb_title": "Ch. 8",
+      "title_en": "Chapter 8 · That There Are Two Different Primary Motions in the Heavens",
+      "title_el": "Κεφάλαιον ηʹ · Ὅτι δύο διαφοραὶ τῶν πρώτων κινήσεων εἰσὶν ἐν τῷ οὐρανῷ",
+      "folios": [
+        "0036",
+        "0037",
+        "0038",
+        "0039",
+        "0040"
+      ],
+      "pages": "26–30",
+      "excerpt": "Distinction between the two primary celestial motions: the uniform westward diurnal revolution and the oblique eastward motion along the ecliptic.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-08-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-08-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-08-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-08-notes"
+      ]
+    },
+    {
+      "slug": "ch_09",
+      "unit_id": "almagest_geometry/ch_09",
+      "order": 9,
+      "canonical_id": "I.9",
+      "breadcrumb_title": "Ch. 9",
+      "title_en": "Chapter 9 · On Particular Demonstrations",
+      "title_el": "Κεφάλαιον θʹ · Περὶ τῶν κατὰ μέρος καταλήψεων",
+      "folios": [
+        "0040",
+        "0041"
+      ],
+      "pages": "30–31",
+      "excerpt": "Transition from qualitative spherical preliminaries to quantitative trigonometry, introducing the arc between the tropics and the sexagesimal chord method.",
+      "header_figure": "/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "anchors_en": [
+        "unit-1-pentagon-decagon-en",
+        "almagest-ch-09-en"
+      ],
+      "anchors_el": [
+        "unit-1-pentagon-decagon-el",
+        "almagest-ch-09-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-09-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-09-notes"
+      ]
+    },
+    {
+      "slug": "ch_10",
+      "unit_id": "almagest_geometry/ch_10",
+      "order": 10,
+      "canonical_id": "I.10",
+      "breadcrumb_title": "Ch. 10",
+      "title_en": "Chapter 10 · On the Magnitude of Chords in a Circle",
+      "title_el": "ιʹ. Περὶ τῆς πηλικότητος τῶν ἐν τῷ κύκλῳ εὐθειῶν",
+      "folios": [
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050",
+        "0051",
+        "0052",
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057"
+      ],
+      "pages": "31–47",
+      "excerpt": "Complete geometric derivation of chord trigonometry: golden decagon and pentagon construction, Ptolemy's cyclic quadrilateral theorem, difference and half-arc lemmas, and the chord-inequality bound for 1 degree.",
+      "header_figure": "",
+      "anchors_en": [
+        "unit-2-ptolemy-chords-en",
+        "almagest-ch-10-en"
+      ],
+      "anchors_el": [
+        "unit-2-ptolemy-chords-el",
+        "almagest-ch-10-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-10-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-10-notes"
+      ]
+    },
+    {
+      "slug": "ch_11",
+      "unit_id": "almagest_geometry/ch_11",
+      "order": 11,
+      "canonical_id": "I.11",
+      "breadcrumb_title": "Ch. 11",
+      "title_en": "Chapter 11 · Table of Chords in a Circle",
+      "title_el": "ιαʹ. Κανόνιον τῶν ἐν κύκλῳ εὐθειῶν",
+      "folios": [
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062",
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073"
+      ],
+      "pages": "48–63",
+      "excerpt": "Complete 360-row sexagesimal Table of Chords subtending arcs from 0.5 to 180 degrees in half-degree steps with thirtieths for linear interpolation.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-11-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-11-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-11-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-11-notes"
+      ]
+    },
+    {
+      "slug": "ch_12",
+      "unit_id": "almagest_geometry/ch_12",
+      "order": 12,
+      "canonical_id": "I.12",
+      "breadcrumb_title": "Ch. 12",
+      "title_en": "Chapter 12 · On the Arc Between the Tropics",
+      "title_el": "Κεφάλαιον ιβʹ · Περὶ τῆς μεταξὺ τῶν τροπικῶν περιφερείας",
+      "folios": [
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078"
+      ],
+      "pages": "64–68",
+      "excerpt": "Instrumental measurement of the arc between the summer and winter tropics via the meridian armillary and plinth, establishing the obliquity ratio 11/83 of the meridian circle.",
+      "header_figure": "/_static/figures/fig08_solar_declination_quadrant.svg",
+      "anchors_en": [
+        "almagest-ch-12-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-12-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-12-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-12-notes"
+      ]
+    },
+    {
+      "slug": "ch_13",
+      "unit_id": "almagest_geometry/ch_13",
+      "order": 13,
+      "canonical_id": "I.13",
+      "breadcrumb_title": "Ch. 13",
+      "title_en": "Chapter 13 · Preliminaries for Spherical Demonstrations",
+      "title_el": "Κεφάλαιον ιγʹ · Προλαμβανόμενα εἰς τὰς σφαιρικὰς δείξεις",
+      "folios": [
+        "0078",
+        "0079",
+        "0080",
+        "0081",
+        "0082",
+        "0083",
+        "0084",
+        "0085",
+        "0086"
+      ],
+      "pages": "68–76",
+      "excerpt": "Foundational planar and spherical lemmas of Menelaus's sector theorem (kata synthesin and kata diairesin) governing intersecting great circles on the sphere.",
+      "header_figure": "/_static/figures/fig07_menelaus_planar_and_spherical.svg",
+      "anchors_en": [
+        "unit-3-menelaus-sphaerica-en",
+        "almagest-ch-13-en"
+      ],
+      "anchors_el": [
+        "unit-3-menelaus-sphaerica-el",
+        "almagest-ch-13-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-13-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-13-notes"
+      ]
+    },
+    {
+      "slug": "ch_14",
+      "unit_id": "almagest_geometry/ch_14",
+      "order": 14,
+      "canonical_id": "I.14",
+      "breadcrumb_title": "Ch. 14",
+      "title_en": "Chapter 14 · On the Arcs Between the Equator and the Ecliptic",
+      "title_el": "Κεφάλαιον ιδʹ · Περὶ τῶν μεταξὺ τοῦ ἰσημερινοῦ καὶ τοῦ λοξοῦ κύκλου περιφερειῶν",
+      "folios": [
+        "0086",
+        "0087",
+        "0088",
+        "0089"
+      ],
+      "pages": "76–79",
+      "excerpt": "Application of the spherical Menelaus theorem to compute solar declination arcs between the equator and ecliptic at 30 and 60 degrees of longitude.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-14-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-14-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-14-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-14-notes"
+      ]
+    },
+    {
+      "slug": "ch_15",
+      "unit_id": "almagest_geometry/ch_15",
+      "order": 15,
+      "canonical_id": "I.15",
+      "breadcrumb_title": "Ch. 15",
+      "title_en": "Chapter 15 · Table of Obliquity (Declination)",
+      "title_el": "Κεφάλαιον ιεʹ · Κανόνιον λοξώσεως",
+      "folios": [
+        "0090",
+        "0091"
+      ],
+      "pages": "80–81",
+      "excerpt": "Complete 90-degree Table of Obliquity tabulating meridian declination arcs corresponding to every integer degree of ecliptic longitude.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-15-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-15-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-15-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-15-notes"
+      ]
+    },
+    {
+      "slug": "ch_16",
+      "unit_id": "almagest_geometry/ch_16",
+      "order": 16,
+      "canonical_id": "I.16",
+      "breadcrumb_title": "Ch. 16",
+      "title_en": "Chapter 16 · On Risings on the Right Sphere",
+      "title_el": "Κεφάλαιον ιϛʹ · Περὶ τῶν ἐπ' ὀρθῆς τῆς σφαίρας ἀναφορῶν",
+      "folios": [
+        "0092",
+        "0093",
+        "0094",
+        "0095"
+      ],
+      "pages": "82–85",
+      "excerpt": "Spherical Menelaus computation of right-sphere ascensions, determining the equinoctial arcs that cross the meridian simultaneously with each zodiacal sign.",
+      "header_figure": "",
+      "anchors_en": [
+        "almagest-ch-16-en"
+      ],
+      "anchors_el": [
+        "almagest-ch-16-el"
+      ],
+      "anchors_summary": [
+        "almagest-ch-16-summary"
+      ],
+      "anchors_notes": [
+        "almagest-ch-16-notes"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "path": "",
+      "title": "The Almagest",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": 1,
+        "nav_title": "The Almagest",
+        "breadcrumb_title": "The Almagest",
+        "book_title": "The Almagest",
+        "book_subtitle": "Syntaxis Mathematica, Book I — Claudius Ptolemy (ed. J. L. Heiberg, 1898)",
+        "author": "Claudius Ptolemy",
+        "year": 150,
+        "year_label": "ca. 150 CE",
+        "edition_year": 1898,
+        "folio": "heiberg_1898_syntaxis_vol1_pt1:0014",
+        "tracks": "English: index | Greek: title-el | Summary: summary",
+        "excerpt": "Ptolemy's foundational treatise on spherical cosmology, sexagesimal chord trigonometry, regular decagon and pentagon construction, Ptolemy's Theorem on cyclic quadrilaterals, chord difference and half-arc lemmas, and spherical Menelaus trigonometry.",
+        "kicker": "Heiberg Edition · 1898 · Syntaxis Mathematica Book I (Chs. 1–16)",
+        "description": "Complete Book I from the philosophical preface and spherical cosmology through the sexagesimal Table of Chords (360 rows), Ptolemy's Theorem, and spherical Menelaus trigonometry.",
+        "card_image": "_static/figures/fig01_celestial_sphere_preliminaries.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "almagest-geometry-codex"
+      ],
+      "rubric": "*Μαθηματικὴ Σύνταξις* (*Syntaxis Mathematica*) αʹ — Claudius Ptolemy",
+      "title_page_lines": [
+        "**Claudius Ptolemy**",
+        "*The Almagest (Book I, Chs. 1–16)*",
+        "|",
+        "Greek Edition (*Syntaxis Mathematica*): J. L. Heiberg (Leipzig: B. G. Teubner, 1898)",
+        "English Translation, Mathematical Proofs & Demonstrations: GEOMETOR Scriptorium",
+        "|",
+        "GEOMETOR Digital Edition · Synchronized Multi-Track Book Codex"
+      ],
+      "separator_before_collection": false,
+      "collection_heading": "Table of Contents",
+      "intro": "Composed at Alexandria around 150 CE by :person:`Claudius Ptolemy <ptolemy>` and dedicated to :person:`Syrus <syrus>`, the complete sixteen chapters of Book I of the :term:`Almagest <syntaxis-mathematike>` (*Μαθηματικὴ Σύνταξις*) constitute the supreme surviving synthesis of classical Greek cosmology, chord trigonometry (with the complete 360-row Table of Chords), and spherical Menelaus geometry (culminating in the Table of Obliquity and right-sphere ascensions). Each chapter provides synchronized reading tracks (**English**, **Greek**, **Summary**, and **Notes**).",
+      "collection": {
+        "type": "chapter",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "For Ptolemy's companion treatise on stereographic projection, see :doc:`Planisphere <../planisphaerium/index>`.",
+        "Scholarly Apparatus\n-------------------\n\n* :doc:`Geometric Concordance </concordance/index>` — Bidirectional mapping linking Ptolemy's propositions to Euclid, Apollonius, Archimedes, Menelaus, and modern geometry.\n* :doc:`Bibliography </bibliography/index>` — Critical editions, ancient mathematical sources, and public-domain provenance.\n* :doc:`People <people/index>` — Prosopographical register of ancient and modern astronomers, geometers, and editors.\n* :doc:`Glossary <glossary>` — Lexicon of technical Greek and Latin mathematical terms.",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   concordance\n   people/index\n   glossary",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-el\n   summary"
+      ]
+    }
+  ]
+}

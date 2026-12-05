@@ -1,0 +1,28 @@
+:folio: 0457
+:page: 247
+:book: planisphaerium
+:unit: prop_12
+:section: §12 / §13
+:title: Heiberg 1907, p. 247 (§12 / §13)
+:language: la
+:kind: body
+:status: transcribed
+
+puncta XXXV secunde III.
+
+Quoniam igitur augmentum tetragoni :g:`tc` super tetragonum :g:`ec` in partibus IIIDC, is numerus si per lineam :g:`et` dividatur
+prosequamurque sequentia per ordinem quemadmodum in spera recta, colligemus lineam :g:`ey` ut ante partium XII cum punctis XXII secundis XII.
+ex partibus vero, quarum in linea :g:`ec` recto angulo opposita numeremus CXX, habebit linea :g:`ey` partes XVIII et fere punctum;
+cuius corde arcus graduum XVII cum punctis XVI ex CCCLX totius circuli triangulum :g:`ecy` continentis. ex gradibus igitur, quos in IIII rectis angulis
+numeremus CCCLX, habebit angulus :g:`ecy` gradus VIIII puncta XXXVIII; qui quoniam equalis angulo :g:`tem`, metiuntur et arcum :g:`am` gradus VIIII puncta XXXVIII
+ex CCCLX totius circuli equinoctialis.
+
+Quoniam igitur, ut supra dictum est, unumquodque de IIII signis circa puncta equinoctialia in spera aplanes
+oritur cum gradibus XXVII punctis L, cum de hac summa hos gradus VIIII cum punctis XXXVIII subtraxerimus, relinquetur numerus ortus
+arietis ortusque piscium in hoc climate, gradus scilicet XVIIII puncta XII; si vero eosdem gradus VIIII cum suis punctis supra posite summe adiciamus,
+accrescet numerus ortus virginis ortusque libre, gradus videlicet XXXVI puncta XXVIII.
+
+.. unit-break:: planisphaerium/prop_13
+
+Simili exemplo metiri licet et sequentium ortum, ut si resecemus arcum :g:`bt`
+ad quantitatem duorum signorum, piscium scilicet et aquarii, quousque et cetera superiori

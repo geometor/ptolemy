@@ -1,0 +1,28 @@
+{
+  "folio": "0467",
+  "page": "257",
+  "leaf": 466,
+  "kind": "body",
+  "unit": "prop_18",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0467.g1.png",
+      "svg_file": "0467.g1.svg",
+      "svg": "0467.g1.svg",
+      "bbox": [
+        302,
+        941,
+        717,
+        736
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §18–19 Alternative Zodiac Parallel Construction (Folio 0467)",
+      "alt": "Planisphaerium §18–19 Alternative Zodiac Parallel Construction (Folio 0467)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+:folio: 0443
+:page: 233
+:book: planisphaerium
+:unit: prop_04
+:section: §4
+:title: Heiberg 1907, p. 233 (§4)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0443.g1.svg
+   :alt: Planisphaerium §4 Radii of Parallel Circles (Folio 0443)
+
+supra signa circuli declivis, ad semidiametrum circuli recti, quousque deprehendamus ortum eorum certoque metiamur numero, prout apparet in spera corporea applanes et declivi.
+
+Describatur itaque circulus equinoctialis :g:`abgd <cABGD>` circa centrum :g:`e <E>`, cuius diametra orthogonaliter se invicem secantia :g:`ag <MK>` et :g:`db <BD_ast>`, et protrahemus :g:`ag <MK>` secundum rectitudinem usque ad punctum :g:`z`, deinde circa :g:`g <K>` resecabimus duos arcus equales :g:`gt` et :g:`gh`, producenturque pariter linee :g:`dkh` et :g:`dtz` ea quidem ratione, qua constituimus, equidistantium circulorum septemtrionalem quidem fieri circa centrum :g:`e <E>` ad mensuram :g:`ek <EK>`, australem vero circa idem centrum ad mensuram :g:`ez`.
+
+Dico igitur, quod, **que fuerit proportio ez ad ed, eadem sit ed ad ek**.
+
+Siquidem arcus :g:`gh` et :g:`gt` equales, arcus :g:`bt` et :g:`bh` semicirculum equant; unde angulos :g:`bdt` et :g:`bdk` recto equales esse consequens est. Sunt autem et anguli :g:`edk` atque :g:`ekd` recto equales; sunt ergo similes rectanguli duo trianguli :g:`edk` et :g:`edz`; unde necesse est, ut, que fuerit proportio :g:`ez` ad :g:`ed <BD_ast>`, eadem sit :g:`ed <BD_ast>` ad :g:`ek <EK>`.
+
+Deinde et arcuum eorumque cordarum proportiones assumimus. Manifestum est enim, que proportio est anguli :g:`bdt` ad angulum :g:`ezd`, eam esse arcus :g:`bt` ad arcum :g:`td`, cum equalis sit :g:`bh`;

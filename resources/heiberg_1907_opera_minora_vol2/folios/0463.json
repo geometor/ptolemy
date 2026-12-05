@@ -1,0 +1,28 @@
+{
+  "folio": "0463",
+  "page": "253",
+  "leaf": 462,
+  "kind": "body",
+  "unit": "prop_16",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0463.g1.png",
+      "svg_file": "0463.g1.svg",
+      "svg": "0463.g1.svg",
+      "bbox": [
+        267,
+        621,
+        751,
+        631
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §16 Circles Parallel to Zodiac (Folio 0463)",
+      "alt": "Planisphaerium §16 Circles Parallel to Zodiac (Folio 0463)"
+    }
+  ]
+}

@@ -1,8 +1,15 @@
+:layout: book
 :order: 8
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 8
+:breadcrumb_title: § 8
 :title: §8 · Ortus Signorum in Spera Recta: Primum Signum
+:excerpt: Planispheric computation of the right-sphere rising time of the first zodiacal sign from the equinoxes using chord ratios in the equatorial plane.
 :folio: heiberg_1907_opera_minora_vol2:0446
+:folios: heiberg_1907_opera_minora_vol2:0446, heiberg_1907_opera_minora_vol2:0447, heiberg_1907_opera_minora_vol2:0448, heiberg_1907_opera_minora_vol2:0449, heiberg_1907_opera_minora_vol2:0450
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-08-la:
 
@@ -16,19 +23,10 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0446
-      :page: p. 236
-
    His habitis deinceps metiri convenit quantitatem ortus signorum, prout accidit in spera corporea.
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0447
-      :page: p. 237
-
-   .. picture:: 0447.g1.png
-      :alt: Folio 0447 diagram (archival scan)
-
    .. picture:: 0447.g1.svg
-      :alt: Folio 0447 diagram (interactive vector)
+      :alt: Planisphaerium §8 Right Ascension of Quadrants (Folio 0447)
 
    Esto enim, ut
    solet, circulus equinoctialis :g:`abgd` circa centrum :g:`e`, zodiacus vero :g:`zbhd` circa centrum :g:`t`, diametrorum ortogonaliter super :g:`e` deductorum
@@ -40,12 +38,7 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
    punctum videlicet :g:`e`, transeuntium, que est positio circuli meridiani, constat igitur, quoniam arcus :g:`zb` et :g:`hd` quadrantes sunt circuli declivis,
    eos oriri cum arcubus :g:`ab` et :g:`gd` quadrantibus equinoctialis circuli cum eisque celum mediare pariter et cum eisdem occumbere;
    lineam siquidem :g:`bd` in circulo :g:`abgd` per medium secet semidiametros :g:`th` et ortogonaliter ad punctum :g:`e`,
-   equales duos arcus de zodiaco resecari necesse est, :g:`bk` videlicet et :g:`dl`. perducentur itaque linee :g:`kmen`
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0448
-      :page: p. 238
-
-   et :g:`lcey`.
+   equales duos arcus de zodiaco resecari necesse est, :g:`bk` videlicet et :g:`dl`. perducentur itaque linee :g:`kmen` et :g:`lcey`.
 
    Quo facto, quoniam per puncta :g:`k`, :g:`l` et :g:`y`, :g:`n` transeunt circuli equidistantes, quorum par utrimque ab equinoctiali circulo distantia,
    quousque punctum :g:`k` potentia oppositum sit puncto :g:`n` sicque punctum :g:`l` puncto :g:`y`, si ponamus arcum :g:`bk` signum piscium,
@@ -64,12 +57,7 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
    notus est triangulus :g:`tke`. si ergo comparemus ad lineam :g:`ke` tetragonum :g:`tk`, subtracto ei tetragono :g:`te` determinabitur augmentum linee :g:`kf`
    super lineam :g:`ef`.
 
-   Quotiens enim duorum se invicem
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0449
-      :page: p. 239
-
-   secantium circulorum maior minorem per medium secat,
+   Quotiens enim duorum se invicem secantium circulorum maior minorem per medium secat,
    de maioris semidiametro in se ducto si tetragonus distantie centrorum subtrahatur, relinquitur tetragonus semidiametri minoris circuli.
    hic igitur, quoniam in hunc modum declivis equinoctialem medium secat, semidiametros maioris :g:`tk` in se ducta maior est tetragono :g:`te` centrorum distantie,
    quantum semidiametros minoris :g:`eb` ex se ipsa producit, cum rectus quidem sit angulus :g:`bet` et linea :g:`tb` equalis linee :g:`tk`.
@@ -81,12 +69,7 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
    Ex eis itaque partibus, que fuerint in linea :g:`et` CXX, opposita scilicet recto angulo :g:`eft`, necesse est numerari in linea :g:`fe`
    partes LV cum punctis fere LIX, arcum vero corde :g:`fe` metiri gradus LV cum punctis XL ex CCCLX totius circuli rectangulum
-   triangulum :g:`fet` continentis. ex gradibus igitur, qui
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0450
-      :page: p. 240
-
-   fuerint in IIII rectis angulis CCCLX, continebit angulus :g:`fte` XXVII cum punctis L.
+   triangulum :g:`fet` continentis. ex gradibus igitur, qui fuerint in IIII rectis angulis CCCLX, continebit angulus :g:`fte` XXVII cum punctis L.
    hic autem cum angulo :g:`fet` angulo recto equatur, qui ipse cum angulo :g:`bek` nichilominus angulum rectum complet;
    subtracto igitur communi medio relinquitur angulus :g:`bek` equalis angulo :g:`fte`; metiuntur itaque angulum :g:`bek` gradus XXVII puncta L.
    qui quoniam apud centrum equinoctialis circuli, et subiectum ei arcum :g:`bm` metiri necesse est gradus XXVII puncta L ex CCCLX totius circuli equinoctialis.

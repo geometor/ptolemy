@@ -1,0 +1,6 @@
+Folio 0008 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``iv`` (``bound_with``, IA leaf ``n7``).
+- **Assessment**: Heiberg's 1898 Latin *Praefatio* to Vols. I–VI (p. IV, dated Copenhagen, May 1898), editorial apparatus outside Ptolemy's Book I Greek treatise.

@@ -1,8 +1,15 @@
+:layout: book
 :order: 17
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 17
+:breadcrumb_title: § 17
 :title: §17 · Diversitas Centrorum Equidistantium Zodiaco
+:excerpt: Proof that the centers of projected circles parallel to the zodiac do not coincide with the projected ecliptic pole, establishing non-concentricity under stereographic inversion.
 :folio: heiberg_1907_opera_minora_vol2:0464
+:folios: heiberg_1907_opera_minora_vol2:0464, heiberg_1907_opera_minora_vol2:0465
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-17-la:
 
@@ -16,14 +23,8 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0464
-      :page: p. 254
-
-   .. picture:: 0464.g1.png
-      :alt: Folio 0464 diagram (archival scan)
-
    .. picture:: 0464.g1.svg
-      :alt: Folio 0464 diagram (interactive vector)
+      :alt: Planisphaerium §17 Eccentricity of Zodiac Parallels (Folio 0464)
 
    Circulorum equidistantium zodiaco in hunc modum designatorum diuersa semper esse centra necesse est.
    sit enim ut ante circulus meridianus :g:`abgd` circa centrum :g:`e`, axis linea :g:`bed`, diametros circuli equinoctialis linea :g:`ag`,
@@ -32,12 +33,7 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
    cum igitur constans sit, circulum, cuius diametros :g:`zh`, describi posse circa diametron :g:`lm` sicque circulum, cuius diametros :g:`tk`,
    circa diametron :g:`nc`, dico, hos duos circulos nequaquam eiusdem esse centri, id est punctum :g:`o` minime in diametro :g:`nc` medium esse.
    quoniam enim arcus :g:`zt` equalis est arcui :g:`kh`, erit et arcus :g:`yn` equalis arcui :g:`cf`; unde linee :g:`lm` et :g:`fy` equidistantes.
-   igitur, que proportio linee :g:`dl` ad lineam :g:`ly`, eadem linee :g:`dm` ad :g:`mf`. at uero,
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0465
-      :page: p. 255
-
-   que proportio linee :g:`dl` ad :g:`ly`,
+   igitur, que proportio linee :g:`dl` ad lineam :g:`ly`, eadem linee :g:`dm` ad :g:`mf`. at uero, que proportio linee :g:`dl` ad :g:`ly`,
    eadem linee :g:`dl` in se ducte ad :g:`dl` in :g:`ly` ductam, eademque linee :g:`dm` in se ducte ad :g:`dm`
    in :g:`mf` ductam, que :g:`dm` ad :g:`mf` lineam proportio. quoniam itaque loco circuli :g:`dl` in :g:`ly` equalis est :g:`lc`
    in :g:`ln` sicque :g:`dm` in :g:`mf` equalis :g:`nm` in :g:`cm`, erit, que proportio :g:`dl` in se ducte ad :g:`cl` in :g:`ln`,

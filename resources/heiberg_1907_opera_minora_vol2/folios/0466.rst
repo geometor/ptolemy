@@ -1,0 +1,19 @@
+:folio: 0466
+:page: 256
+:book: planisphaerium
+:unit: prop_18
+:section: §18
+:title: Heiberg 1907, p. 256 (§18)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0466.g1.svg
+   :alt: Planisphaerium §18 Maslama's Method for Zodiac Parallels (Folio 0466)
+
+apparentis lineam :g:`zh`, diametron circuli hunc secantis
+de equidistantibus zodiaco lineam :g:`tkl`. quibus ita positis designamus supra lineam :g:`zh` semicirculum :g:`zmh` erigimusque lineam
+a puncto :g:`k` in :g:`m` equidistantem linee :g:`de`. ex quo itaque, si produxerimus lineas :g:`agn` et :g:`dhn` atque :g:`dlc`,
+erit circulus, qui describatur ad quantitatem :g:`en` inter notas :g:`n`, :g:`y`, :g:`q`, de circulis planisperio perpetuo negatis.
+circulus uero, qui describatur uice circuli, qui super lineam :g:`tkl`, transire necesse habet per punctum :g:`c`
+circulum :g:`nyq` secans in arcus similes arcubus :g:`hm` et :g:`mz`, cum sit linea :g:`km`

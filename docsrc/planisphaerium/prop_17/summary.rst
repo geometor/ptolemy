@@ -1,8 +1,14 @@
+:layout: book
 :order: 17
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 17 (Summary)
+:breadcrumb_title: Summary
 :title: Section 17 · Summary
+:excerpt: Proof that the centers of projected circles parallel to the zodiac do not coincide with the projected ecliptic pole, establishing non-concentricity under stereographic inversion.
 :folio: heiberg_1907_opera_minora_vol2:0464
+:folios: heiberg_1907_opera_minora_vol2:0464, heiberg_1907_opera_minora_vol2:0465
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-17-summary:
 

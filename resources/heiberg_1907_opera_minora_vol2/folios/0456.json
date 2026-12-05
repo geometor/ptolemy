@@ -1,0 +1,28 @@
+{
+  "folio": "0456",
+  "page": "246",
+  "leaf": 455,
+  "kind": "body",
+  "unit": "prop_12",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0456.g1.png",
+      "svg_file": "0456.g1.svg",
+      "svg": "0456.g1.svg",
+      "bbox": [
+        727,
+        695,
+        647,
+        764
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §12 Rising Times of Aries and Pisces (Folio 0456)",
+      "alt": "Planisphaerium §12 Rising Times of Aries and Pisces (Folio 0456)"
+    }
+  ]
+}

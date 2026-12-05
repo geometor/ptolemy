@@ -1,8 +1,14 @@
+:layout: book
 :order: 4
 :type: section
 :book: Planisphaerium
+:canonical_id: § 4
+:breadcrumb_title: § 4
 :title: Section 4 · Circular Inversion & Astrolabe Radii from the Almagest
+:excerpt: Exact derivation of projected radii for the Tropics of Cancer and Capricorn and the circular-inversion relation equating their product to the square of the equatorial radius.
 :folio: heiberg_1907_opera_minora_vol2:0442
+:folios: heiberg_1907_opera_minora_vol2:0442, heiberg_1907_opera_minora_vol2:0443, heiberg_1907_opera_minora_vol2:0444, heiberg_1907_opera_minora_vol2:0445
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-04-en:
 
@@ -17,21 +23,10 @@ Section 4 · Circular Inversion & Astrolabe Radii from the Almagest
 Theorem on Inverse Proportionality of Parallels (`Heiberg II, pp. 232–233`)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. folio:: heiberg_1907_opera_minora_vol2:0442
-   :page: p. 232
-
-These things having been established, we must now consider the ratio of the semidiameters of the parallel circles designated
-
-.. folio:: heiberg_1907_opera_minora_vol2:0443
-   :page: p. 233
-
-.. picture:: 0443.g1.png
-   :alt: Folio 0443 diagram (archival scan)
+These things having been established, we must now consider the ratio of the semidiameters of the parallel circles designated above the signs of the oblique circle to the semidiameter of the right circle, until we apprehend their rising and measure them with a definite number, as appears in the corporeal sphere—both upright and inclined.
 
 .. picture:: 0443.g1.svg
-   :alt: Folio 0443 diagram (interactive vector)
-
-above the signs of the oblique circle to the semidiameter of the right circle, until we apprehend their rising and measure them with a definite number, as appears in the corporeal sphere—both upright and inclined.
+   :alt: Planisphaerium §4 Radii of Parallel Circles (Folio 0443)
 
 Let the equinoctial circle :g:`abgd <cABGD>` be described around center :g:`e <E>`, whose diameters cutting each other orthogonally are :g:`ag <MK>` and :g:`db <BD_ast>`. We extend :g:`ag <MK>` straight to point :g:`z`, and around :g:`g <K>` cut off two equal arcs :g:`gt` and :g:`gh`. Straight lines :g:`dkh` and :g:`dtz` are drawn, in the manner we established, so that of the parallel circles the northern parallel is made around center :g:`e <E>` at radius :g:`ek <EK>`, and the southern parallel around the same center at radius :g:`ez`.
 
@@ -43,12 +38,7 @@ Let the equinoctial circle :g:`abgd <cABGD>` be described around center :g:`e <E
 
 *Demonstration.* Since arcs :g:`gh` and :g:`gt` are equal, arcs :g:`bt` and :g:`bh` together equal a semicircle; whence it follows that angles :g:`∠bdt` and :g:`∠bdk` together equal a right angle. Moreover, angles :g:`∠edk` and :g:`∠ekd` together equal a right angle; therefore the two right-angled triangles :g:`edk` and :g:`edz` are similar. Whence it is necessary that as :g:`ez` is to :g:`ed <BD_ast>`, so is :g:`ed <BD_ast>` to :g:`ek <EK>`.
 
-Next we take up the ratios of the arcs and their chords as well. For it is manifest that the ratio of angle :g:`∠bdt` to angle :g:`∠ezd` is the same as that of arc :g:`bt` to arc :g:`td`, since it is equal to :g:`bh`—
-
-.. folio:: heiberg_1907_opera_minora_vol2:0444
-   :page: p. 234
-
-which is clearly also the ratio of arc :g:`ez` to arc :g:`ed <BD_ast>` on the circle designated about triangle :g:`edz`. Whence it follows that the ratio of lines :g:`ez` to :g:`ed <BD_ast>`, and of :g:`ed <BD_ast>` to :g:`ek <EK>`, is the same as the ratio of chord :g:`bt` to chord :g:`td`.
+Next we take up the ratios of the arcs and their chords as well. For it is manifest that the ratio of angle :g:`∠bdt` to angle :g:`∠ezd` is the same as that of arc :g:`bt` to arc :g:`td`, since it is equal to :g:`bh`— which is clearly also the ratio of arc :g:`ez` to arc :g:`ed <BD_ast>` on the circle designated about triangle :g:`edz`. Whence it follows that the ratio of lines :g:`ez` to :g:`ed <BD_ast>`, and of :g:`ed <BD_ast>` to :g:`ek <EK>`, is the same as the ratio of chord :g:`bt` to chord :g:`td`.
 
 Numerical Radii Derived from the *Almagest* (`Heiberg II, pp. 234–235`)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -61,9 +51,4 @@ Therefore the ratio of :math:`100^p 33' 28''` to :math:`65^p 29' 0''` is that of
 
 Since therefore :g:`ed <BD_ast>`, the semidiameter of the right circle, is exactly :math:`60^p` parts, :math:`92^p 8' 15''` of those parts measure line :g:`ez`, the semidiameter of the winter tropic, and :math:`39^p 4' 19''` measure the semidiameter of the summer tropic.
 
-From this it follows—since these semidiameters joined together make the entire diameter of the zodiac, and taken together they are :math:`131^p 12' 34''`—that
-
-.. folio:: heiberg_1907_opera_minora_vol2:0445
-   :page: p. 235
-
-the semidiameter of the zodiac consists of :math:`65^p 36' 17''`, and its center stands distant from the equinoctial center by :math:`26^p 31' 58''`.
+From this it follows—since these semidiameters joined together make the entire diameter of the zodiac, and taken together they are :math:`131^p 12' 34''`—that the semidiameter of the zodiac consists of :math:`65^p 36' 17''`, and its center stands distant from the equinoctial center by :math:`26^p 31' 58''`.

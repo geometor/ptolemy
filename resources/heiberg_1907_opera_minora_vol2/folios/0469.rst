@@ -1,0 +1,18 @@
+:folio: 0469
+:page: 259
+:book: planisphaerium
+:unit: prop_20
+:section: §20
+:title: Heiberg 1907, p. 259 (§20)
+:language: la
+:kind: body
+:status: transcribed
+
+equinoctialem et zodiacum diuidimus;
+sed si fuerit habitudine ad equinoctialem, diuidemus cum ipso pariter et equidistantes ei, si uero habitudine ad zodiacum,
+cum ipso etiam equidistantes ei. utrumlibet itaque fiat, positionem stellarum assignat; certissimum autem inter hec, ut utroque modo
+adequetur, quod fit in spera corporea; determinatis uidelicet eis, quorum inuentio propter circulum equinoctialem, hii, qui propter zodiacum
+adhibentur, ad exemplum fiant, quantum fieri potest, propinquum Egipto. nec est necesse omnia in planisperio exsequi, obseruatis tantum
+circulis transeuntibus gradus binos uel ternos aut etiam senos in positione scilicet mediocri; qui numeri comunes, trigenis
+uidelicet signorum gradibus atque XXIIII fere distantie gradibus, que inter equinoctialem et utrumque punctum tropicum,
+quousque incidant cum ipsis circulis tropicis et cum circulis meridianis signa distinguentibus.

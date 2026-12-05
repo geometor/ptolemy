@@ -1,0 +1,24 @@
+:folio: 0459
+:page: 249
+:book: planisphaerium
+:unit: prop_13
+:section: §13 / §14
+:title: Heiberg 1907, p. 249 (§13 / §14)
+:language: la
+:kind: body
+:status: transcribed
+
+subtraxerimus,
+relinquitur ortus piscium simul et aquarii graduum XLI cum punctis LVIII; unde portione piscium dempta relinquitur ortus aquarii in gradibus XXII punctis XLVI.
+quodsi predicte summe eos gradus XV cum suis punctis adiciamus, accrescet ortus leonis simul et uirginis graduum LXXIII cum punctis XXX.
+unde portione uirginis dempta relinquitur ortus leonis graduum XXXVII cum punctis II. constat autem, taurum equaliter oriri aquario sicque scorpionem leoni;
+nam geminos et capricornum in residuis temporis spatiis sui utrumque quadrantis, quoniam et cancer atque sagittarius in sui utrumque quadrantis temporis
+spatiis residuis oriuntur, que sunt geminorum quidem et capricorni gradus XXIX puncta XVII, cancri uero et sagittarii gradus XXXV puncta XV
+ex CCCLX equabilis circuli gradibus in IIII uidelicet climate Rhodos insule, quod medium habitabilium climatum exempli causa
+in spera corporea assumimus ceteris imitatione eius ad eundem modum constituendis.
+
+.. unit-break:: planisphaerium/prop_14
+
+Superior tractatus particula de circulis equidistantibus recto usque ad signorum ortum continet;
+huius series habet equidistantes zodiaco, quousque assignent loca stellarum fixarum, qua ratione ea contineat id, quod in horoscopio
+instrumento aranea uocatur. assumimus igitur ex descriptis circulis eum, qui extrinsecus ambiens omnes

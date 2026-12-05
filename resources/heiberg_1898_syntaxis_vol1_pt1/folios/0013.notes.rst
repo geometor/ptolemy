@@ -1,0 +1,6 @@
+Folio 0013 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Syntaxis Mathematica*, Vol. I, Pars I (Leipzig: B. G. Teubner, 1898).
+- **Printed Page / Classification**: ``3`` (``frontmatter``, IA leaf ``n12``).
+- **Assessment**: Printed Greek Table of Contents for Book I (Heiberg p. 3, signature ``1*``), listing Chapters ``αʹ`` through ``ιαʹ`` (Chapters ``ιβʹ``–``ιϛʹ`` conclude at the top of p. 4, folio ``0014``) with Heiberg's critical apparatus at foot.

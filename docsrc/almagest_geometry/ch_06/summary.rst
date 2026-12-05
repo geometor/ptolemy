@@ -1,8 +1,14 @@
+:layout: book
 :order: 6
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.6 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 6 · Summary
+:excerpt: Demonstrations from constant angular star sizes and universal horizon bisection that the earth has the ratio of a point to the sphere of the fixed stars.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0030
+:folios: heiberg_1898_syntaxis_vol1_pt1:0030, heiberg_1898_syntaxis_vol1_pt1:0031
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-06-summary:
 

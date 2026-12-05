@@ -1,8 +1,14 @@
+:layout: book
 :order: 16
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 16 (Summary)
+:breadcrumb_title: Summary
 :title: Section 16 · Summary
+:excerpt: Direct planar construction of a circle parallel to the zodiac in the planisphere from its intersections with the solstitial colure.
 :folio: heiberg_1907_opera_minora_vol2:0462
+:folios: heiberg_1907_opera_minora_vol2:0462, heiberg_1907_opera_minora_vol2:0463, heiberg_1907_opera_minora_vol2:0464
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-16-summary:
 

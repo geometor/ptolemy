@@ -1,0 +1,28 @@
+{
+  "folio": "0455",
+  "page": "245",
+  "leaf": 454,
+  "kind": "body",
+  "unit": "prop_11",
+  "source_url": "https://doi.org/10.1017/CBO9781139628648",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0455.g1.png",
+      "svg_file": "0455.g1.svg",
+      "svg": "0455.g1.svg",
+      "bbox": [
+        302,
+        621,
+        659,
+        726
+      ],
+      "white_point": 255,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Planisphaerium §11 Longest and Shortest Day Calculation (Folio 0455)",
+      "alt": "Planisphaerium §11 Longest and Shortest Day Calculation (Folio 0455)"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+:folio: 0463
+:page: 253
+:book: planisphaerium
+:unit: prop_16
+:section: §16
+:title: Heiberg 1907, p. 253 (§16)
+:language: la
+:kind: body
+:status: transcribed
+
+.. picture:: 0463.g1.svg
+   :alt: Planisphaerium §16 Circles Parallel to Zodiac (Folio 0463)
+
+apud circulum meridianum, cuius diametros :g:`bd`,
+quem ad quantitatem :g:`ce` describimus inter notas :g:`c`, :g:`y`, :g:`f`, quem per medium secabit circulus circa :g:`mn` descriptus
+per puncta :g:`y`, :g:`f` transiens et diuidet circulum :g:`cy` in duas medietates, sicut contingit in spera corporea.
+applicabunt igitur linee recte :g:`b` cum :g:`z` et :g:`b` cum :g:`q`; procedent et :g:`kl` atque :g:`dt` in directum,
+quousque concurrant ad punctum :g:`r`, quod postremo cum :g:`b` applicabit. quoniam igitur anguli duo :g:`bzd` et :g:`bhq`
+recti sunt, consequens est puncta :g:`b`, :g:`h`, :g:`z`, :g:`q` super circumferentiam circuli locata; unde angulum :g:`bqh` equalem
+esse necesse est angulo :g:`bzh`, qui equalis est angulo :g:`bdt`, quorum eedem bases; sic igitur angulus :g:`bqr` equalis est
+angulo :g:`bdr`, unde puncta :g:`b`, :g:`d`, :g:`r`, :g:`q` super circumferentiam circuli locata constans est. est igitur, quantum :g:`bh`
+in :g:`hd`, tantum :g:`rh` in :g:`hq` ducta. quantum uero :g:`bh` in :g:`hd`, tantum est, quod :g:`hl` ex se ipsa producit;
+est ergo, quantum :g:`hl` in se ipsam ducta,

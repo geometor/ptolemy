@@ -1,0 +1,6 @@
+Folio 0059 Notes
+================
+
+- **Edition**: J. L. Heiberg, *Claudii Ptolemaei Opera Astronomica Minora*, Vol. II (Leipzig: B. G. Teubner, 1907).
+- **Printed Page / Classification**: ``liii`` (``bound_with``, scan leaf ``n58``).
+- **Assessment**: Heiberg's Latin *Prolegomena* to Vol. II (p. LIII), critical manuscript survey outside the *Planisphaerium* Latin text.
