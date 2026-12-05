@@ -1,8 +1,14 @@
+:layout: book
 :order: 1
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 1 (Summary)
+:breadcrumb_title: Summary
 :title: Section 1 · Summary
+:excerpt: South-Pole stereographic projection of the celestial equator, concentric tropics, and the oblique ecliptic circle bisecting the equator at opposite points.
 :folio: heiberg_1907_opera_minora_vol2:0437
+:folios: heiberg_1907_opera_minora_vol2:0437, heiberg_1907_opera_minora_vol2:0438, heiberg_1907_opera_minora_vol2:0439, heiberg_1907_opera_minora_vol2:0440
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-01-summary:
 

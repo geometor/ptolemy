@@ -1,8 +1,14 @@
+:layout: book
 :order: 18
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 18 (Summary)
+:breadcrumb_title: Summary
 :title: Section 18 · Summary
+:excerpt: Analysis of zodiacal parallels intersecting the perpetually invisible circles about the South Celestial Pole, including Maslama's constructive method.
 :folio: heiberg_1907_opera_minora_vol2:0465
+:folios: heiberg_1907_opera_minora_vol2:0465, heiberg_1907_opera_minora_vol2:0466, heiberg_1907_opera_minora_vol2:0467
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-18-summary:
 

@@ -1,8 +1,14 @@
+:layout: book
 :order: 14
-:type: chapter
-:book: Syntaxis Mathematica (Almagest)
+:type: summary
+:book: Almagest (Book I)
+:canonical_id: I.14 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 14 · Summary
+:excerpt: Application of the spherical Menelaus theorem to compute solar declination arcs between the equator and ecliptic at 30 and 60 degrees of longitude.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0086
+:folios: heiberg_1898_syntaxis_vol1_pt1:0086, heiberg_1898_syntaxis_vol1_pt1:0087, heiberg_1898_syntaxis_vol1_pt1:0088, heiberg_1898_syntaxis_vol1_pt1:0089
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-14-summary:
 

@@ -1,8 +1,15 @@
+:layout: book
 :order: 9
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 9
+:breadcrumb_title: § 9
 :title: §9 · Ortus Signorum in Spera Recta: Secundum et Tertium Signum
+:excerpt: Planispheric computation of the right-sphere rising times of the second and third zodiacal signs, completing the symmetric quadrant ascensions.
 :folio: heiberg_1907_opera_minora_vol2:0450
+:folios: heiberg_1907_opera_minora_vol2:0450, heiberg_1907_opera_minora_vol2:0451
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-09-la:
 
@@ -16,18 +23,10 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0450
-      :page: p. 240
-
    Simili exemplo metiri licet et sequentium ortum, ut si ponamus arcum declivis circuli :g:`bk` arcum duorum signorum,
    quousque punctum :g:`k` notet principium aquarii punctumque :g:`l` caput sagittarii, quorum opposita per diametron :g:`n` quidem caput leonis,
    :g:`y` vero principium geminorum. ceteris itaque simili modo perductis remanebunt quidem :g:`kt` et :g:`te` eiusdem quantitatis, linea vero :g:`ke`
-   ac-
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0451
-      :page: p. 241
-
-   crescet, prout demonstratum est, semidiametron equidistantis circuli designati ad principium aquarii et sagittarii metiri partes quidem LXXXVI puncta XXIX secundas XLII.
+   accrescet, prout demonstratum est, semidiametron equidistantis circuli designati ad principium aquarii et sagittarii metiri partes quidem LXXXVI puncta XXIX secundas XLII.
 
    Si ergo differentia supra dicta, id est IIIDC, per eam lineam dividatur, colligetur augmentum linee :g:`kf` super lineam :g:`fe`;
    que sunt partes XLI puncta XXXVIII secunde XVIII. quod ubi subtractum fuerit de linea :g:`ke`, remanebunt partes XLIIII puncta LI secunde XXIIII,

@@ -1,18 +1,27 @@
+:layout: book
 :order: 11
 :type: chapter
+:language: el
 :book: Almagest (Book I)
+:canonical_id: I.11
+:breadcrumb_title: Ch. 11
 :title: ιαʹ. Κανόνιον τῶν ἐν κύκλῳ εὐθειῶν
+:excerpt: Complete 360-row sexagesimal Table of Chords subtending arcs from 0.5 to 180 degrees in half-degree steps with thirtieths for linear interpolation.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0058
+:folios: heiberg_1898_syntaxis_vol1_pt1:0058, heiberg_1898_syntaxis_vol1_pt1:0059, heiberg_1898_syntaxis_vol1_pt1:0060, heiberg_1898_syntaxis_vol1_pt1:0061, heiberg_1898_syntaxis_vol1_pt1:0062, heiberg_1898_syntaxis_vol1_pt1:0063, heiberg_1898_syntaxis_vol1_pt1:0064, heiberg_1898_syntaxis_vol1_pt1:0065, heiberg_1898_syntaxis_vol1_pt1:0066, heiberg_1898_syntaxis_vol1_pt1:0067, heiberg_1898_syntaxis_vol1_pt1:0068, heiberg_1898_syntaxis_vol1_pt1:0069, heiberg_1898_syntaxis_vol1_pt1:0070, heiberg_1898_syntaxis_vol1_pt1:0071, heiberg_1898_syntaxis_vol1_pt1:0072, heiberg_1898_syntaxis_vol1_pt1:0073
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-11-el:
 
 ιαʹ. Κανόνιον τῶν ἐν κύκλῳ εὐθειῶν
-===================================
+==================================
+
+*ΚΛΑΥΔΙΟΥ ΠΤΟΛΕΜΑΙΟΥ ΜΑΘΗΜΑΤΙΚΗΣ ΣΥΝΤΑΞΕΩΣ ΒΙΒΛΙΟΝ ΠΡΩΤΟΝ*
+----------------------------------------------------------
+
+Ed. :person:`J. L. Heiberg <heiberg>` (*Syntaxis Mathematica*, Pars I, Leipzig: B. G. Teubner, 1898, pp. 48–63).
 
 .. container:: greek-text
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0058
-      :page: p. 48
 
    .. list-table::
       :header-rows: 1
@@ -219,9 +228,6 @@
         - β
         - κη
 
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0059
-      :page: p. 49
-
    .. list-table::
       :header-rows: 1
       :widths: 14 14 12 12 12 12 12 12
@@ -402,9 +408,6 @@
         - α
         - α
         - λϛ
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0060
-      :page: p. 50
 
    .. list-table::
       :header-rows: 1
@@ -611,9 +614,6 @@
         - νθ
         - νζ
 
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0061
-      :page: p. 51
-
    .. list-table::
       :header-rows: 1
       :widths: 14 14 12 12 12 12 12 12
@@ -794,9 +794,6 @@
         - ο
         - νη
         - ο
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0062
-      :page: p. 52
 
    .. list-table::
       :header-rows: 1
@@ -1003,9 +1000,6 @@
         - νε
         - θ
 
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0063
-      :page: p. 53
-
    .. list-table::
       :header-rows: 1
       :widths: 14 14 12 12 12 12 12 12
@@ -1186,9 +1180,6 @@
         - ο
         - νβ
         - ι
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0064
-      :page: p. 54
 
    .. list-table::
       :header-rows: 1
@@ -1395,9 +1386,6 @@
         - μη
         - ιγ
 
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0065
-      :page: p. 55
-
    .. list-table::
       :header-rows: 1
       :widths: 14 14 12 12 12 12 12 12
@@ -1578,9 +1566,6 @@
         - ο
         - μδ
         - κ
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0066
-      :page: p. 56
 
    .. list-table::
       :header-rows: 1
@@ -1787,9 +1772,6 @@
         - λθ
         - κϛ
 
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0067
-      :page: p. 57
-
    .. list-table::
       :header-rows: 1
       :widths: 14 14 12 12 12 12 12 12
@@ -1970,9 +1952,6 @@
         - ο
         - λδ
         - μη
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0068
-      :page: p. 58
 
    .. list-table::
       :header-rows: 1
@@ -2179,9 +2158,6 @@
         - κθ
         - η
 
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0069
-      :page: p. 59
-
    .. list-table::
       :header-rows: 1
       :widths: 14 14 12 12 12 12 12 12
@@ -2362,9 +2338,6 @@
         - ο
         - κγ
         - νε
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0070
-      :page: p. 60
 
    .. list-table::
       :header-rows: 1
@@ -2571,9 +2544,6 @@
         - ιζ
         - μγ
 
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0071
-      :page: p. 61
-
    .. list-table::
       :header-rows: 1
       :widths: 14 14 12 12 12 12 12 12
@@ -2754,9 +2724,6 @@
         - ο
         - ιβ
         - ζ
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0072
-      :page: p. 62
 
    .. list-table::
       :header-rows: 1
@@ -2962,9 +2929,6 @@
         - ο
         - ε
         - λζ
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0073
-      :page: p. 63
 
    .. list-table::
       :header-rows: 1

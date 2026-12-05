@@ -1,8 +1,14 @@
+:layout: book
 :order: 14
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 14 (Summary)
+:breadcrumb_title: Summary
 :title: Section 14 · Summary
+:excerpt: Stereographic construction of circles parallel to the ecliptic and their structural role in plotting fixed stars upon the astrolabe rete.
 :folio: heiberg_1907_opera_minora_vol2:0459
+:folios: heiberg_1907_opera_minora_vol2:0459, heiberg_1907_opera_minora_vol2:0460, heiberg_1907_opera_minora_vol2:0461
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-14-summary:
 

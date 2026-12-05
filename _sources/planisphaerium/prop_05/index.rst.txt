@@ -1,8 +1,14 @@
+:layout: book
 :order: 5
 :type: section
 :book: Planisphaerium
+:canonical_id: § 5
+:breadcrumb_title: § 5
 :title: Section 5 · Parallel Circles at 30° from the Tropics
+:excerpt: Computation of the stereographic radii for parallel circles at 30 degrees on either side of the solstices using the Almagest declination tables.
 :folio: heiberg_1907_opera_minora_vol2:0445
+:folios: heiberg_1907_opera_minora_vol2:0445
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-05-en:
 
@@ -13,9 +19,6 @@ Section 5 · Parallel Circles at 30° from the Tropics
 ----------------------------------------------------------------------------------
 
 .. picture:: /_static/figures/fig09_planisphaerium_stereographic_astrolabe.svg
-
-.. folio:: heiberg_1907_opera_minora_vol2:0445
-   :page: p. 235
 
 Next we set each of the arcs :g:`gh` and :g:`gt` to :math:`20^\circ 30' 9''`, which is the distance between the equinoctial circle and the parallels thirty degrees along the zodiac below the tropic points. Then arc :g:`bt` will be :math:`110^\circ 30' 9''`, the chord of which is :math:`98^p 35' 59''`, while arc :g:`bh` will be :math:`69^\circ 29' 51''`,
 the chord of which is :math:`68^p 23' 51''`.

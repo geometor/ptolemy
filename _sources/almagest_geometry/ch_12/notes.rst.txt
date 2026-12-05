@@ -1,8 +1,14 @@
+:layout: book
 :order: 12
-:type: chapter
-:book: Syntaxis Mathematica (Almagest)
+:type: notes
+:book: Almagest (Book I)
+:canonical_id: I.12 (Notes)
+:breadcrumb_title: Notes
 :title: Chapter 12 · Notes
+:excerpt: Instrumental measurement of the arc between the summer and winter tropics via the meridian armillary and plinth, establishing the obliquity ratio 11/83 of the meridian circle.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0074
+:folios: heiberg_1898_syntaxis_vol1_pt1:0074, heiberg_1898_syntaxis_vol1_pt1:0075, heiberg_1898_syntaxis_vol1_pt1:0076, heiberg_1898_syntaxis_vol1_pt1:0077, heiberg_1898_syntaxis_vol1_pt1:0078
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-12-notes:
 
@@ -26,3 +32,7 @@ Historical & Observational Analysis
 
 3. **Instrumental Heritage**:
    The vertical meridian quadrant plinth described by Ptolemy became the archetype of Islamic observatory mural quadrants (such as those constructed by al-Khujandī at Rayy and Ulugh Beg at Samarkand) and Tycho Brahe's famous mural quadrant at Uraniborg.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0074``–``0078`` (pp. 64–68) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ptolemy/tree/main/resources/heiberg_1898_syntaxis_vol1_pt1/folios>`_ · `Edit this unit <https://github.com/geometor/ptolemy/tree/main/docsrc/almagest_geometry/ch_12>`_.

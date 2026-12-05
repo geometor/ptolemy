@@ -1,8 +1,14 @@
+:layout: book
 :order: 5
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 5 (Summary)
+:breadcrumb_title: Summary
 :title: Section 5 · Summary
+:excerpt: Computation of the stereographic radii for parallel circles at 30 degrees on either side of the solstices using the Almagest declination tables.
 :folio: heiberg_1907_opera_minora_vol2:0445
+:folios: heiberg_1907_opera_minora_vol2:0445
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-05-summary:
 

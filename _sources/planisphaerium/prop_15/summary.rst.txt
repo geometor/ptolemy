@@ -1,8 +1,14 @@
+:layout: book
 :order: 15
-:type: section
+:type: summary
 :book: Planisphaerium
+:canonical_id: § 15 (Summary)
+:breadcrumb_title: Summary
 :title: Section 15 · Summary
+:excerpt: Determination of the projected pole of the zodiac and the great circles passing through the ecliptic poles orthogonal to both equator and ecliptic.
 :folio: heiberg_1907_opera_minora_vol2:0461
+:folios: heiberg_1907_opera_minora_vol2:0461, heiberg_1907_opera_minora_vol2:0462
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-15-summary:
 

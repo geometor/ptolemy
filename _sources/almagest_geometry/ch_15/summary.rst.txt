@@ -1,8 +1,14 @@
+:layout: book
 :order: 15
-:type: chapter
-:book: Syntaxis Mathematica (Almagest)
+:type: summary
+:book: Almagest (Book I)
+:canonical_id: I.15 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 15 · Summary
+:excerpt: Complete 90-degree Table of Obliquity tabulating meridian declination arcs corresponding to every integer degree of ecliptic longitude.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0090
+:folios: heiberg_1898_syntaxis_vol1_pt1:0090, heiberg_1898_syntaxis_vol1_pt1:0091
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-15-summary:
 

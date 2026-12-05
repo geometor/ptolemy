@@ -1,8 +1,15 @@
+:layout: book
 :order: 15
 :type: chapter
-:book: Syntaxis Mathematica (Almagest)
+:language: el
+:book: Almagest (Book I)
+:canonical_id: I.15
+:breadcrumb_title: Ch. 15
 :title: Κεφάλαιον ιεʹ · Κανόνιον λοξώσεως
+:excerpt: Complete 90-degree Table of Obliquity tabulating meridian declination arcs corresponding to every integer degree of ecliptic longitude.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0090
+:folios: heiberg_1898_syntaxis_vol1_pt1:0090, heiberg_1898_syntaxis_vol1_pt1:0091
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-15-el:
 
@@ -15,9 +22,6 @@
 Ed. :person:`J. L. Heiberg <heiberg>` (*Syntaxis Mathematica*, Pars I, Leipzig: B. G. Teubner, 1898, pp. 80–81).
 
 .. container:: greek-text
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0090
-      :page: p. 80
 
    ιεʹ. Κανόνιον λοξώσεως.
 
@@ -201,9 +205,6 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Syntaxis Mathematica*, Pars I, Leipzig: 
         - κα
         - μα
         - ο
-
-   .. folio:: heiberg_1898_syntaxis_vol1_pt1:0091
-      :page: p. 81
 
    .. list-table:: Περιφέρειαι τοῦ διὰ μέσων καὶ μεσημβρινοῦ (κβʹ–μεʹ · ξζʹ–ϟʹ)
       :header-rows: 1

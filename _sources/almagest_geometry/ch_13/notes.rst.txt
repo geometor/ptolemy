@@ -1,8 +1,14 @@
+:layout: book
 :order: 13
-:type: chapter
+:type: notes
 :book: Almagest (Book I)
+:canonical_id: I.13 (Notes)
+:breadcrumb_title: Notes
 :title: Chapter 13 · Notes
+:excerpt: Foundational planar and spherical lemmas of Menelaus's sector theorem (kata synthesin and kata diairesin) governing intersecting great circles on the sphere.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0078
+:folios: heiberg_1898_syntaxis_vol1_pt1:0078, heiberg_1898_syntaxis_vol1_pt1:0079, heiberg_1898_syntaxis_vol1_pt1:0080, heiberg_1898_syntaxis_vol1_pt1:0081, heiberg_1898_syntaxis_vol1_pt1:0082, heiberg_1898_syntaxis_vol1_pt1:0083, heiberg_1898_syntaxis_vol1_pt1:0084, heiberg_1898_syntaxis_vol1_pt1:0085, heiberg_1898_syntaxis_vol1_pt1:0086
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-13-notes:
 
@@ -30,3 +36,7 @@ In Ptolemy's proof on page 75 of Heiberg, rather than working intrinsically on t
 Under central (gnomonic) projection from :math:`H`, **every great circle on the sphere is the intersection of a central plane with the sphere**, and therefore projects onto the plane :math:`\Pi(A,\Gamma,\Delta)` as a **straight line** (:just:`Eucl. XI.3 <XI.3>`). Thus the great-circle transversal :math:`B\text{–}Z\text{–}E` becomes the straight planar Menelaus line :math:`\Lambda\text{–}K\text{–}\Theta`.
 
 In :func:`geometor.ptolemy.menelaus_sphaerica.verify_spherical_menelaus`, we instantiate six exact rational points on the 3D sphere :math:`X^2 + Y^2 + Z^2 = 9`, compute the exact 3D line-plane intersections :math:`\Theta, K, \Lambda \in \mathbb{Q}^3`, verify :math:`\Theta - \Lambda \parallel K - \Lambda`, and confirm exact equality of squared double-arc chord ratios (:math:`1089/625 = 1089/625`).
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0078``–``0086`` (pp. 68–76) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ptolemy/tree/main/resources/heiberg_1898_syntaxis_vol1_pt1/folios>`_ · `Edit this unit <https://github.com/geometor/ptolemy/tree/main/docsrc/almagest_geometry/ch_13>`_.

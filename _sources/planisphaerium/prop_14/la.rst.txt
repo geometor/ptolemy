@@ -1,8 +1,15 @@
+:layout: book
 :order: 14
 :type: section
+:language: la
 :book: Planisphaerium
+:canonical_id: § 14
+:breadcrumb_title: § 14
 :title: §14 · Equidistantes Zodiaco et Aranea
+:excerpt: Stereographic construction of circles parallel to the ecliptic and their structural role in plotting fixed stars upon the astrolabe rete.
 :folio: heiberg_1907_opera_minora_vol2:0459
+:folios: heiberg_1907_opera_minora_vol2:0459, heiberg_1907_opera_minora_vol2:0460, heiberg_1907_opera_minora_vol2:0461
+:tracks: English: index | Latin (1907): la | Summary: summary | Notes: notes
 
 .. _planisphaerium-prop-14-la:
 
@@ -16,23 +23,9 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
 
 .. container:: latin-text
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0459
-      :page: p. 249
-
    Superior tractatus particula de circulis equidistantibus recto usque ad signorum ortum continet;
    huius series habet equidistantes zodiaco, quousque assignent loca stellarum fixarum, qua ratione ea contineat id, quod in horoscopio
-   instrumento aranea uocatur. assumimus igitur ex descriptis circulis eum, qui extrinsecus ambiens omnes
-
-   .. folio:: heiberg_1907_opera_minora_vol2:0460
-      :page: p. 250
-
-   .. picture:: 0460.g1.png
-      :alt: Folio 0460 diagram (archival scan)
-
-   .. picture:: 0460.g1.svg
-      :alt: Folio 0460 diagram (interactive vector)
-
-   alios infra se continet,
+   instrumento aranea uocatur. assumimus igitur ex descriptis circulis eum, qui extrinsecus ambiens omnes alios infra se continet,
    eumque describimus notis :g:`a`, :g:`b`, :g:`g`, :g:`d` circa centrum :g:`e` loco circulorum meridianorum; cuius diametra ortogonaliter se inuicem
    secantia :g:`ag` et :g:`bd`. quo facto resecamus a puncto :g:`d` arcum :g:`dz`, cuius quantitas ad mensuram distantie
    a circulo equinoctiali circuli equidistantis ei descripti ex parte poli australis in spera corporea; producimus deinde lineam
@@ -43,14 +36,11 @@ Ed. :person:`J. L. Heiberg <heiberg>` (*Claudii Ptolemaei Opera Astronomica Mino
    quod ut plane constet, applicabit :g:`g` cum :g:`m` secans circulum :g:`clm` ad punctum :g:`n`, eritque arcus :g:`mn` similis
    arcui :g:`dz`, sicque arcus :g:`gz` reliquus de quadrante sui circuli est similis arcui :g:`ln` remanenti de quarta circuli;
 
-   .. folio:: heiberg_1907_opera_minora_vol2:0461
-      :page: p. 251
-
-   .. picture:: 0461.g1.png
-      :alt: Folio 0461 diagram (archival scan)
+   .. picture:: 0460.g1.svg
+      :alt: Planisphaerium §14 Southern Parallel Circles (Folio 0460)
 
    .. picture:: 0461.g1.svg
-      :alt: Folio 0461 diagram (interactive vector)
+      :alt: Planisphaerium §14–15 Zodiac and Equinoctial (Folio 0461)
 
    quod ita plane sumi potest.
    est enim, quanta :g:`de` ad lineam :g:`eg`, tanta :g:`dt` ad lineam :g:`tk`. est autem :g:`de` equalis :g:`eg`; est igitur

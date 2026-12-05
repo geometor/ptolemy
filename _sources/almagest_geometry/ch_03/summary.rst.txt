@@ -1,8 +1,14 @@
+:layout: book
 :order: 3
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.3 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 3 · Summary
+:excerpt: Observational and geometrical demonstrations that the heavens move as a rotating sphere, from circumpolar stars, sundials, and the isoperimetric perfection of the sphere.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0020
+:folios: heiberg_1898_syntaxis_vol1_pt1:0020, heiberg_1898_syntaxis_vol1_pt1:0021, heiberg_1898_syntaxis_vol1_pt1:0022, heiberg_1898_syntaxis_vol1_pt1:0023, heiberg_1898_syntaxis_vol1_pt1:0024
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-03-summary:
 

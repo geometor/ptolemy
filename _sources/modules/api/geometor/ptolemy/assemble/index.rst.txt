@@ -1,0 +1,199 @@
+geometor.ptolemy.assemble
+=========================
+
+.. py:module:: geometor.ptolemy.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for GEOMETOR Ptolemy.
+
+   Compiles 100% of both multi-track Book Codices directly from vetted archival
+   folio sources under ``resources/`` on every ``publish assemble`` invocation:
+
+   1. **The Almagest (Book I, Chs. 1–16)** — ``resources/heiberg_1898_syntaxis_vol1_pt1/``
+      (562 scans, 82 body + 4 frontmatter folios, 16 calibrated diagrams) ->
+      ``docsrc/almagest_geometry/``.
+   2. **Planisphere (Sections 1–20)** — ``resources/heiberg_1907_opera_minora_vol2/``
+      (492 scans, 33 body + 3 frontmatter folios, 15 calibrated diagrams) ->
+      ``docsrc/planisphaerium/``.
+
+   Usage::
+
+       python -m geometor.ptolemy.assemble --check
+       python -m geometor.ptolemy.assemble
+       python -m geometor.ptolemy.assemble --edition heiberg_1898_syntaxis_vol1_pt1
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.ptolemy.assemble.EDITIONS
+   geometor.ptolemy.assemble.assemble_book
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   geometor.ptolemy.assemble.EditionConfig
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.ptolemy.assemble.default_repo_root
+   geometor.ptolemy.assemble.slice_folio_for_unit
+   geometor.ptolemy.assemble.compile_unit_original_body
+   geometor.ptolemy.assemble.assemble_edition
+   geometor.ptolemy.assemble.assemble_all
+   geometor.ptolemy.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:class:: EditionConfig
+
+   Declarative assembly metadata for one Ptolemy archival witness edition.
+
+
+   .. py:attribute:: edition_slug
+      :type:  str
+
+
+   .. py:attribute:: book_docsrc
+      :type:  str
+
+
+   .. py:attribute:: book_name
+      :type:  str
+
+
+   .. py:attribute:: lang_code
+      :type:  str
+
+
+   .. py:attribute:: lang_label
+      :type:  str
+
+
+   .. py:attribute:: title_doc
+      :type:  str
+
+
+   .. py:attribute:: unit_type
+      :type:  str
+
+
+   .. py:attribute:: rst_class
+      :type:  str
+
+
+   .. py:attribute:: book_heading_sub
+      :type:  str
+
+
+   .. py:attribute:: source_citation_tpl
+      :type:  str
+
+
+   .. py:attribute:: root_tracks
+      :type:  str
+
+
+   .. py:attribute:: unit_tracks
+      :type:  str
+
+
+   .. py:attribute:: summary_title
+      :type:  str
+
+
+   .. py:attribute:: summary_canonical_id
+      :type:  str
+
+
+   .. py:attribute:: summary_anchors
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: summary_excerpt
+      :type:  str
+
+
+   .. py:attribute:: first_folio
+      :type:  str
+
+
+.. py:data:: EDITIONS
+   :type:  dict[str, EditionConfig]
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/ptolemy`` repository.
+
+
+.. py:function:: slice_folio_for_unit(folio_text: str, target_unit_id: str, *, book_docsrc: str) -> list[str]
+
+   Extract the exact RST lines belonging to ``target_unit_id`` from a folio file.
+
+   Shared boundary folios declare ``.. unit-break:: <book>/<slug>`` between units;
+   lines before the first ``.. unit-break::`` belong to the folio's ``:unit:`` header.
+
+   :param folio_text: Raw contents of ``folios/<NNNN>.rst``.
+   :param target_unit_id: Canonical unit identifier (e.g. ``almagest_geometry/ch_02``).
+   :param book_docsrc: Book docsrc directory name used to qualify bare ``:unit:`` slugs.
+
+   :returns: List of RST lines belonging to ``target_unit_id``.
+
+
+.. py:function:: compile_unit_original_body(unit: dict[str, Any], folios_dir: pathlib.Path, cfg: EditionConfig) -> tuple[str, list[str]]
+
+   Compile de-paginated Greek or Latin body for one unit from ``folios/<NNNN>.rst``.
+
+   :param unit: Unit metadata dictionary from ``structure_map.json["units"]``.
+   :param folios_dir: Path to ``resources/<edition>/folios/``.
+   :param cfg: Edition configuration.
+
+   :returns: Tuple ``(compiled_rst_body, referenced_local_svgs)`` where ``compiled_rst_body``
+             is clean unindented RST and ``referenced_local_svgs`` lists co-located
+             ``<NNNN>.g<k>.svg`` filenames used by this unit.
+
+
+.. py:function:: assemble_edition(edition_slug: str, repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Deterministically compile one Ptolemy Book Codex from its archival folio layer.
+
+   :param edition_slug: Edition key in ``EDITIONS`` (``heiberg_1898_syntaxis_vol1_pt1``
+                        or ``heiberg_1907_opera_minora_vol2``).
+   :param repo_root: Repository root override (defaults to detected ``geometor/ptolemy``).
+   :param write: Write compiled files to ``docsrc/`` when True.
+   :param check: Dry-run verification mode (forces ``write=False`` and fails if diffs exist).
+
+   :returns: JSON-serializable assembly report dictionary compatible with ``publish assemble``.
+
+
+.. py:data:: assemble_book
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble every Ptolemy Book Codex registered in ``EDITIONS``.
+
+   :param repo_root: Repository root override.
+   :param write: Write compiled files when True.
+   :param check: Dry-run diff check mode.
+
+   :returns: Combined report covering all registered editions.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.ptolemy.assemble``.
+
+

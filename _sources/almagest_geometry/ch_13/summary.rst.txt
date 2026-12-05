@@ -1,8 +1,14 @@
+:layout: book
 :order: 13
-:type: chapter
+:type: summary
 :book: Almagest (Book I)
+:canonical_id: I.13 (Summary)
+:breadcrumb_title: Summary
 :title: Chapter 13 · Summary
+:excerpt: Foundational planar and spherical lemmas of Menelaus's sector theorem (kata synthesin and kata diairesin) governing intersecting great circles on the sphere.
 :folio: heiberg_1898_syntaxis_vol1_pt1:0078
+:folios: heiberg_1898_syntaxis_vol1_pt1:0078, heiberg_1898_syntaxis_vol1_pt1:0079, heiberg_1898_syntaxis_vol1_pt1:0080, heiberg_1898_syntaxis_vol1_pt1:0081, heiberg_1898_syntaxis_vol1_pt1:0082, heiberg_1898_syntaxis_vol1_pt1:0083, heiberg_1898_syntaxis_vol1_pt1:0084, heiberg_1898_syntaxis_vol1_pt1:0085, heiberg_1898_syntaxis_vol1_pt1:0086
+:tracks: English: index | Greek (1898): el | Summary: summary | Notes: notes
 
 .. _almagest-ch-13-summary:
 

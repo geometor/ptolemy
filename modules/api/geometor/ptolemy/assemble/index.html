@@ -1,0 +1,443 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>geometor.ptolemy.assemble — Claudius Ptolemy • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/ptolemy/modules/api/geometor/ptolemy/assemble/" />
+  <meta name="description" content="Deterministic source-first Book Codex assembler for GEOMETOR Ptolemy." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="geometor.ptolemy.assemble — Claudius Ptolemy • GEOMETOR" />
+  <meta property="og:description" content="Deterministic source-first Book Codex assembler for GEOMETOR Ptolemy." />
+  <meta property="og:url" content="https://geometor.github.io/ptolemy/modules/api/geometor/ptolemy/assemble/" />
+  <meta property="og:image" content="https://geometor.github.io/ptolemy/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Claudius Ptolemy — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="geometor.ptolemy.assemble — Claudius Ptolemy • GEOMETOR" />
+  <meta name="twitter:description" content="Deterministic source-first Book Codex assembler for GEOMETOR Ptolemy." />
+  <meta name="twitter:image" content="https://geometor.github.io/ptolemy/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="Claudius Ptolemy — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/ptolemy_greek.css?v=de4239ee" />
+  <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../index.html" title="Home">
+        <img src="../../../../../_static/logo.png" class="logo" alt="GEOMETOR ptolemy"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">ptolemy</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../almagest_geometry/index.html"  >The Almagest</a>
+        </li>
+        <li>
+          <a href="../../../../../planisphaerium/index.html"  >Planisphere</a>
+        </li>
+        <li>
+          <a href="../../../../../almagest_geometry/people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../almagest_geometry/concordance.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../../../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../../../../almagest_geometry/glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../../../../about/index.html"  >About</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">geometor.ptolemy.assemble</span>
+          </nav>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-geometor.ptolemy.assemble">
+        <span id="geometor-ptolemy-assemble"></span><h1>geometor.ptolemy.assemble<a class="headerlink" href="#module-geometor.ptolemy.assemble" title="Link to this heading">¶</a></h1>
+        <p>Deterministic source-first Book Codex assembler for GEOMETOR Ptolemy.</p>
+        <p>Compiles 100% of both multi-track Book Codices directly from vetted archival
+        folio sources under <code class="docutils literal notranslate"><span class="pre">resources/</span></code> on every <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> invocation:</p>
+        <ol class="arabic simple">
+        <li><p><strong>The Almagest (Book I, Chs. 1–16)</strong> — <code class="docutils literal notranslate"><span class="pre">resources/heiberg_1898_syntaxis_vol1_pt1/</span></code>
+        (562 scans, 82 body + 4 frontmatter folios, 16 calibrated diagrams) -&gt;
+        <code class="docutils literal notranslate"><span class="pre">docsrc/almagest_geometry/</span></code>.</p></li>
+        <li><p><strong>Planisphere (Sections 1–20)</strong> — <code class="docutils literal notranslate"><span class="pre">resources/heiberg_1907_opera_minora_vol2/</span></code>
+        (492 scans, 33 body + 3 frontmatter folios, 15 calibrated diagrams) -&gt;
+        <code class="docutils literal notranslate"><span class="pre">docsrc/planisphaerium/</span></code>.</p></li>
+        </ol>
+        <p>Usage:</p>
+        <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">ptolemy</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">check</span>
+        <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">ptolemy</span><span class="o">.</span><span class="n">assemble</span>
+        <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">ptolemy</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">edition</span> <span class="n">heiberg_1898_syntaxis_vol1_pt1</span>
+        </pre></div>
+        </div>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.EDITIONS" title="geometor.ptolemy.assemble.EDITIONS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EDITIONS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.assemble_book" title="geometor.ptolemy.assemble.assemble_book"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_book</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="classes">
+        <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.EditionConfig" title="geometor.ptolemy.assemble.EditionConfig"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EditionConfig</span></code></a></p></td>
+        <td><p>Declarative assembly metadata for one Ptolemy archival witness edition.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.default_repo_root" title="geometor.ptolemy.assemble.default_repo_root"><code class="xref py py-obj docutils literal notranslate"><span class="pre">default_repo_root</span></code></a>() → pathlib.Path</p></td>
+        <td><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/ptolemy</span></code> repository.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.slice_folio_for_unit" title="geometor.ptolemy.assemble.slice_folio_for_unit"><code class="xref py py-obj docutils literal notranslate"><span class="pre">slice_folio_for_unit</span></code></a>(folio_text, target_unit_id, *, ...) → list[str]</p></td>
+        <td><p>Extract the exact RST lines belonging to <code class="docutils literal notranslate"><span class="pre">target_unit_id</span></code> from a folio file.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.compile_unit_original_body" title="geometor.ptolemy.assemble.compile_unit_original_body"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compile_unit_original_body</span></code></a>(unit, folios_dir, cfg) → tuple[str, list[str]]</p></td>
+        <td><p>Compile de-paginated Greek or Latin body for one unit from <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.assemble_edition" title="geometor.ptolemy.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>(edition_slug[, repo_root, write, check]) → dict[str, Any]</p></td>
+        <td><p>Deterministically compile one Ptolemy Book Codex from its archival folio layer.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.assemble_all" title="geometor.ptolemy.assemble.assemble_all"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_all</span></code></a>([repo_root, write, check]) → dict[str, Any]</p></td>
+        <td><p>Assemble every Ptolemy Book Codex registered in <code class="docutils literal notranslate"><span class="pre">EDITIONS</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ptolemy.assemble.main" title="geometor.ptolemy.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
+        <td><p>CLI entrypoint for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.ptolemy.assemble</span></code>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="module-contents">
+        <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py class">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">EditionConfig</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig" title="Link to this definition">¶</a></dt>
+        <dd><p>Declarative assembly metadata for one Ptolemy archival witness edition.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.edition_slug">
+        <span class="sig-name descname"><span class="pre">edition_slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.edition_slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.book_docsrc">
+        <span class="sig-name descname"><span class="pre">book_docsrc</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.book_docsrc" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.book_name">
+        <span class="sig-name descname"><span class="pre">book_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.book_name" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.lang_code">
+        <span class="sig-name descname"><span class="pre">lang_code</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.lang_code" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.lang_label">
+        <span class="sig-name descname"><span class="pre">lang_label</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.lang_label" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.title_doc">
+        <span class="sig-name descname"><span class="pre">title_doc</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.title_doc" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.unit_type">
+        <span class="sig-name descname"><span class="pre">unit_type</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.unit_type" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.rst_class">
+        <span class="sig-name descname"><span class="pre">rst_class</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.rst_class" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.book_heading_sub">
+        <span class="sig-name descname"><span class="pre">book_heading_sub</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.book_heading_sub" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.source_citation_tpl">
+        <span class="sig-name descname"><span class="pre">source_citation_tpl</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.source_citation_tpl" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.root_tracks">
+        <span class="sig-name descname"><span class="pre">root_tracks</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.root_tracks" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.unit_tracks">
+        <span class="sig-name descname"><span class="pre">unit_tracks</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.unit_tracks" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.summary_title">
+        <span class="sig-name descname"><span class="pre">summary_title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.summary_title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.summary_canonical_id">
+        <span class="sig-name descname"><span class="pre">summary_canonical_id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.summary_canonical_id" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.summary_anchors">
+        <span class="sig-name descname"><span class="pre">summary_anchors</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.summary_anchors" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.summary_excerpt">
+        <span class="sig-name descname"><span class="pre">summary_excerpt</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.summary_excerpt" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EditionConfig.first_folio">
+        <span class="sig-name descname"><span class="pre">first_folio</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EditionConfig.first_folio" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.EDITIONS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">EDITIONS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#geometor.ptolemy.assemble.EditionConfig" title="geometor.ptolemy.assemble.EditionConfig"><span class="pre">EditionConfig</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#geometor.ptolemy.assemble.EDITIONS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.default_repo_root">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">default_repo_root</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#geometor.ptolemy.assemble.default_repo_root" title="Link to this definition">¶</a></dt>
+        <dd><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/ptolemy</span></code> repository.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.slice_folio_for_unit">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">slice_folio_for_unit</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">folio_text</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">target_unit_id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">book_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ptolemy.assemble.slice_folio_for_unit" title="Link to this definition">¶</a></dt>
+        <dd><p>Extract the exact RST lines belonging to <code class="docutils literal notranslate"><span class="pre">target_unit_id</span></code> from a folio file.</p>
+        <p>Shared boundary folios declare <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">unit-break::</span> <span class="pre">&lt;book&gt;/&lt;slug&gt;</span></code> between units;
+        lines before the first <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">unit-break::</span></code> belong to the folio’s <code class="docutils literal notranslate"><span class="pre">:unit:</span></code> header.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>folio_text</strong> – Raw contents of <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code>.</p></li>
+        <li><p><strong>target_unit_id</strong> – Canonical unit identifier (e.g. <code class="docutils literal notranslate"><span class="pre">almagest_geometry/ch_02</span></code>).</p></li>
+        <li><p><strong>book_docsrc</strong> – Book docsrc directory name used to qualify bare <code class="docutils literal notranslate"><span class="pre">:unit:</span></code> slugs.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>List of RST lines belonging to <code class="docutils literal notranslate"><span class="pre">target_unit_id</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.compile_unit_original_body">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">compile_unit_original_body</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cfg</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#geometor.ptolemy.assemble.EditionConfig" title="geometor.ptolemy.assemble.EditionConfig"><span class="pre">EditionConfig</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ptolemy.assemble.compile_unit_original_body" title="Link to this definition">¶</a></dt>
+        <dd><p>Compile de-paginated Greek or Latin body for one unit from <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>unit</strong> – Unit metadata dictionary from <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;units&quot;]</span></code>.</p></li>
+        <li><p><strong>folios_dir</strong> – Path to <code class="docutils literal notranslate"><span class="pre">resources/&lt;edition&gt;/folios/</span></code>.</p></li>
+        <li><p><strong>cfg</strong> – Edition configuration.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Tuple <code class="docutils literal notranslate"><span class="pre">(compiled_rst_body,</span> <span class="pre">referenced_local_svgs)</span></code> where <code class="docutils literal notranslate"><span class="pre">compiled_rst_body</span></code>
+        is clean unindented RST and <code class="docutils literal notranslate"><span class="pre">referenced_local_svgs</span></code> lists co-located
+        <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.g&lt;k&gt;.svg</span></code> filenames used by this unit.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.assemble_edition">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">edition_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ptolemy.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
+        <dd><p>Deterministically compile one Ptolemy Book Codex from its archival folio layer.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>edition_slug</strong> – Edition key in <code class="docutils literal notranslate"><span class="pre">EDITIONS</span></code> (<code class="docutils literal notranslate"><span class="pre">heiberg_1898_syntaxis_vol1_pt1</span></code>
+        or <code class="docutils literal notranslate"><span class="pre">heiberg_1907_opera_minora_vol2</span></code>).</p></li>
+        <li><p><strong>repo_root</strong> – Repository root override (defaults to detected <code class="docutils literal notranslate"><span class="pre">geometor/ptolemy</span></code>).</p></li>
+        <li><p><strong>write</strong> – Write compiled files to <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> when True.</p></li>
+        <li><p><strong>check</strong> – Dry-run verification mode (forces <code class="docutils literal notranslate"><span class="pre">write=False</span></code> and fails if diffs exist).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>JSON-serializable assembly report dictionary compatible with <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.assemble_book">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_book</span></span><a class="headerlink" href="#geometor.ptolemy.assemble.assemble_book" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.assemble_all">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_all</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ptolemy.assemble.assemble_all" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble every Ptolemy Book Codex registered in <code class="docutils literal notranslate"><span class="pre">EDITIONS</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>repo_root</strong> – Repository root override.</p></li>
+        <li><p><strong>write</strong> – Write compiled files when True.</p></li>
+        <li><p><strong>check</strong> – Dry-run diff check mode.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Combined report covering all registered editions.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ptolemy.assemble.main">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ptolemy.assemble.</span></span><span class="sig-name descname"><span class="pre">main</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argv</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#geometor.ptolemy.assemble.main" title="Link to this definition">¶</a></dt>
+        <dd><p>CLI entrypoint for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.ptolemy.assemble</span></code>.</p>
+        </dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../types/book_title.html">book_title</a></li>
+        <li><a href="../../../../../types/chapter.html">chapter</a></li>
+        <li><a href="../../../../../types/notes.html">notes</a></li>
+        <li><a href="../../../../../types/person.html">person</a></li>
+        <li><a href="../../../../../types/reference.html">reference</a></li>
+        <li><a href="../../../../../types/section.html">section</a></li>
+        <li><a href="../../../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../usage/index.html"  >Usage</a></li>
+        <li><a href="https://github.com/geometor/ptolemy" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/ptolemy/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright c. 150 CE · 1898 / 1907 Teubner · Digital Codex GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>
