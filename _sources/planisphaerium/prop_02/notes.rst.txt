@@ -15,6 +15,8 @@
 Section 2 · Notes
 =================
 
+.. rubric:: The Horizon & Division of the Equator and Zodiac
+
 Astrolabe Plates (*Tympana*) & Horizon Geometry
 -----------------------------------------------
 

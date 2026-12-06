@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 16
 :breadcrumb_title: § 16
-:title: §16 · Descriptio Equidistantium Zodiaco
+:title: § 16
 :excerpt: Direct planar construction of a circle parallel to the zodiac in the planisphere from its intersections with the solstitial colure.
 :folio: heiberg_1907_opera_minora_vol2:0462
 :folios: heiberg_1907_opera_minora_vol2:0462, heiberg_1907_opera_minora_vol2:0463, heiberg_1907_opera_minora_vol2:0464
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-16-la:
 
-§16 · Descriptio Equidistantium Zodiaco
-=======================================
+§ 16
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

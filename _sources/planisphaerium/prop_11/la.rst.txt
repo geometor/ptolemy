@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 11
 :breadcrumb_title: § 11
-:title: §11 · Differentia Dierum in Climate Rhodos
+:title: § 11
 :excerpt: Numerical verification of the longest and shortest daylight arcs at the clime of Rhodes directly from the stereographic horizon and tropic circles.
 :folio: heiberg_1907_opera_minora_vol2:0454
 :folios: heiberg_1907_opera_minora_vol2:0454, heiberg_1907_opera_minora_vol2:0455
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-11-la:
 
-§11 · Differentia Dierum in Climate Rhodos
-==========================================
+§ 11
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

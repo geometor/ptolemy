@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 10
 :breadcrumb_title: § 10
-:title: §10 · Ortus Signorum in Spera Declivi: Theorema Generale
+:title: § 10
 :excerpt: General theorem in the oblique sphere relating the difference between right and oblique rising times to the intersection of the horizon with the declination parallel.
 :folio: heiberg_1907_opera_minora_vol2:0451
 :folios: heiberg_1907_opera_minora_vol2:0451, heiberg_1907_opera_minora_vol2:0452, heiberg_1907_opera_minora_vol2:0453, heiberg_1907_opera_minora_vol2:0454
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-10-la:
 
-§10 · Ortus Signorum in Spera Declivi: Theorema Generale
-========================================================
+§ 10
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

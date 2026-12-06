@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 17
 :breadcrumb_title: § 17
-:title: Section 17 · Non-Concentricity of Projected Parallels to the Zodiac
+:title: Section 17
 :excerpt: Proof that the centers of projected circles parallel to the zodiac do not coincide with the projected ecliptic pole, establishing non-concentricity under stereographic inversion.
 :folio: heiberg_1907_opera_minora_vol2:0464
 :folios: heiberg_1907_opera_minora_vol2:0464, heiberg_1907_opera_minora_vol2:0465
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-17-en:
 
-Section 17 · Non-Concentricity of Projected Parallels to the Zodiac
-===================================================================
+Section 17
+==========
 
 *Planisphaerium*, Section 17 (:cite:`Heiberg 1907, Vol. II, pp. 254–255 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

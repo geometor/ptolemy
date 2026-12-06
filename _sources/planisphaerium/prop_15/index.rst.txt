@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 15
 :breadcrumb_title: § 15
-:title: Section 15 · Pole of the Zodiac and Great Circles Through the Poles
+:title: Section 15
 :excerpt: Determination of the projected pole of the zodiac and the great circles passing through the ecliptic poles orthogonal to both equator and ecliptic.
 :folio: heiberg_1907_opera_minora_vol2:0461
 :folios: heiberg_1907_opera_minora_vol2:0461, heiberg_1907_opera_minora_vol2:0462
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-15-en:
 
-Section 15 · Pole of the Zodiac and Great Circles Through the Poles
-===================================================================
+Section 15
+==========
 
 *Planisphaerium*, Section 15 (:cite:`Heiberg 1907, Vol. II, pp. 251–252 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

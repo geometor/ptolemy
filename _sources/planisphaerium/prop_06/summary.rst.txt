@@ -15,6 +15,8 @@
 Section 6 · Summary
 ===================
 
+.. rubric:: Parallel Circles at 60° from the Tropics
+
 Stereographic Radii at 60° from the Tropics
 -------------------------------------------
 

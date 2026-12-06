@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 8
 :breadcrumb_title: § 8
-:title: Section 8 · Rising of the Signs in the Right Sphere: First Sign
+:title: Section 8
 :excerpt: Planispheric computation of the right-sphere rising time of the first zodiacal sign from the equinoxes using chord ratios in the equatorial plane.
 :folio: heiberg_1907_opera_minora_vol2:0446
 :folios: heiberg_1907_opera_minora_vol2:0446, heiberg_1907_opera_minora_vol2:0447, heiberg_1907_opera_minora_vol2:0448, heiberg_1907_opera_minora_vol2:0449, heiberg_1907_opera_minora_vol2:0450
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-08-en:
 
-Section 8 · Rising of the Signs in the Right Sphere: First Sign
-===============================================================
+Section 8
+=========
 
 *Planisphaerium*, Section 8 (:cite:`Heiberg 1907, Vol. II, pp. 236–240 <heiberg:1907>`)
 ---------------------------------------------------------------------------------------

@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 19
 :breadcrumb_title: § 19
-:title: §19 · Equidistans Zodiaco per Polum Australem
+:title: § 19
 :excerpt: Special limiting case of a circle parallel to the zodiac passing directly through the South Celestial Pole, which projects into a straight line in the equatorial plane.
 :folio: heiberg_1907_opera_minora_vol2:0467
 :folios: heiberg_1907_opera_minora_vol2:0467, heiberg_1907_opera_minora_vol2:0468
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-19-la:
 
-§19 · Equidistans Zodiaco per Polum Australem
-=============================================
+§ 19
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

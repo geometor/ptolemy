@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 17
 :breadcrumb_title: § 17
-:title: §17 · Diversitas Centrorum Equidistantium Zodiaco
+:title: § 17
 :excerpt: Proof that the centers of projected circles parallel to the zodiac do not coincide with the projected ecliptic pole, establishing non-concentricity under stereographic inversion.
 :folio: heiberg_1907_opera_minora_vol2:0464
 :folios: heiberg_1907_opera_minora_vol2:0464, heiberg_1907_opera_minora_vol2:0465
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-17-la:
 
-§17 · Diversitas Centrorum Equidistantium Zodiaco
-=================================================
+§ 17
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

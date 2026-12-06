@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 1
 :breadcrumb_title: § 1
-:title: §1 · Principium Repraesentationis Planae
+:title: § 1
 :excerpt: South-Pole stereographic projection of the celestial equator, concentric tropics, and the oblique ecliptic circle bisecting the equator at opposite points.
 :folio: heiberg_1907_opera_minora_vol2:0437
 :folios: heiberg_1907_opera_minora_vol2:0437, heiberg_1907_opera_minora_vol2:0438, heiberg_1907_opera_minora_vol2:0439, heiberg_1907_opera_minora_vol2:0440
@@ -14,8 +14,8 @@
 .. _unit-4-planisphaerium-la:
 .. _planisphaerium-prop-01-la:
 
-§1 · Principium Repraesentationis Planae
-========================================
+§ 1
+===
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

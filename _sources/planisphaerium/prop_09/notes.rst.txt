@@ -15,6 +15,8 @@
 Section 9 · Notes
 =================
 
+.. rubric:: Rising of the Signs in the Right Sphere: Second and Third Signs
+
 Comparison with Section 5 & *Almagest* I.16
 -------------------------------------------
 

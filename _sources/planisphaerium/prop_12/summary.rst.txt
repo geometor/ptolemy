@@ -15,6 +15,8 @@
 Section 12 · Summary
 ====================
 
+.. rubric:: Rising of the Signs in the Clime of Rhodes: First Sign
+
 Oblique Ascensions for Rhodes (:math:`\varphi = 36^\circ`): First Sign
 ----------------------------------------------------------------------
 

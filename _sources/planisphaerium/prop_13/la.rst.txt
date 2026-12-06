@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 13
 :breadcrumb_title: § 13
-:title: §13 · Ortus Sequentium Signorum in Spera Declivi
+:title: § 13
 :excerpt: Computation of the oblique rising times of Aquarius and the remaining zodiacal signs in the inclined sphere at Rhodes.
 :folio: heiberg_1907_opera_minora_vol2:0457
 :folios: heiberg_1907_opera_minora_vol2:0457, heiberg_1907_opera_minora_vol2:0458, heiberg_1907_opera_minora_vol2:0459
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-13-la:
 
-§13 · Ortus Sequentium Signorum in Spera Declivi
-================================================
+§ 13
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

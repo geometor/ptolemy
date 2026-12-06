@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 9
 :breadcrumb_title: § 9
-:title: §9 · Ortus Signorum in Spera Recta: Secundum et Tertium Signum
+:title: § 9
 :excerpt: Planispheric computation of the right-sphere rising times of the second and third zodiacal signs, completing the symmetric quadrant ascensions.
 :folio: heiberg_1907_opera_minora_vol2:0450
 :folios: heiberg_1907_opera_minora_vol2:0450, heiberg_1907_opera_minora_vol2:0451
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-09-la:
 
-§9 · Ortus Signorum in Spera Recta: Secundum et Tertium Signum
-==============================================================
+§ 9
+===
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

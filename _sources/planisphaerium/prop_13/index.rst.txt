@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 13
 :breadcrumb_title: § 13
-:title: Section 13 · Rising Times of the Remaining Signs in the Inclined Sphere
+:title: Section 13
 :excerpt: Computation of the oblique rising times of Aquarius and the remaining zodiacal signs in the inclined sphere at Rhodes.
 :folio: heiberg_1907_opera_minora_vol2:0457
 :folios: heiberg_1907_opera_minora_vol2:0457, heiberg_1907_opera_minora_vol2:0458, heiberg_1907_opera_minora_vol2:0459
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-13-en:
 
-Section 13 · Rising Times of the Remaining Signs in the Inclined Sphere
-=======================================================================
+Section 13
+==========
 
 *Planisphaerium*, Section 13 (:cite:`Heiberg 1907, Vol. II, pp. 247–249 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

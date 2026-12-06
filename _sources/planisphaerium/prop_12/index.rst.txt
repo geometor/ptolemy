@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 12
 :breadcrumb_title: § 12
-:title: Section 12 · Rising of the Signs in the Clime of Rhodes: First Sign
+:title: Section 12
 :excerpt: Computation of the oblique rising times of Aries and Pisces in the clime of Rhodes from the projected horizon-parallel intersections.
 :folio: heiberg_1907_opera_minora_vol2:0456
 :folios: heiberg_1907_opera_minora_vol2:0456, heiberg_1907_opera_minora_vol2:0457
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-12-en:
 
-Section 12 · Rising of the Signs in the Clime of Rhodes: First Sign
-===================================================================
+Section 12
+==========
 
 *Planisphaerium*, Section 12 (:cite:`Heiberg 1907, Vol. II, pp. 246–247 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

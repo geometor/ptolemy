@@ -26,8 +26,8 @@ Semantic Assembly & Graphics
 Specimen Pages
 --------------
 
-* :doc:`Section 1 · Stereographic Projection of Equator, Tropics & Ecliptic </planisphaerium/prop_01/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
-* :doc:`Section 2 · The Horizon & Division of Equator and Zodiac </planisphaerium/prop_02/index>` — Synchronized parallel reading unit.
+* :doc:`Section 1 </planisphaerium/prop_01/index>` — Stereographic projection of the equator, tropics, and ecliptic, with a calibrated ``.euclid-graphic`` vector diagram and interactive element highlights.
+* :doc:`Section 2 </planisphaerium/prop_02/index>` — Horizon designation and bisection of the equator and zodiac in a synchronized parallel reading unit.
 
 Primary Witnesses & Critical Editions
 -------------------------------------

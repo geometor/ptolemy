@@ -15,6 +15,8 @@
 Section 1 · Summary
 ===================
 
+.. rubric:: Stereographic Projection of the Equator, Tropics & Ecliptic
+
 Geometric Principles of Section 1
 ---------------------------------
 
