@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 18
 :breadcrumb_title: § 18
-:title: Section 18 · Parallels to the Zodiac Intersecting Perpetually Invisible Circles
+:title: Section 18
 :excerpt: Analysis of zodiacal parallels intersecting the perpetually invisible circles about the South Celestial Pole, including Maslama's constructive method.
 :folio: heiberg_1907_opera_minora_vol2:0465
 :folios: heiberg_1907_opera_minora_vol2:0465, heiberg_1907_opera_minora_vol2:0466, heiberg_1907_opera_minora_vol2:0467
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-18-en:
 
-Section 18 · Parallels to the Zodiac Intersecting Perpetually Invisible Circles
-===============================================================================
+Section 18
+==========
 
 *Planisphaerium*, Section 18 (:cite:`Heiberg 1907, Vol. II, pp. 255–257 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

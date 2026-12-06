@@ -15,6 +15,8 @@
 Section 20 · Notes
 ==================
 
+.. rubric:: General Conclusion on the Construction of the Planisphere
+
 Practical Astrolabe Graduations & Toulouse Colophon
 ---------------------------------------------------
 

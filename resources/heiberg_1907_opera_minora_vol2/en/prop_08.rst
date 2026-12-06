@@ -1,5 +1,5 @@
-Section 8 · Rising of the Signs in the Right Sphere: First Sign
-===============================================================
+Section 8
+=========
 
 *Planisphaerium*, Section 8 (:cite:`Heiberg 1907, Vol. II, pp. 236–240 <heiberg:1907>`)
 ---------------------------------------------------------------------------------------

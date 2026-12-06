@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 8
 :breadcrumb_title: § 8
-:title: §8 · Ortus Signorum in Spera Recta: Primum Signum
+:title: § 8
 :excerpt: Planispheric computation of the right-sphere rising time of the first zodiacal sign from the equinoxes using chord ratios in the equatorial plane.
 :folio: heiberg_1907_opera_minora_vol2:0446
 :folios: heiberg_1907_opera_minora_vol2:0446, heiberg_1907_opera_minora_vol2:0447, heiberg_1907_opera_minora_vol2:0448, heiberg_1907_opera_minora_vol2:0449, heiberg_1907_opera_minora_vol2:0450
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-08-la:
 
-§8 · Ortus Signorum in Spera Recta: Primum Signum
-=================================================
+§ 8
+===
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

@@ -15,6 +15,8 @@
 Section 17 · Summary
 ====================
 
+.. rubric:: Non-Concentricity of Projected Parallels to the Zodiac
+
 Non-Concentricity of Ecliptic Parallels
 ---------------------------------------
 

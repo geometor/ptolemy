@@ -1,5 +1,5 @@
-Section 16 · Drawing a Parallel to the Zodiac in the Planisphere
-================================================================
+Section 16
+==========
 
 *Planisphaerium*, Section 16 (:cite:`Heiberg 1907, Vol. II, pp. 252–254 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

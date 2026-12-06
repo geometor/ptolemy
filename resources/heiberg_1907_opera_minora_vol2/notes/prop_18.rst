@@ -1,6 +1,8 @@
 Section 18 · Notes
 ==================
 
+.. rubric:: Parallels to the Zodiac Intersecting Perpetually Invisible Circles
+
 Maslama al-Majrīṭī's Scholia & Diagram Apparatus
 ------------------------------------------------
 

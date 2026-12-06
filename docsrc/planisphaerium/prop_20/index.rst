@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 20
 :breadcrumb_title: § 20
-:title: Section 20 · General Conclusion on the Construction of the Planisphere
+:title: Section 20
 :excerpt: Concluding synthesis summarizing the complete stereographic construction of equinoctial, horizon, and zodiacal circles on the astrolabe planisphere.
 :folio: heiberg_1907_opera_minora_vol2:0468
 :folios: heiberg_1907_opera_minora_vol2:0468, heiberg_1907_opera_minora_vol2:0469
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-20-en:
 
-Section 20 · General Conclusion on the Construction of the Planisphere
-======================================================================
+Section 20
+==========
 
 *Planisphaerium*, Section 20 (:cite:`Heiberg 1907, Vol. II, pp. 258–259 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

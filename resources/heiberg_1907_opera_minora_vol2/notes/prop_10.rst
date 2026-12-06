@@ -1,6 +1,8 @@
 Section 10 · Notes
 ==================
 
+.. rubric:: Rising of the Signs in the Oblique Sphere: General Theorem
+
 Planar Proof of Oblique Ascension Symmetries (*Almagest* II.7)
 --------------------------------------------------------------
 

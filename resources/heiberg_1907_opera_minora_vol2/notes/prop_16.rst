@@ -1,6 +1,8 @@
 Section 16 · Notes
 ==================
 
+.. rubric:: Drawing a Parallel to the Zodiac in the Planisphere
+
 Stereographic Preservation of Small Circles
 -------------------------------------------
 

@@ -1,6 +1,8 @@
 Section 13 · Summary
 ====================
 
+.. rubric:: Rising Times of the Remaining Signs in the Inclined Sphere
+
 Oblique Ascensions of the Remaining Signs (Clima of Rhodes)
 -----------------------------------------------------------
 

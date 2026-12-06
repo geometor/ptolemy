@@ -1,6 +1,8 @@
 Section 11 · Summary
 ====================
 
+.. rubric:: Difference of Days in the Clime of Rhodes
+
 Day-Length Verification for Rhodes (:math:`\varphi = 36^\circ`)
 ---------------------------------------------------------------
 

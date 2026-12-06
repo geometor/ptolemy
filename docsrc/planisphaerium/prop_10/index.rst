@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 10
 :breadcrumb_title: § 10
-:title: Section 10 · Rising of the Signs in the Oblique Sphere: General Theorem
+:title: Section 10
 :excerpt: General theorem in the oblique sphere relating the difference between right and oblique rising times to the intersection of the horizon with the declination parallel.
 :folio: heiberg_1907_opera_minora_vol2:0451
 :folios: heiberg_1907_opera_minora_vol2:0451, heiberg_1907_opera_minora_vol2:0452, heiberg_1907_opera_minora_vol2:0453, heiberg_1907_opera_minora_vol2:0454
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-10-en:
 
-Section 10 · Rising of the Signs in the Oblique Sphere: General Theorem
-=======================================================================
+Section 10
+==========
 
 *Planisphaerium*, Section 10 (:cite:`Heiberg 1907, Vol. II, pp. 241–244 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

@@ -1,5 +1,5 @@
-Section 20 · General Conclusion on the Construction of the Planisphere
-======================================================================
+Section 20
+==========
 
 *Planisphaerium*, Section 20 (:cite:`Heiberg 1907, Vol. II, pp. 258–259 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

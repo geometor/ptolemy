@@ -15,6 +15,8 @@
 Section 6 · Notes
 =================
 
+.. rubric:: Parallel Circles at 60° from the Tropics
+
 Zodiacal Parallels & Manuscript Numerals
 ----------------------------------------
 

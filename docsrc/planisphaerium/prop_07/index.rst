@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 7
 :breadcrumb_title: § 7
-:title: Section 7 · The Horizon Circle for the Clime of Rhodes
+:title: Section 7
 :excerpt: Geometric construction of the projected horizon circle for the parallel of Rhodes (36 degrees north latitude, longest day 14.5 equinoctial hours).
 :folio: heiberg_1907_opera_minora_vol2:0446
 :folios: heiberg_1907_opera_minora_vol2:0446
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-07-en:
 
-Section 7 · The Horizon Circle for the Clime of Rhodes
-======================================================
+Section 7
+=========
 
 *Planisphaerium*, Section 7 (:cite:`Heiberg 1907, Vol. II, p. 236 <heiberg:1907>`)
 ----------------------------------------------------------------------------------

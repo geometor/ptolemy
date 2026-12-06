@@ -15,6 +15,8 @@
 Section 19 · Summary
 ====================
 
+.. rubric:: A Parallel to the Zodiac Passing Through the South Pole
+
 Degenerate Projection of the Pole-Passing Ecliptic Parallel
 -----------------------------------------------------------
 

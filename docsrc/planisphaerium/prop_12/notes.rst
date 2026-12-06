@@ -15,6 +15,8 @@
 Section 12 · Notes
 ==================
 
+.. rubric:: Rising of the Signs in the Clime of Rhodes: First Sign
+
 Manuscript Numerals & *Almagest* II.8 Verification
 --------------------------------------------------
 

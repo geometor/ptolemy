@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 7
 :breadcrumb_title: § 7
-:title: §7 · Orizon in Climate Rhodos
+:title: § 7
 :excerpt: Geometric construction of the projected horizon circle for the parallel of Rhodes (36 degrees north latitude, longest day 14.5 equinoctial hours).
 :folio: heiberg_1907_opera_minora_vol2:0446
 :folios: heiberg_1907_opera_minora_vol2:0446
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-07-la:
 
-§7 · Orizon in Climate Rhodos
-=============================
+§ 7
+===
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

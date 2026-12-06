@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 3
 :breadcrumb_title: § 3
-:title: Section 3 · Inclined Great Circles & Ecliptic Diameters
+:title: Section 3
 :excerpt: Theorem via Euclid III.35 that every inclined horizon circle cuts the projected ecliptic at diametrically opposite points collinear with the North Pole.
 :folio: heiberg_1907_opera_minora_vol2:0441
 :folios: heiberg_1907_opera_minora_vol2:0441, heiberg_1907_opera_minora_vol2:0442
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-03-en:
 
-Section 3 · Inclined Great Circles & Ecliptic Diameters
-=======================================================
+Section 3
+=========
 
 *Planisphaerium*, Section 3 (:cite:`Heiberg 1907, Vol. II, pp. 231–232 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

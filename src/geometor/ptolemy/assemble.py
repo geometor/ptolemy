@@ -29,8 +29,10 @@ from typing import Any
 
 try:
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
         load_folio_graphics,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -38,8 +40,10 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
     if _publish_src.is_dir() and str(_publish_src) not in sys.path:
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
         load_folio_graphics,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
@@ -625,40 +629,31 @@ def _render_wrapped_track(
     return "\n\n".join(p for p in parts if p).rstrip() + "\n"
 
 
-def _render_provenance_colophon(
+def _build_unit_folio_records(
     folios: list[str],
-    pages_str: str,
-    cfg: EditionConfig,
-    slug: str,
-) -> str:
-    """Render a deterministic, symlink-safe GitHub archival provenance colophon."""
-    if not folios:
-        return ""
-    span = (
-        f"Folio ``{folios[0]}``"
-        if len(folios) == 1
-        else f"Folios ``{folios[0]}``–``{folios[-1]}``"
-    )
-    if pages_str:
-        prefix = "pp." if "–" in pages_str or "-" in pages_str else "p."
-        span = f"{span} ({prefix} {pages_str})"
-    tree_url = (
-        f"https://github.com/{GH_ORG}/{GH_REPO}/tree/{GH_BRANCH}/"
-        f"resources/{cfg.edition_slug}/folios"
-    )
-    unit_url = (
-        f"https://github.com/{GH_ORG}/{GH_REPO}/tree/{GH_BRANCH}/"
-        f"docsrc/{cfg.book_docsrc}/{slug}"
-    )
-    parts = [
-        span,
-        f"`Inspect witness scans & transcriptions on GitHub <{tree_url}>`_",
-        f"`Edit this unit <{unit_url}>`_",
-    ]
-    return (
-        ".. container:: provenance-colophon\n\n"
-        f"   **Archival Provenance:** {' · '.join(parts)}.\n"
-    )
+    folios_dir: Path,
+    smap_folios: dict[str, Any],
+) -> list[FolioRecord]:
+    """Construct lightweight ``FolioRecord`` entries for ``render_provenance_colophon``."""
+    records: list[FolioRecord] = []
+    for fid in folios:
+        rst_path = folios_dir / f"{fid}.rst"
+        png_path = folios_dir / f"{fid}.png"
+        notes_path = folios_dir / f"{fid}.notes.rst"
+        json_path = folios_dir / f"{fid}.json"
+        info = smap_folios.get(fid) if isinstance(smap_folios, dict) else None
+        page = str(info.get("page") or "") if isinstance(info, dict) else ""
+        records.append(
+            FolioRecord(
+                folio_id=fid,
+                rst_path=rst_path if rst_path.is_file() else None,
+                png_path=png_path if png_path.is_file() else None,
+                notes_path=notes_path if notes_path.is_file() else None,
+                json_path=json_path if json_path.is_file() else None,
+                page=page,
+            )
+        )
+    return records
 
 
 def assemble_edition(
@@ -691,8 +686,12 @@ def assemble_edition(
     ed_dir = root / "resources" / cfg.edition_slug
     folios_dir = ed_dir / "folios"
     book_docsrc = root / "docsrc" / cfg.book_docsrc
+    # Resolve repo root from ed_dir so symlinked resources/<ed> in cold-rebuild tests
+    # produces the exact same GitHub path inside render_provenance_colophon.
+    provenance_root = ed_dir.resolve().parents[1]
 
     smap = json.loads((ed_dir / "structure_map.json").read_text(encoding="utf-8"))
+    smap_folios: dict[str, Any] = dict(smap.get("folios") or {})
     smap_units: list[dict[str, Any]] = list(smap.get("units") or [])
     containers: list[dict[str, Any]] = list(smap.get("collections") or [])
 
@@ -836,7 +835,15 @@ def assemble_edition(
             changed_files.append("summary.rst")
 
         # Track 4: Scholarly Notes + deterministic GitHub provenance colophon -> notes.rst
-        colophon = _render_provenance_colophon(fids, pages_str, cfg, slug)
+        folio_records = _build_unit_folio_records(fids, folios_dir, smap_folios)
+        colophon = render_provenance_colophon(
+            folio_records,
+            repo_root=provenance_root,
+            gh_org=GH_ORG,
+            gh_repo=GH_REPO,
+            gh_branch=GH_BRANCH,
+            unit_rel_docsrc=f"{cfg.book_docsrc}/{slug}",
+        )
         not_fm = [
             ("layout", "book"),
             ("order", str(order_val)),

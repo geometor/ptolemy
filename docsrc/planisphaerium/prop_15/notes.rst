@@ -15,6 +15,8 @@
 Section 15 · Notes
 ==================
 
+.. rubric:: Pole of the Zodiac and Great Circles Through the Poles
+
 Manuscript Apparatus & Ecliptic Coordinates
 -------------------------------------------
 

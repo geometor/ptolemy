@@ -1,6 +1,8 @@
 Section 4 · Notes
 =================
 
+.. rubric:: Circular Inversion & Astrolabe Radii from the Almagest
+
 Connection to the *Almagest* & Practical Astrolabe Fabrication
 --------------------------------------------------------------
 

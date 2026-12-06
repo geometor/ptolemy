@@ -1,6 +1,8 @@
 Section 18 · Summary
 ====================
 
+.. rubric:: Parallels to the Zodiac Intersecting Perpetually Invisible Circles
+
 Boundary Construction for Invisible Southern Parallels
 ------------------------------------------------------
 

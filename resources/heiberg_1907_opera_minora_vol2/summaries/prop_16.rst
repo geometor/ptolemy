@@ -1,6 +1,8 @@
 Section 16 · Summary
 ====================
 
+.. rubric:: Drawing a Parallel to the Zodiac in the Planisphere
+
 Projecting a Small Circle Parallel to the Zodiac
 ------------------------------------------------
 

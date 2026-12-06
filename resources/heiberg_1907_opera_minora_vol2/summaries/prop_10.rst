@@ -1,6 +1,8 @@
 Section 10 · Summary
 ====================
 
+.. rubric:: Rising of the Signs in the Oblique Sphere: General Theorem
+
 Symmetry & Ascensional Difference in the Oblique Sphere
 -------------------------------------------------------
 

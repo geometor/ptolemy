@@ -15,6 +15,8 @@
 Section 11 · Notes
 ==================
 
+.. rubric:: Difference of Days in the Clime of Rhodes
+
 Planar Calculation vs. Spherical Trigonometry (*Almagest* II.3 & II.6)
 ----------------------------------------------------------------------
 

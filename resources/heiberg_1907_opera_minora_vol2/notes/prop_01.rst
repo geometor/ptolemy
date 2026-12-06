@@ -1,6 +1,8 @@
 Section 1 · Notes
 =================
 
+.. rubric:: Stereographic Projection of the Equator, Tropics & Ecliptic
+
 Textual Survival & Philological Apparatus
 -----------------------------------------
 

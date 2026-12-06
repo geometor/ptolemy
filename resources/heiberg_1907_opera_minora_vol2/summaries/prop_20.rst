@@ -1,6 +1,8 @@
 Section 20 · Summary
 ====================
 
+.. rubric:: General Conclusion on the Construction of the Planisphere
+
 Taxonomy of Projected Circles & Practical Graduations
 -----------------------------------------------------
 

@@ -15,6 +15,8 @@
 Section 2 · Summary
 ===================
 
+.. rubric:: The Horizon & Division of the Equator and Zodiac
+
 Geometric Principles of Section 2
 ---------------------------------
 

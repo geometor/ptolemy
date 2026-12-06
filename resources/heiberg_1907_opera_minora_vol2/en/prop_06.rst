@@ -1,5 +1,5 @@
-Section 6 · Parallel Circles at 60° from the Tropics
-====================================================
+Section 6
+=========
 
 *Planisphaerium*, Section 6 (:cite:`Heiberg 1907, Vol. II, pp. 235–236 <heiberg:1907>`)
 ---------------------------------------------------------------------------------------

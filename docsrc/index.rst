@@ -23,7 +23,7 @@ Works in This Archive
 
 .. card:: planisphaerium/index
    :layout: hero
-   :highlights: Proposition 1 <planisphaerium/prop_01/index>
+   :highlights: Section 1 <planisphaerium/prop_01/index>, Astrolabe Radii (§ 4) <planisphaerium/prop_04/index>
 
 Key Features
 ------------

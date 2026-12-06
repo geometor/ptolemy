@@ -1,6 +1,8 @@
 Section 7 · Summary
 ===================
 
+.. rubric:: The Horizon Circle for the Clime of Rhodes
+
 Rhodes Horizon Parameters (:math:`\varphi = 36^\circ`)
 ------------------------------------------------------
 

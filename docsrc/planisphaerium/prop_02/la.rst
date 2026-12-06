@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 2
 :breadcrumb_title: § 2
-:title: §2 · Designatio Orizontis
+:title: § 2
 :excerpt: Proof that any great circle passing through the poles of the sphere projects to a straight line or circle whose intersections bisect the equatorial circle.
 :folio: heiberg_1907_opera_minora_vol2:0440
 :folios: heiberg_1907_opera_minora_vol2:0440, heiberg_1907_opera_minora_vol2:0441
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-02-la:
 
-§2 · Designatio Orizontis
-=========================
+§ 2
+===
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

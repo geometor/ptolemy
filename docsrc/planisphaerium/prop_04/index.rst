@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 4
 :breadcrumb_title: § 4
-:title: Section 4 · Circular Inversion & Astrolabe Radii from the Almagest
+:title: Section 4
 :excerpt: Exact derivation of projected radii for the Tropics of Cancer and Capricorn and the circular-inversion relation equating their product to the square of the equatorial radius.
 :folio: heiberg_1907_opera_minora_vol2:0442
 :folios: heiberg_1907_opera_minora_vol2:0442, heiberg_1907_opera_minora_vol2:0443, heiberg_1907_opera_minora_vol2:0444, heiberg_1907_opera_minora_vol2:0445
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-04-en:
 
-Section 4 · Circular Inversion & Astrolabe Radii from the Almagest
-==================================================================
+Section 4
+=========
 
 *Planisphaerium*, Section 4 (:cite:`Heiberg 1907, Vol. II, pp. 232–235 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

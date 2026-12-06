@@ -1,6 +1,8 @@
 Section 4 · Summary
 ===================
 
+.. rubric:: Circular Inversion & Astrolabe Radii from the Almagest
+
 Geometric Inversion & Astrolabe Radii Calculation
 -------------------------------------------------
 

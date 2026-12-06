@@ -1,5 +1,5 @@
-Section 7 · The Horizon Circle for the Clime of Rhodes
-======================================================
+Section 7
+=========
 
 *Planisphaerium*, Section 7 (:cite:`Heiberg 1907, Vol. II, p. 236 <heiberg:1907>`)
 ----------------------------------------------------------------------------------

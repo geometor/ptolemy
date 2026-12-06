@@ -15,6 +15,8 @@
 Section 19 · Notes
 ==================
 
+.. rubric:: A Parallel to the Zodiac Passing Through the South Pole
+
 Circles Through the Projection Pole & Maslama's Scholia
 -------------------------------------------------------
 

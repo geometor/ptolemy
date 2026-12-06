@@ -15,6 +15,8 @@
 Section 17 · Notes
 ==================
 
+.. rubric:: Non-Concentricity of Projected Parallels to the Zodiac
+
 Non-Concentricity & Textual Apparatus
 -------------------------------------
 
