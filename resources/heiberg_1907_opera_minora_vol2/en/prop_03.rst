@@ -1,5 +1,5 @@
-Section 3 · Inclined Great Circles & Ecliptic Diameters
-=======================================================
+Section 3
+=========
 
 *Planisphaerium*, Section 3 (:cite:`Heiberg 1907, Vol. II, pp. 231–232 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

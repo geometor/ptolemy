@@ -1,5 +1,5 @@
-Section 18 · Parallels to the Zodiac Intersecting Perpetually Invisible Circles
-===============================================================================
+Section 18
+==========
 
 *Planisphaerium*, Section 18 (:cite:`Heiberg 1907, Vol. II, pp. 255–257 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

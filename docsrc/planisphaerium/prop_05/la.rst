@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 5
 :breadcrumb_title: § 5
-:title: §5 · Paralleli per Trigenos Gradus Zodiaci
+:title: § 5
 :excerpt: Computation of the stereographic radii for parallel circles at 30 degrees on either side of the solstices using the Almagest declination tables.
 :folio: heiberg_1907_opera_minora_vol2:0445
 :folios: heiberg_1907_opera_minora_vol2:0445
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-05-la:
 
-§5 · Paralleli per Trigenos Gradus Zodiaci
-==========================================
+§ 5
+===
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

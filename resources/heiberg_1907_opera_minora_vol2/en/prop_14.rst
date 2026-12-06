@@ -1,5 +1,5 @@
-Section 14 · Construction of Parallels to the Zodiac via the Equinoctial
-========================================================================
+Section 14
+==========
 
 *Planisphaerium*, Section 14 (:cite:`Heiberg 1907, Vol. II, pp. 249–251 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

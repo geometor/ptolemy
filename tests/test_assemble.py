@@ -247,3 +247,136 @@ def test_docsrc_books_purity() -> None:
             assert ".. folio::" not in text, f"Forbidden inline .. folio:: in {rel}"
         superseded_pngs = list(book_dir.rglob("*.g*.png"))
         assert superseded_pngs == [], f"Superseded diagram PNGs left in {cfg.book_docsrc}: {superseded_pngs}"
+
+
+def _extract_frontmatter_and_h1(rst_path: Path) -> tuple[dict[str, str], str]:
+    """Extract leading RST frontmatter dictionary and first H1 (``===``) heading."""
+    lines = rst_path.read_text(encoding="utf-8").splitlines()
+    fm: dict[str, str] = {}
+    i = 0
+    while i < len(lines):
+        s = lines[i].strip()
+        if not s:
+            i += 1
+            if fm:
+                break
+            continue
+        if s.startswith(":") and ":" in s[1:]:
+            k, v = s[1:].split(":", 1)
+            fm[k.strip()] = v.strip()
+            i += 1
+            continue
+        break
+
+    h1 = ""
+    for idx in range(i, len(lines) - 1):
+        s = lines[idx].strip()
+        nxt = lines[idx + 1].strip()
+        if s and not s.startswith((":", "..")) and nxt and len(nxt) >= 3 and set(nxt) == {"="}:
+            assert len(nxt) >= len(s), f"Short H1 underline in {rst_path}: {s!r}"
+            h1 = s
+            break
+    return fm, h1
+
+
+def test_planisphaerium_title_parity_with_heiberg_1907() -> None:
+    """Enforce Heiberg 1907 numbered-section parity on Planisphaerium (zero invented titles)."""
+    book_dir = DOCSRC / "planisphaerium"
+    smap = _load_structure_map("heiberg_1907_opera_minora_vol2")
+    assert len(smap["units"]) == 20
+
+    for order, unit in enumerate(smap["units"], start=1):
+        slug = unit["slug"]
+        assert slug == f"prop_{order:02d}"
+        assert unit["canonical_id"] == f"§ {order}"
+        assert unit["title_en"] == f"Section {order}"
+        assert unit["title_la"] == f"§ {order}"
+        assert len(str(unit["excerpt"]).strip()) >= 40
+
+        unit_dir = book_dir / slug
+
+        # English primary track: strictly "Section N" — no modern editorial subtitles
+        en_fm, en_h1 = _extract_frontmatter_and_h1(unit_dir / "index.rst")
+        assert en_fm["title"] == f"Section {order}"
+        assert en_h1 == f"Section {order}"
+        assert "Circular Inversion" not in en_h1
+        assert ":math:" not in en_h1 and ":cite:" not in en_h1
+        assert len(en_fm["excerpt"]) >= 40
+
+        # Latin critical track: strictly "§ N" — zero invented neo-Latin headings
+        la_fm, la_h1 = _extract_frontmatter_and_h1(unit_dir / "la.rst")
+        assert la_fm["title"] == f"§ {order}"
+        assert la_h1 == f"§ {order}"
+        assert "·" not in la_h1 and "Latin" not in la_h1
+        assert ":math:" not in la_h1 and ":cite:" not in la_h1
+
+        # Summary & Notes tracks carry scannable .. rubric:: topic descriptions + provenance colophon
+        sum_text = (unit_dir / "summary.rst").read_text(encoding="utf-8")
+        sum_fm, sum_h1 = _extract_frontmatter_and_h1(unit_dir / "summary.rst")
+        assert sum_fm["title"] == f"Section {order} · Summary"
+        assert sum_h1 == f"Section {order} · Summary"
+        assert ".. rubric:: " in sum_text
+
+        notes_text = (unit_dir / "notes.rst").read_text(encoding="utf-8")
+        notes_fm, notes_h1 = _extract_frontmatter_and_h1(unit_dir / "notes.rst")
+        assert notes_fm["title"] == f"Section {order} · Notes"
+        assert notes_h1 == f"Section {order} · Notes"
+        assert ".. rubric:: " in notes_text
+        assert ".. container:: provenance-colophon" in notes_text
+        assert "Inspect witness scans & transcriptions on GitHub" in notes_text
+
+
+def test_almagest_geometry_title_parity_and_heading_hygiene() -> None:
+    """Verify Almagest Book I Tier A titles, shared colophon primitive, and global heading hygiene."""
+    from photon_platform.publish.folio_assemble import render_provenance_colophon
+
+    import geometor.ptolemy.assemble as assemble_mod
+
+    assert assemble_mod.render_provenance_colophon is render_provenance_colophon
+
+    # Keep docsrc/sources/ clean of generated _stats.rst.inc sidecars
+    assert list((DOCSRC / "sources").rglob("_stats.rst.inc")) == []
+
+    # Almagest Book I retains authentic Heiberg Greek titles + faithful English translations
+    book_dir = DOCSRC / "almagest_geometry"
+    smap = _load_structure_map("heiberg_1898_syntaxis_vol1_pt1")
+    assert len(smap["units"]) == 16
+    for order, unit in enumerate(smap["units"], start=1):
+        slug = unit["slug"]
+        unit_dir = book_dir / slug
+
+        en_fm, en_h1 = _extract_frontmatter_and_h1(unit_dir / "index.rst")
+        assert en_fm["title"] == en_h1
+        assert en_h1.startswith(f"Chapter {order} · ")
+        assert ":math:" not in en_h1 and ":cite:" not in en_h1
+
+        el_fm, el_h1 = _extract_frontmatter_and_h1(unit_dir / "el.rst")
+        assert el_fm["title"] == el_h1
+        assert re.search(r"[\u0370-\u03FF\u1F00-\u1FFF]", el_h1), f"Missing Greek in {slug}/el.rst H1"
+        assert ":math:" not in el_h1 and ":cite:" not in el_h1
+
+        notes_text = (unit_dir / "notes.rst").read_text(encoding="utf-8")
+        assert ".. container:: provenance-colophon" in notes_text
+
+    # Every RST heading underline across both books >= heading length; no ALL-CAPS in summary/notes
+    for cfg in EDITIONS.values():
+        for rst_path in sorted((DOCSRC / cfg.book_docsrc).rglob("*.rst")):
+            lines = rst_path.read_text(encoding="utf-8").splitlines()
+            is_apparatus = rst_path.name in {"summary.rst", "notes.rst"}
+            for idx in range(len(lines) - 1):
+                s = lines[idx].strip()
+                nxt = lines[idx + 1].strip()
+                if (
+                    s
+                    and not s.startswith((":", "..", "|", "* ", "- "))
+                    and nxt
+                    and len(nxt) >= 3
+                    and len(set(nxt)) == 1
+                    and nxt[0] in '=-~^"+#*`'
+                ):
+                    assert len(nxt) >= len(s), f"Short heading underline in {rst_path}:{idx + 1}: {s!r}"
+                    if is_apparatus:
+                        letters = [c for c in s if c.isalpha()]
+                        assert not (len(letters) >= 6 and all(c.isupper() for c in letters)), (
+                            f"Legacy ALL-CAPS header in {rst_path}:{idx + 1}: {s!r}"
+                        )

@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 14
 :breadcrumb_title: § 14
-:title: §14 · Equidistantes Zodiaco et Aranea
+:title: § 14
 :excerpt: Stereographic construction of circles parallel to the ecliptic and their structural role in plotting fixed stars upon the astrolabe rete.
 :folio: heiberg_1907_opera_minora_vol2:0459
 :folios: heiberg_1907_opera_minora_vol2:0459, heiberg_1907_opera_minora_vol2:0460, heiberg_1907_opera_minora_vol2:0461
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-14-la:
 
-§14 · Equidistantes Zodiaco et Aranea
-=====================================
+§ 14
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

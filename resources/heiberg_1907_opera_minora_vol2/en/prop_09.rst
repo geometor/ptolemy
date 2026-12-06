@@ -1,5 +1,5 @@
-Section 9 · Rising of the Signs in the Right Sphere: Second and Third Signs
-===========================================================================
+Section 9
+=========
 
 *Planisphaerium*, Section 9 (:cite:`Heiberg 1907, Vol. II, pp. 240–241 <heiberg:1907>`)
 ---------------------------------------------------------------------------------------

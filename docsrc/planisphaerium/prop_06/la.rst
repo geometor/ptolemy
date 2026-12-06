@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 6
 :breadcrumb_title: § 6
-:title: §6 · Paralleli per Sexagenos Gradus Zodiaci
+:title: § 6
 :excerpt: Computation of the stereographic radii for parallel circles at 60 degrees from the solstices, completing the zodiacal declination parallels.
 :folio: heiberg_1907_opera_minora_vol2:0445
 :folios: heiberg_1907_opera_minora_vol2:0445, heiberg_1907_opera_minora_vol2:0446
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-06-la:
 
-§6 · Paralleli per Sexagenos Gradus Zodiaci
-===========================================
+§ 6
+===
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

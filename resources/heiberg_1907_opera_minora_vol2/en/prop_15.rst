@@ -1,5 +1,5 @@
-Section 15 · Pole of the Zodiac and Great Circles Through the Poles
-===================================================================
+Section 15
+==========
 
 *Planisphaerium*, Section 15 (:cite:`Heiberg 1907, Vol. II, pp. 251–252 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

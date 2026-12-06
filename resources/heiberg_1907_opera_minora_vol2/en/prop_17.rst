@@ -1,5 +1,5 @@
-Section 17 · Non-Concentricity of Projected Parallels to the Zodiac
-===================================================================
+Section 17
+==========
 
 *Planisphaerium*, Section 17 (:cite:`Heiberg 1907, Vol. II, pp. 254–255 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

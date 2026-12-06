@@ -1,5 +1,5 @@
-Section 12 · Rising of the Signs in the Clime of Rhodes: First Sign
-===================================================================
+Section 12
+==========
 
 *Planisphaerium*, Section 12 (:cite:`Heiberg 1907, Vol. II, pp. 246–247 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

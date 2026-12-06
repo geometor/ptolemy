@@ -15,6 +15,8 @@
 Section 8 · Summary
 ===================
 
+.. rubric:: Rising of the Signs in the Right Sphere: First Sign
+
 Right-Sphere Ascensions: First 30° from the Equinoxes
 -----------------------------------------------------
 

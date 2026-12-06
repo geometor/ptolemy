@@ -1,5 +1,5 @@
-Section 11 · Difference of Days in the Clime of Rhodes
-======================================================
+Section 11
+==========
 
 *Planisphaerium*, Section 11 (:cite:`Heiberg 1907, Vol. II, pp. 244–245 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

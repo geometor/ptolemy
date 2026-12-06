@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 2
 :breadcrumb_title: § 2
-:title: Section 2 · The Horizon & Division of Equator and Zodiac
+:title: Section 2
 :excerpt: Proof that any great circle passing through the poles of the sphere projects to a straight line or circle whose intersections bisect the equatorial circle.
 :folio: heiberg_1907_opera_minora_vol2:0440
 :folios: heiberg_1907_opera_minora_vol2:0440, heiberg_1907_opera_minora_vol2:0441
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-02-en:
 
-Section 2 · The Horizon & Division of Equator and Zodiac
-========================================================
+Section 2
+=========
 
 *Planisphaerium*, Section 2 (:cite:`Heiberg 1907, Vol. II, pp. 230–231 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

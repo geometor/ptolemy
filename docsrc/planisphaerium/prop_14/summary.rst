@@ -15,6 +15,8 @@
 Section 14 · Summary
 ====================
 
+.. rubric:: Construction of Parallels to the Zodiac via the Equinoctial
+
 Inverse Construction for Southern Ecliptic Parallels
 ----------------------------------------------------
 

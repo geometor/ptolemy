@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 18
 :breadcrumb_title: § 18
-:title: §18 · Equidistantes Zodiaco Circa Polum Australem
+:title: § 18
 :excerpt: Analysis of zodiacal parallels intersecting the perpetually invisible circles about the South Celestial Pole, including Maslama's constructive method.
 :folio: heiberg_1907_opera_minora_vol2:0465
 :folios: heiberg_1907_opera_minora_vol2:0465, heiberg_1907_opera_minora_vol2:0466, heiberg_1907_opera_minora_vol2:0467
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-18-la:
 
-§18 · Equidistantes Zodiaco Circa Polum Australem
-=================================================
+§ 18
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

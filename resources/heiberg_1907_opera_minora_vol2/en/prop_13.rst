@@ -1,5 +1,5 @@
-Section 13 · Rising Times of the Remaining Signs in the Inclined Sphere
-=======================================================================
+Section 13
+==========
 
 *Planisphaerium*, Section 13 (:cite:`Heiberg 1907, Vol. II, pp. 247–249 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

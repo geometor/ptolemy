@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 20
 :breadcrumb_title: § 20
-:title: §20 · Conclusio de Constitutione Planisperii
+:title: § 20
 :excerpt: Concluding synthesis summarizing the complete stereographic construction of equinoctial, horizon, and zodiacal circles on the astrolabe planisphere.
 :folio: heiberg_1907_opera_minora_vol2:0468
 :folios: heiberg_1907_opera_minora_vol2:0468, heiberg_1907_opera_minora_vol2:0469
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-20-la:
 
-§20 · Conclusio de Constitutione Planisperii
-============================================
+§ 20
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

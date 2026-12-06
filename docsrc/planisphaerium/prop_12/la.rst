@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 12
 :breadcrumb_title: § 12
-:title: §12 · Ortus Signorum in Climate Rhodos: Primum Signum
+:title: § 12
 :excerpt: Computation of the oblique rising times of Aries and Pisces in the clime of Rhodes from the projected horizon-parallel intersections.
 :folio: heiberg_1907_opera_minora_vol2:0456
 :folios: heiberg_1907_opera_minora_vol2:0456, heiberg_1907_opera_minora_vol2:0457
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-12-la:
 
-§12 · Ortus Signorum in Climate Rhodos: Primum Signum
-=====================================================
+§ 12
+====
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

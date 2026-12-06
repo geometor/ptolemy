@@ -1,6 +1,8 @@
 Section 15 · Summary
 ====================
 
+.. rubric:: Pole of the Zodiac and Great Circles Through the Poles
+
 Ecliptic Pole & Orthogonal Great Circles
 ----------------------------------------
 

@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 14
 :breadcrumb_title: § 14
-:title: Section 14 · Construction of Parallels to the Zodiac via the Equinoctial
+:title: Section 14
 :excerpt: Stereographic construction of circles parallel to the ecliptic and their structural role in plotting fixed stars upon the astrolabe rete.
 :folio: heiberg_1907_opera_minora_vol2:0459
 :folios: heiberg_1907_opera_minora_vol2:0459, heiberg_1907_opera_minora_vol2:0460, heiberg_1907_opera_minora_vol2:0461
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-14-en:
 
-Section 14 · Construction of Parallels to the Zodiac via the Equinoctial
-========================================================================
+Section 14
+==========
 
 *Planisphaerium*, Section 14 (:cite:`Heiberg 1907, Vol. II, pp. 249–251 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

@@ -15,6 +15,8 @@
 Section 8 · Notes
 =================
 
+.. rubric:: Rising of the Signs in the Right Sphere: First Sign
+
 Planar Proof of Right Ascension & Comparison with the *Almagest*
 ----------------------------------------------------------------
 

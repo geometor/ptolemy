@@ -1,5 +1,5 @@
-Section 4 · Circular Inversion & Astrolabe Radii from the Almagest
-==================================================================
+Section 4
+=========
 
 *Planisphaerium*, Section 4 (:cite:`Heiberg 1907, Vol. II, pp. 232–235 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

@@ -1,6 +1,8 @@
 Section 5 · Summary
 ===================
 
+.. rubric:: Parallel Circles at 30° from the Tropics
+
 Stereographic Radii at 30° from the Tropics
 -------------------------------------------
 

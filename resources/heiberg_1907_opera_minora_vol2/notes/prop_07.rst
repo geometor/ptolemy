@@ -1,6 +1,8 @@
 Section 7 · Notes
 =================
 
+.. rubric:: The Horizon Circle for the Clime of Rhodes
+
 The Rhodes Clime & Horizon Stereographic Identity
 -------------------------------------------------
 

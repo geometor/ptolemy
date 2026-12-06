@@ -1,5 +1,5 @@
-Section 1 · Stereographic Projection of Equator, Tropics & Ecliptic
-===================================================================
+Section 1
+=========
 
 *Planisphaerium*, Section 1 (:cite:`Heiberg 1907, Vol. II, pp. 227–230 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

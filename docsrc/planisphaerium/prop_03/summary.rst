@@ -15,6 +15,8 @@
 Section 3 · Summary
 ===================
 
+.. rubric:: Inclined Great Circles & Ecliptic Diameters
+
 Geometric Principles of Section 3
 ---------------------------------
 

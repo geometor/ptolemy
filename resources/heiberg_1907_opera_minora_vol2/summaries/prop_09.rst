@@ -1,6 +1,8 @@
 Section 9 · Summary
 ===================
 
+.. rubric:: Rising of the Signs in the Right Sphere: Second and Third Signs
+
 Right-Sphere Ascensions: Second and Third Signs
 -----------------------------------------------
 

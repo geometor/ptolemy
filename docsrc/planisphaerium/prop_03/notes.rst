@@ -15,6 +15,8 @@
 Section 3 · Notes
 =================
 
+.. rubric:: Inclined Great Circles & Ecliptic Diameters
+
 Euclidean Power Theorems in Stereographic Projection
 ----------------------------------------------------
 

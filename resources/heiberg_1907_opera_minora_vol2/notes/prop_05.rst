@@ -1,6 +1,8 @@
 Section 5 · Notes
 =================
 
+.. rubric:: Parallel Circles at 30° from the Tropics
+
 Solar Declination & Numerical Precision
 ---------------------------------------
 

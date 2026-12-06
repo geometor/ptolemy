@@ -1,5 +1,5 @@
-Section 2 · The Horizon & Division of Equator and Zodiac
-========================================================
+Section 2
+=========
 
 *Planisphaerium*, Section 2 (:cite:`Heiberg 1907, Vol. II, pp. 230–231 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 19
 :breadcrumb_title: § 19
-:title: Section 19 · A Parallel to the Zodiac Passing Through the South Pole
+:title: Section 19
 :excerpt: Special limiting case of a circle parallel to the zodiac passing directly through the South Celestial Pole, which projects into a straight line in the equatorial plane.
 :folio: heiberg_1907_opera_minora_vol2:0467
 :folios: heiberg_1907_opera_minora_vol2:0467, heiberg_1907_opera_minora_vol2:0468
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-19-en:
 
-Section 19 · A Parallel to the Zodiac Passing Through the South Pole
-====================================================================
+Section 19
+==========
 
 *Planisphaerium*, Section 19 (:cite:`Heiberg 1907, Vol. II, pp. 257–258 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------

@@ -1,5 +1,5 @@
-Section 5 · Parallel Circles at 30° from the Tropics
-====================================================
+Section 5
+=========
 
 *Planisphaerium*, Section 5 (:cite:`Heiberg 1907, Vol. II, p. 235 <heiberg:1907>`)
 ----------------------------------------------------------------------------------

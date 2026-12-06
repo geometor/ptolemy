@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 5
 :breadcrumb_title: § 5
-:title: Section 5 · Parallel Circles at 30° from the Tropics
+:title: Section 5
 :excerpt: Computation of the stereographic radii for parallel circles at 30 degrees on either side of the solstices using the Almagest declination tables.
 :folio: heiberg_1907_opera_minora_vol2:0445
 :folios: heiberg_1907_opera_minora_vol2:0445
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-05-en:
 
-Section 5 · Parallel Circles at 30° from the Tropics
-====================================================
+Section 5
+=========
 
 *Planisphaerium*, Section 5 (:cite:`Heiberg 1907, Vol. II, p. 235 <heiberg:1907>`)
 ----------------------------------------------------------------------------------

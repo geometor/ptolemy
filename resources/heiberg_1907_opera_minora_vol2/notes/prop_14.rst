@@ -1,6 +1,8 @@
 Section 14 · Notes
 ==================
 
+.. rubric:: Construction of Parallels to the Zodiac via the Equinoctial
+
 The *Aranea* & Ecliptic Star Mapping
 ------------------------------------
 

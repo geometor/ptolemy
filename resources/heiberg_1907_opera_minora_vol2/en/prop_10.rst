@@ -1,5 +1,5 @@
-Section 10 · Rising of the Signs in the Oblique Sphere: General Theorem
-=======================================================================
+Section 10
+==========
 
 *Planisphaerium*, Section 10 (:cite:`Heiberg 1907, Vol. II, pp. 241–244 <heiberg:1907>`)
 ----------------------------------------------------------------------------------------

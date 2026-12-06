@@ -5,7 +5,7 @@
 :book: Planisphaerium
 :canonical_id: § 3
 :breadcrumb_title: § 3
-:title: §3 · Circulus Declivis Loco Orizontis
+:title: § 3
 :excerpt: Theorem via Euclid III.35 that every inclined horizon circle cuts the projected ecliptic at diametrically opposite points collinear with the North Pole.
 :folio: heiberg_1907_opera_minora_vol2:0441
 :folios: heiberg_1907_opera_minora_vol2:0441, heiberg_1907_opera_minora_vol2:0442
@@ -13,8 +13,8 @@
 
 .. _planisphaerium-prop-03-la:
 
-§3 · Circulus Declivis Loco Orizontis
-=====================================
+§ 3
+===
 
 *Claudii Ptolemaei Planisphaerium* (trans. :person:`Hermann of Carinthia <hermann>`, 1143)
 ------------------------------------------------------------------------------------------

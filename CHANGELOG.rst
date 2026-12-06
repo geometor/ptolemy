@@ -2,6 +2,13 @@
 Changelog
 =========
 
+0.2.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Verified *Planisphaerium* directly against Heiberg's 1907 300-DPI scans (``0437``–``0468``), replacing invented neo-Latin headings and anachronistic English subtitles (``Circular Inversion``) with strict Heiberg section numbering (``§ 1``–``§ 20`` on ``la.rst`` and ``Section 1``–``Section 20`` on ``index.rst``), moving all scannable topical descriptions cleanly into ``:excerpt:`` collection cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst`` while preserving Tier-A Heiberg 1898 Greek/English parity across *Almagest Geometry*.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/ptolemy/assemble.py`` to use shared ``render_provenance_colophon`` across both books, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added title-parity regression tests in ``tests/test_assemble.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (580/580 badges resolved), ``pytest`` (16 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0 (2026-12-05)
 ------------------
 

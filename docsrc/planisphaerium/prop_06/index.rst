@@ -4,7 +4,7 @@
 :book: Planisphaerium
 :canonical_id: § 6
 :breadcrumb_title: § 6
-:title: Section 6 · Parallel Circles at 60° from the Tropics
+:title: Section 6
 :excerpt: Computation of the stereographic radii for parallel circles at 60 degrees from the solstices, completing the zodiacal declination parallels.
 :folio: heiberg_1907_opera_minora_vol2:0445
 :folios: heiberg_1907_opera_minora_vol2:0445, heiberg_1907_opera_minora_vol2:0446
@@ -12,8 +12,8 @@
 
 .. _planisphaerium-prop-06-en:
 
-Section 6 · Parallel Circles at 60° from the Tropics
-====================================================
+Section 6
+=========
 
 *Planisphaerium*, Section 6 (:cite:`Heiberg 1907, Vol. II, pp. 235–236 <heiberg:1907>`)
 ---------------------------------------------------------------------------------------

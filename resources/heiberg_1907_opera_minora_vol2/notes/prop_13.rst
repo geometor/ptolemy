@@ -1,6 +1,8 @@
 Section 13 · Notes
 ==================
 
+.. rubric:: Rising Times of the Remaining Signs in the Inclined Sphere
+
 Clima of Rhodes & Transmission Apparatus
 ----------------------------------------
 

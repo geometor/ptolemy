@@ -1,5 +1,5 @@
-Section 19 · A Parallel to the Zodiac Passing Through the South Pole
-====================================================================
+Section 19
+==========
 
 *Planisphaerium*, Section 19 (:cite:`Heiberg 1907, Vol. II, pp. 257–258 <heiberg:1907>`)
 -----------------------------------------------------------------------------------------
