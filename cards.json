@@ -4089,7 +4089,8 @@
       "description": "Heiberg (1898) — J. L. Heiberg (ed.), Claudii Ptolemaei Opera quae exstant omnia, Vol. I: Syntaxis Mathematica, Pars I (Libros I–VI continens), Leipzig: B. G. Teubner, 1898. (Definitive critical Greek edition…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
-      "image_alt": "Heiberg (1898)",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "image_alt": "The Almagest — Sources & Build",
       "facets": {
         "year": "1898",
         "year_sort": 1898,
@@ -4112,7 +4113,8 @@
       "description": "Teubner Greek edition of the Almagest (Books I–VI), 562 pp., Internet Archive.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
-      "image_alt": "Claudii Ptolemaei Opera quae exstant omnia — Vol. I.1: Syntaxis Mathematica (1898)",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "image_alt": "The Almagest — Sources & Build",
       "facets": {
         "author": "J. L. Heiberg (ed.)",
         "year": "1898",
@@ -4164,7 +4166,8 @@
       "description": "Manitius (1912) — Karl Manitius (trans.), Des Claudius Ptolemäus Handbuch der Astronomie, Erster Band, Leipzig: B. G. Teubner, 1912. (German scholarly translation keyed to Heiberg’s pagination; Public Domain.)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/ptolemy/_static/medallion.svg",
-      "image_alt": "Manitius (1912)",
+      "image": "https://geometor.github.io/ptolemy/_static/figures/fig01_celestial_sphere_preliminaries.svg",
+      "image_alt": "The Almagest — Sources & Build",
       "facets": {
         "year": "1912",
         "year_sort": 1912,
